@@ -335,6 +335,7 @@ theme	Appearance	Fisehoana
 	Restore	Avereno
 	Result	Vokatra
 	Reverse the order	Avereno ny baiko
+	Revert	Avereno amin’ny kinova voatahiry
 	Review	Fandinihana
 	Right	Ankavanana
 	Right:	havanana:
@@ -422,6 +423,7 @@ theme	Appearance	Fisehoana
 	Undo {action}	Foano: {action}
 	Ungroup	Esory ny vondrona
 	Unknown	Tsy fantatra
+	Unsaved changes	Fanovana mbola tsy voatahiry
 	Untitled	Tsy misy lohateny
 	Up	Miakatra
 	Update	Havaozy

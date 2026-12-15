@@ -321,6 +321,7 @@ theme	Appearance
 	Restore
 	Result
 	Reverse the order
+	Revert
 	Review
 	Right
 	Right:
@@ -408,6 +409,7 @@ theme	Appearance
 	Undo {action}
 	Ungroup
 	Unknown
+	Unsaved changes
 	Untitled
 	Up
 	Update

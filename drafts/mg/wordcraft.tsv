@@ -164,6 +164,7 @@
 	Apply formatting to:
 	Apply Style
 	Apply Styles
+	Apply to All
 	Apply to the whole document
 	Arabic
 numerals	Arabic
@@ -671,6 +672,9 @@ numerals	Context
 	DO NOT COPY
 	Do Not Show in TOC
 	Do you want to save changes to {name}?
+	Do you want to save the changes you made to “{name}” before closing?
+	Do you want to save the changes you made to “{name}” before quitting?
+	Do you want to save your changes?
 	Dock Left
 	Document End
 	Document Formatting
@@ -855,6 +859,7 @@ numerals	Context
 	Field:
 	Field…
 	Figure
+	File changed
 	File locations
 	File name:
 	File Type
@@ -1253,6 +1258,7 @@ template	Letter
 	Level 9
 	Level {n}
 	Levels:
+	Licence: {licence}. Source: {source}
 	Light Variations
 	Light with Outline
 	Limit
@@ -1511,6 +1517,7 @@ template	Letter
 	Not in Dictionary
 	Not installed — shown as
 	Not linked: click a text box
+	Not Now
 	Not now
 	Not saved
 	Not saved yet
@@ -1675,6 +1682,7 @@ spacing	Open
 	Parentheses
 	Parentheses with Separator
 	Parts
+	Password-protected
 	Password:
 	Paste (⌘V)
 	Paste All
@@ -1814,6 +1822,7 @@ spacing	Open
 	Record…
 	Recover documents
 	Recover Unsaved Documents
+	Recover Unsaved Work
 	Recovery copy
 	Recovery is disabled while this document has a password.
 	Red:
@@ -1872,6 +1881,8 @@ spacing	Open
 	Replace All
 	Replace as you type
 	Replace Document Text
+	Replace file
+	Replace it with this document, or cancel and use Save As to keep both.
 	Replace text as you type
 	Replace with:
 	Replace…
@@ -1903,6 +1914,7 @@ spacing	Open
 	Results
 	Return address labels
 	Return address:
+	Revert “{name}” to the last saved version? Your changes will be lost.
 	Reviewing
 	Reviewing Pane
 	Reviewing — edits become suggestions
@@ -1950,6 +1962,7 @@ spacing	Open
 	Save All
 	Save as Word Template…
 	Save Changes
+	Save changes to “{set}”?
 	Save documents
 	Save the document to turn on AutoSave
 	Save the document to turn on AutoSave (a file you have only opened isn't rewritten until you save it)
@@ -2647,16 +2660,24 @@ preview	Title
 	{name} options
 	{name} wasn't found.
 	{n} entries marked.
+@plural	{n} font not installed|{n} fonts not installed
 	{n} lines
+@plural	{n} missing font can be downloaded|{n} missing fonts can be downloaded
+@plural	{n} session has unsaved changes:|{n} sessions have unsaved changes:
 	{selected} of {chars} characters
 	{selected} of {chars} characters (no spaces)
 	{selected} of {words} words
 	{status} (not compared: {items})
 	{width} × {height} pixels
 	{words} words
+	{words} words and counting. Literally. I'm counting.
 	{words} words! I'd throw confetti but I'd have to clean it up.
 	{words} words. That's {words} more than I've written today.
+	“{name}” already exists. Replace it?
+	“{name}” has unsaved changes from an earlier run, autosaved {age}.
+	“{name}” was changed by another app after it was opened or saved here.
 	“{text}” ({row}, {series}) isn't a number.
+@plural	…and {n} more|…and {n} more
 	✓ None
 	➕ New comment
 	📂  Browse…

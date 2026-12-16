@@ -1760,6 +1760,7 @@ spacing	Open
 	Print settings
 	Print the page color
 	Print to PDF
+	Print\nLayout
 	Printer default
 	Printer discovery failed.
 	Printing cancelled. Nothing was sent to the printer.
@@ -1920,6 +1921,7 @@ spacing	Open
 	Reviewing — edits become suggestions
 	Revised document
 	Rewinding. Tell me when to stop.
+	Ribbon
 	Ribbon and Quick Access Toolbar:
 	Ribbon tabs
 	Rich Text Content Control
@@ -2578,6 +2580,7 @@ preview	Title
 	Warnings ({n})
 	Web Layout
 	Web page (*.html)
+	Web\nLayout
 	West
 	When this document was first created
 	When this document was most recently printed

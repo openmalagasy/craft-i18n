@@ -71,7 +71,7 @@
 	Add Chart Element	Ampio singa tabilao
 	Add Condition	Ampio fepetra
 	Add Field	Ampio saha
-	Add Font…	Ampio endritsoratra…
+	Add Font…	Ampiana endri-tsoratra…
 	Add gradient stop	Ampio fiatoana miandalana
 	Add line numbering	Ampio fanisana andalana
 	Add New Source…	Ampio loharano vaovao…
@@ -79,7 +79,7 @@
 	Add Pen	Ampio Pen
 	Add Row	Ampio andalana
 	Add Series	Ampio andiana angona
-	Add Shape	Ampio endrika
+	Add Shape	Ampiana endrika
 	Add Space Before Paragraph	Ampio toerana alohan'ny paragrafy
 	Add space between Asian and Latin text	Ampio toerana eo anelanelan'ny lahatsoratra aziatika sy latina
 	Add space between Asian text and numbers	Ampio toerana eo anelanelan'ny lahatsoratra sy isa aziatika
@@ -88,26 +88,26 @@
 	Add the chapter number	Ampio ny laharan'ny toko
 	Add to AutoCorrect	Ampio amin'ny AutoCorrect
 	Add to Document	Ampio ao amin’ny antontan-taratasy
-	Add to Quick Access Toolbar	Ampio amin'ny Quick Access Toolbar
+	Add to Quick Access Toolbar	Ampiana ao amin’ny fitaovana idirana haingana
 	Add to Style Gallery	Ampio amin'ny Style Gallery
 	Add whether it is above or below	Ampio na ambony na ambany
 	Add/Edit\nBibliography	Ampio/Hanova\nBibliographie
 	Add/Edit\nCitation	Ampio/Hanova\nCitation
 	Add\nNote	Ampio\nFanamarihana
 	Add\nPen	Ampio\nPen
-	Add\nShape	Ampio\nEndrika
+	Add\nShape	Ampiana\nendrika
 	Added 1 font	Nampiana endritsoratra 1
 	Added Fonts	Nampiana Fonts
 	Added {n} fonts	Nampiana endri-tsoratra {n}.
 	Address	Adiresy
-	Address Block	Adiresy Block
+	Address Block	Vondron’adiresy
 	Address labels	Etikety adiresy
 	Address part	Ampahany adiresy
 	Address parts	Adiresy ampahany
 	Address:	Adiresy:
-	Address\nBlock	Adiresy\nSakanana
+	Address\nBlock	Vondron’adiresy
 	Adjust spaces when pasting after punctuation	Ahitsio ny toerana rehefa mametaka aorian'ny mari-piatoana
-	Advanced Find	Fikarohana Advanced
+	Advanced Find	Fikarohana mandroso
 	Advanced Find…	Fikarohana mandroso…
 	Advanced Properties…	Properties mandroso…
 	After	Taorian'izay
@@ -132,7 +132,7 @@
 	All - Linear	Rehetra - Linear
 	All - Professional	Rehetra - matihanina
 	All Borders	Borders rehetra
-	All caps	Caps rehetra
+	All caps	Sorabaventy avokoa
 	All Commands	Ny baiko rehetra
 	All documents based on the Normal template?	Ny antontan-taratasy rehetra mifototra amin'ny môdely Normal?
 	All Fonts	Fonts rehetra
@@ -151,7 +151,7 @@
 	Alt text	Soratra fanolo
 	Alt Text Pane	Tontonana ho an’ny soratra fanolo
 	an agent	agent
-	An installed Language pack is used after this folder.	Ny fonosana Language napetraka dia ampiasaina aorian'ity lahatahiry ity.
+	An installed Language pack is used after this folder.	Aorian’ity lahatahiry ity vao ampiasaina ny fonosam-piteny efa napetraka.
 	And	Ary
 	Angle Brackets	Angle brackets
 	Angle Brackets with Separator	Brackets zoro miaraka amin'ny Separator
@@ -164,7 +164,7 @@
 	Annotation Subject	Lohahevitra fanamarihana
 	Annotation Text	Text Annotation
 	Annoying	Mahasosotra
-	Another file	File iray hafa
+	Another file	Rakitra hafa
 	Any Character	Izay tarehintsoratra rehetra
 	Any Digit	Izay tarehimarika rehetra
 	Any field	Izay saha
@@ -175,8 +175,8 @@
 	Apply as you type	Ampiharo rehefa manoratra ianao
 	Apply Asian line-breaking rules (kinsoku)	Ampiharo ny fitsipiky ny fanitsakitsahana ny tsipika Aziatika (kinsoku)
 	Apply formatting to:	Ampiharo amin'ny:
-	Apply Style	Ampiharo Style
-	Apply Styles	Ampiharo Styles
+	Apply Style	Ampiharina ny fomba
+	Apply Styles	Ampiharina ireo fomba
 	Apply to All	Ampiharina amin’ny rehetra
 	Apply to the whole document	Ampiharo amin'ny antontan-taratasy iray manontolo
 	Arabic	Arabo
@@ -215,7 +215,7 @@ numerals	Arabic	Arabo
 	Automatic ({language})	Ho azy ({language})
 	Automatic ({region})	Ho azy ({region})
 	Automatic bulleted lists	Lisitry ny bala mandeha ho azy
-	Automatic follows your system's language. Menus and commands change; your documents don't.	Raha « Ho azy » no voafidy, dia ny fitenin’ny rafitrao no ampiasaina amin’ny sakafo sy ny baiko. Tsy miova ny antontan-taratasinao.
+	Automatic follows your system's language. Menus and commands change; your documents don't.	Raha « Ho azy » no voafidy, dia ny fitenin’ny rafitrao no ampiasaina amin’ny menio sy ny baiko. Tsy miova ny antontan-taratasinao.
 	Automatic numbered lists	Lisitra misy laharana mandeha ho azy
 	Automatic Table 1 (3 levels)	Tabilao mandeha ho azy 1 (ambaratonga 3)
 	Automatic Table 2 (2 levels)	Tabilao mandeha ho azy 2 (ambaratonga 2)
@@ -276,9 +276,9 @@ template	Blank Document	Antontan-taratasy banga
 	Book title	Lohatenin'ny boky
 	Booklets: duplex on the short edge. Blank pages are added at the end.	Bokikely: duplex amin'ny sisiny fohy. Misy pejy banga ampiana amin'ny farany.
 	Bookmark	Tsoratadidy
-	Bookmark name:	Anaran'ny maripejy:
-	Bookmark text	Soraty ny soratra
-	Bookmark:	maripejy:
+	Bookmark name:	Anaran’ny tsoratadidy:
+	Bookmark text	Soratry ny tsoratadidy
+	Bookmark:	Tsoratadidy:
 	Border lines	tsipika sisintany
 	Border Painter	Fandokoana ny sisiny
 	Borders and Shading	Borders sy Shading
@@ -329,7 +329,7 @@ template	Blank Document	Antontan-taratasy banga
 	Capitalize the first word of a sentence	Asio renisoratra ny teny voalohany amin'ny fehezanteny iray
 	Caption Numbering	Fanisana soratra
 	Caption text	Lahatsoratra misy lohateny
-	Caption:	Soso-kevitra:
+	Caption:	Soratra fanazavana:
 	Careful, any further back and we'll undo the invention of paper.	Mitandrema, mihemotra ary hofoanana ny famoronana taratasy.
 	Caret Character	Karazana Caret
 	Case changes	Fiovana tranga
@@ -345,10 +345,10 @@ template	Blank Document	Antontan-taratasy banga
 	Cell Margins	Ny sisin'ny sela
 	Center Glow	Foibe Glow
 	Centered as Group	Foibe toy ny Vondrona
-	Change Chart Type	Hanova karazana tabilao
+	Change Chart Type	Ovaina ny karazan’ny kisary
 	Change Colors	Hanova loko
 	Change in y over change in x	Fiovana amin'ny y mihoatra ny fiovana amin'ny x
-	Change Layout	Hanova Layout
+	Change Layout	Ovaina ny fandaminana
 	Change List Level	Hanova Lisitra ambaratonga
 	Change Password…	Ovay ny tenimiafina…
 	Change Picture	Hanova sary
@@ -367,7 +367,7 @@ template	Blank Document	Antontan-taratasy banga
 	Change to Level 9	Hiova ho amin'ny ambaratonga faha-9
 	Change to Level {n}	Ovay ho ambaratonga {n}
 	Change to:	Ovay ho:
-	Change\nChart Type	Ova\nkarazana tabilao
+	Change\nChart Type	Ovaina ny\nkarazan’ny kisary
 	Change\nColors	Hanova\nloko
 	Changed lines:	Andalana niova:
 	Changes	Fiovana
@@ -396,7 +396,7 @@ template	Blank Document	Antontan-taratasy banga
 	Chart types	Karazana tabilao
 	charts and diagrams can't be moved or resized yet	mbola tsy azo afindra na ovaina ny tabilao sy kisary
 	Check	Jereo
-	Check Accessibility	Jereo ny Accessibility
+	Check Accessibility	Hamarinina ny fahazoan’ny rehetra mampiasa
 	Check Again	Jereo indray
 	Check box	Famaritana ny boaty
 	Check Box Content Control	Boaty azo asiana marika
@@ -406,7 +406,7 @@ template	Blank Document	Antontan-taratasy banga
 	Check Spelling as You Type	Jereo ny tsipelina rehefa manoratra ianao
 	Check spelling as you type	Hamarino ny tsipelina rehefa manoratra ianao
 	Check your browser for the font download page.	Jereo ny mpitety tranonkalanao momba ny pejy fampidinana endritsoratra.
-	Check\nAccessibility	Jereo\nAccessibility
+	Check\nAccessibility	Hamarinina ny\nfahazoan’ny rehetra mampiasa
 	Checked styles are allowed:	Ny fomba voamarika dia azo atao:
 	Checked symbol	marika voamarina
 	Checking for updates…	Mijery fanavaozana…
@@ -435,16 +435,16 @@ template	Blank Document	Antontan-taratasy banga
 	Click level to modify:	Kitiho ny haavon'ny fanovana:
 	Click the empty text box the text should continue in (Esc cancels)	Kitiho ny boaty lahatsoratra tsy misy na inona na inona tokony hitohizan'ny lahatsoratra (Esc hanafoana)
 	Click to switch back to inserting	Tsindrio raha hiverenana amin'ny fampidirana
-	Clipboard Contents	Ny votoatin'ny clipboard
-	Clipboard Items	Items amin'ny clipboard
+	Clipboard Contents	Votoatin’ny fitanana vonjimaika
+	Clipboard Items	Singa ao amin’ny fitanana vonjimaika
 	Clipboard Pane	Tontonana fitanana vonjimaika
 	Close Document	Akatona ny antontan-taratasy
 	Close Equation	Akatona ny raikipohy
 	Close Header and Footer	Akatona ny lohan’ny pejy sy ny tongony
-	Close Outline View	Akatona ny Outline View
-	Close Outline\nView	Akatona ny Outline\nJereo
+	Close Outline View	Akatona ny fijery « Outline »
+	Close Outline\nView	Akatona ny\nfijery « Outline »
 	Close Without Saving	Akatona nefa aza tehirizina
-	Close\nOutline View	Akatona\nFijerena Outline
+	Close\nOutline View	Akatona ny\nfijery « Outline »
 	Clustered Bar	Bara mivondrona
 	Clustered Column	Tsanganana mivondrona
 	Col #:	Kol #:
@@ -551,7 +551,7 @@ numerals	Context	Toe-javatra
 	Cover Page	Pejy fonony
 	Craft	asa tanana
 	Create a Style	Foronina ny fomba iray
-	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	Mamoròna rindran-damina ifandrimbonana amin'ny antontan-taratasinao.\n\nFomba tsara ahafahana manara-maso ny toerana misy anao na mamindra haingana ny atiny.\n\nRaha te hatomboka dia mandehana ao amin'ny kiheba Home ary ampiharo ny fomba lohatenin'ny lohatenin'ny antontan-taratasinao.
+	Create an interactive outline of your document.\n\nIt's a great way to keep track of where you are or quickly move your content around.\n\nTo get started, go to the Home tab and apply Heading styles to the headings in your document.	Foronina ny firafitry ny antontan-taratasinao azo ifandraisana.\n\nIzany no ahitana ny toerana misy anao sy ahafahana mamindra haingana ny votoatiny.\n\nHanombohana, sokafy ny kiheba « Fandraisana » ary ampiharo amin’ny lohatenin’ny antontan-taratasinao ny fomba « Lohateny ».
 	Create Graphic	Foronina ny sary
 	Create Link	Foronina ny rohy
 	Create New Style	Foronina ny fomba vaovao
@@ -583,10 +583,10 @@ numerals	Context	Toe-javatra
 	Custom Watermark…	Mari-drano manokana…
 	Customize	amboary
 	Customize Keyboard	Amboary ny Keyboard
-	Customize Quick Access Toolbar	Amboary ny Toolbar Quick Access
-	Customize Quick Access Toolbar…	Amboary ny Toolbar Quick Access…
-	Customize Ribbon	Ahitsio Ribbon
-	Customize the Ribbon…	Amboary ny Ribbon…
+	Customize Quick Access Toolbar	Amboarina ny fitaovana idirana haingana
+	Customize Quick Access Toolbar…	Amboarina ny fitaovana idirana haingana…
+	Customize Ribbon	Amboarina ny fehin-fitaovana
+	Customize the Ribbon…	Amboarina ny fehin-fitaovana…
 	Cyprus	Sipra
 	Danish	Danoà
 	Dark Blue	Manga maizina
@@ -738,13 +738,13 @@ numerals	Context	Toe-javatra
 	Drag a rectangle to draw a table, or a line across cells to split them. Esc stops.	Tariho mahitsizoro hanaovana tabilao, na tsipika mamakivaky ireo sela mba hampisaraka azy ireo. Mijanona ny Esc.
 	Draw Ink	Manaova Ink
 	Draw Table	Manaova tabilao
-	Draw\nTable	Sariho\nTabilao
-	Drawing Canvas	Saripika Canvas
+	Draw\nTable	Manaova\ntabilao
+	Drawing Canvas	Sehatra fanaovana sary
 	Drawing Tools	Fitaovana fanaovana sary
-	Drawing\nCanvas	Sary\nCanvas
-	Drop Cap	Atsaharo ny Cap
-	Drop cap	Atsaharo ny satroka
-	Drop Cap Options…	Options Drop Cap…
+	Drawing\nCanvas	Sehatra\nfanaovana sary
+	Drop Cap	Litera voalohany lehibe
+	Drop cap	Litera voalohany lehibe
+	Drop Cap Options…	Safidin’ny litera voalohany lehibe…
 	drop caps can't go in a table	tsy afaka miditra amin'ny latabatra ny satroka mitete
 	Drop-Down List Content Control	Fanaraha-maso votoaty lisitra midina
 	Dropped	Nilatsaka
@@ -754,7 +754,7 @@ numerals	Context	Toe-javatra
 	East	Atsinanana
 	Ecuador	Ekoatera
 	Edit Comment	Ahitsio Hevitra
-	Edit Data	Ahitsio angona
+	Edit Data	Ahitsy ny angona
 	Edit Document	Ahitsio Document
 	Edit Equation	Ahitsio Equation
 	Edit Field Code	Ahitsio Field Code
@@ -763,10 +763,10 @@ numerals	Context	Toe-javatra
 	Edit Header	Ahitsio Lohateny
 	Edit Individual Documents…	Ahitsio ny antontan-taratasy tsirairay…
 	Edit Items	Ahitsio Zavatra
-	Edit Recipient List	Hanova ny lisitry ny mpandray
+	Edit Recipient List	Ahitsy ny lisitry ny mpandray
 	Edit Source	Ahitsio Loharano
-	Edit\nData	Ahitsio\nData
-	Edit\nRecipient List	Ahitsio\nLisitra mpandray
+	Edit\nData	Ahitsy ny\nangona
+	Edit\nRecipient List	Ahitsy ny\nlisitry ny mpandray
 	Edited	Namboarina
 	Editing endnote	Fanovana fanamarihana farany
 	Editing footnote	Fanovana fanamarihana ambany pejy
@@ -800,7 +800,7 @@ numerals	Context	Toe-javatra
 	English (South Africa)	Anglisy (Afrika Atsimo)
 	English (United Kingdom)	Anglisy (Royaume-Uni)
 	English (United States)	anglisy (Etazonia)
-	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Anglisy, ny fitenin'ity antontan-taratasy ity ary ny fonosana Language rehetra napetraka. Ny fonosan'ny fiteny dia manampy diksionera tsipelina sy tsipika.
+	English, the languages of this document and every installed Language pack. Language packs add spelling dictionaries and hyphenation.	Anglisy, ny fitenin’ity antontan-taratasy ity ary ireo fonosam-piteny efa napetraka. Manampy rakibolana fanamarinana tsipelina sy fitsipika fanapahana teny ny fonosam-piteny.
 	Engrave	sokitra
 	Enlarge symbol	Ampitomboy ny marika
 	Enter a number.	Ampidiro isa.
@@ -827,7 +827,7 @@ numerals	Context	Toe-javatra
 	Equation Info	Mombamomba ny raikipohy
 	Equation Number	Laharana equation
 	Equation Options	Safidin’ny raikipohy
-	Equation options	Safidy equation
+	Equation options	Safidin’ny raikipohy
 	Equatorial Guinea	Guinée équatoriale
 	Erase Ink	Fafao ny ranomainty
 	Errors ({n})	Hadisoana ({n})
@@ -847,8 +847,8 @@ numerals	Context	Toe-javatra
 	Exceptions…	Exception…
 	Executive   7.25" × 10.50"	Mpanatanteraka 7.25" × 10.50"
 	Existing File or Web Page	Pejy na rakitra efa misy
-	Exit Focus	Mialà Focus
-	Exit Focus (Esc)	Mivoaha Focus (Esc)
+	Exit Focus	Ivoahana ny « Mifantoka »
+	Exit Focus (Esc)	Ivoahana ny « Mifantoka » (Esc)
 	Expand or Collapse Heading	Hanitarana na Atsaharo ny lohateny
 	Expand Selection	Halalaho ny faritra voafantina
 	Exponential series	Andian-dahatsoratra exponential
@@ -876,8 +876,8 @@ numerals	Context	Toe-javatra
 	File locations	Toerana misy rakitra
 	File name:	Anaran-drakitra:
 	File Type	Karazan-drakitra
-	File type	Karazana rakitra
-	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	File › Vaovao dia mitanisa ny lasitra .dotx sy .dotm eto ambanin'ny Personal; Save as Word Template manomboka eto.
+	File type	Karazan-drakitra
+	File › New lists the .dotx and .dotm templates here under Personal; Save as Word Template starts here.	Ao amin’ny « Rakitra › Vaovao », eo ambanin’ny « Manokana », no ahitana ny môdely .dotx sy .dotm avy amin’ity lahatahiry ity. Eto koa no manomboka ny « Tehirizina ho môdelin’ny Word… ».
 	Fill color:	Loko feno:
 	Filling in forms	Famenoana taratasy
 	Film	Sarimihetsika
@@ -888,8 +888,8 @@ numerals	Context	Toe-javatra
 	Find Previous	Tadiavina ny teo aloha
 	Find Recipient	Mitadiava Recipient
 	Find What Expression	Tadiavo Inona ny fomba fiteny
-	Find What Text	Tadiavo Inona ny Text
-	Find what:	Tadiavo inona:
+	Find What Text	Soratra tadiavina
+	Find what:	Tadiavina:
 	Find “{text}” in the document	Mitadiava “{text}” ao amin'ny antontan-taratasy
 	Finding printers…	Mitady mpanonta…
 	Finish & Merge	Vitao & Atambatra
@@ -903,7 +903,7 @@ numerals	Context	Toe-javatra
 	First Record	Firaketana voalohany
 	First row of data contains column headers	Ny andalana voalohany amin'ny angona dia misy lohatenin'ny tsanganana
 	Fit One Page	Ampidiro amin’ny pejy iray
-	Fit\nOne Page	Fit\nPejy iray
+	Fit\nOne Page	Ampidiro amin’ny\npejy iray
 	Fix Position on Page	Ahitsio ny toerana eo amin'ny pejy
 	Fixed Column Width	Sakan'ny tsanganana raikitra
 	Flat OpenDocument Text (*.fodt)	Text OpenDocument Flat (*.fodt)
@@ -912,9 +912,9 @@ numerals	Context	Toe-javatra
 	Folder path	lalan'ny lahatahiry
 	Follow number with:	Araho ny laharana miaraka amin'ny:
 	Font Color	Lokon’ny soratra
-	Font color	Loko soratra
-	Font color:	Loko soratra:
-	Font Dialog	Dialog Font
+	Font color	Lokon’ny soratra
+	Font color:	Lokon’ny soratra:
+	Font Dialog	Vata fifanakalozana « Endri-tsoratra »
 	Font Substitution	Fanoloana endri-tsoratra
 	Font: {font}	Endrika: {font}
 	Fonts come with licence terms. Read the publisher's terms on the download page: following them is up to you.	Ny endri-tsoratra dia miaraka amin'ny fepetra fahazoan-dàlana. Vakio ny fepetran'ny mpanonta ao amin'ny pejy fampidinana: miankina aminao ny fanarahana azy ireo.
@@ -959,7 +959,7 @@ numerals	Context	Toe-javatra
 	Full page of the same label	Pejy feno mitovy etikety
 	Full Saturation 100%	Feno saturation 100%
 	Full Screen View	Fijery efijery feno
-	Full\nScreen	Feno\nEcran
+	Full\nScreen	Efijery\nfeno
 	Fun fact: a blank page is just a draft that hasn't been told yet.	Zava-misy mahafinaritra: ny pejy tsy misy na inona na inona dia drafi-drafitra izay tsy mbola voalaza.
 	Galician	Galisiana
 	Georgian	Zeorziana
@@ -998,8 +998,8 @@ numerals	Context	Toe-javatra
 	Greek	Grika
 	Greek Letters	Taratasy grika
 	Green:	Maitso:
-	Greeting Line	Fiarahabana andalana
-	Greeting\nLine	Miarahaba\nLine
+	Greeting Line	Andalana fiarahabana
+	Greeting\nLine	Andalana\nfiarahabana
 	Grid Table 1 Light	Grid Table 1 Fahazavana
 	Grid Table 4 – Blue	Grid Table 4 – Manga
 	Grid Table 4 – Green	Grid Table 4 – Maitso
@@ -1028,24 +1028,24 @@ numerals	Context	Toe-javatra
 	Hidden text is not shown unless you display it.	Tsy aseho ny lahatsoratra miafina raha tsy asehonao.
 	Hide Codes	Afeno Kaody
 	Hide from style lists	Afeno amin'ny lisitry ny fomba
-	Hide Ink	Afeno ny ranomainty
-	Hide Quick Access Toolbar	Afeno ny Quick Access Toolbar
+	Hide Ink	Afenina ny ranomainty
+	Hide Quick Access Toolbar	Afenina ny fitaovana idirana haingana
 	Hide White Space	Afeno toerana fotsy
-	Hide\nInk	Afeno\nNy ranomainty
+	Hide\nInk	Afenina ny\nranomainty
 	Highlight	Asongadino
 	Highlight Merge Fields	Asongadino ny saha fampiraisana
-	Highlight\nMerge Fields	Asongadino\nManambatra saha
+	Highlight\nMerge Fields	Asongadino ny\nsaha fampiraisana
 	Highlighter	Fanasongadinana
 	Home folder	lahatahiry an-trano
 	Horizontal Line	Tsipika mitsivalana
 	How many pages the whole document has	Pejy firy no ananan'ny antontan-taratasy iray manontolo
 	How many pages this section has	Pejy firy ity fizarana ity
 	How many words the document holds	Firy ny teny tazonin'ilay antontan-taratasy
-	HTML Format	Format HTML
+	HTML Format	Endrika HTML
 	Hue:	Loko:
 	Hungarian	Hongroà
 	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.	Ny rakitra Hunspell .aff sy .dic eto (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) dia ampiasaina alohan'ny rafitra.
-	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	Ny rakitra Hunspell .aff sy .dic eto (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) dia ampiasaina alohan'ny an'ny rafitra.\nAmpiasaina ao aorian'ity lahatahiry ity ny fonosana Language napetraka.
+	Hunspell .aff and .dic files here (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) are used before the system's.\nAn installed Language pack is used after this folder.	Ny rakitra Hunspell .aff sy .dic eto (pl_PL, pt_BR, it_IT, hr_HR, tr_TR) no ampiasaina alohan’ny an’ny rafitra.\nAorian’ity lahatahiry ity vao ampiasaina ny fonosam-piteny efa napetraka.
 	Hyperbolic Functions	Ny fiasa hyperbolic
 	Hyperbolic Sine Function	Hyperbolic Sin Function
 	Hyperlink	Rohy hyper
@@ -1070,8 +1070,8 @@ numerals	Context	Toe-javatra
 	Ignore words in capitals	Aza miraharaha ny teny amin'ny kapitaly
 	Ignore words with numbers	Aza miraharaha ny teny misy isa
 	Illustrations	Fanoharana
-	Immersive Reader	Mpamaky immersive
-	Immersive\nReader	Miroboka\nMpamaky
+	Immersive Reader	Famakiana tsy misy fanelingelenana
+	Immersive\nReader	Famakiana tsy misy\nfanelingelenana
 	Imported 1 source	Loharano 1 nohafarana
 	Imported {n} sources	Loharano nafarana {n}.
 	In Default apps, choose WordCraft for the document types you want it to open.	Ao amin'ny fampiharana Default, safidio ny WordCraft ho an'ny karazana antontan-taratasy tianao hanokatra azy.
@@ -1099,11 +1099,11 @@ numerals	Context	Toe-javatra
 	Ink Replay	Famerenana ranomainty
 	Ink to Shape	Ranomainty ho endrika
 	Ink to\nMath	Ranomainty amin'ny\nMath
-	Ink to\nShape	Ranomainty ho\nMiendrika
-	Ink\nReplay	Ranomainty\nAvereno
+	Ink to\nShape	Ranomainty ho\nendrika
+	Ink\nReplay	Famerenana\nranomainty
 	Input Format	Fomba fampidirana
 	Insert a new equation (Alt+=)	Asio equation vaovao (Alt+=)
-	Insert Above	Ampidiro eo ambony
+	Insert Above	Ampidirina eo ambony
 	Insert Below	Ampidiro eto ambany
 	Insert Blank Paragraphs Between	Asio fehintsoratra banga eo anelanelan'ny
 	Insert Caption	Ampidiro Caption
@@ -1116,12 +1116,12 @@ numerals	Context	Toe-javatra
 	Insert Date Field	Asio saha Daty
 	Insert Diagram	Ampidiro kisary
 	Insert Endnote	Ampidiro Endnote
-	Insert Footnote	Ampidiro ny fanamarihana ambany pejy
+	Insert Footnote	Ampidirina ny fanamarihana ambany pejy
 	Insert Hyperlink	Ampidiro hyperlink
 	Insert Index	Ampidiro Index
 	Insert Left	Ampidiro ankavia
-	Insert Merge Field	Ampidiro saha mitambatra
-	Insert Merge\nField	Ampidiro mitambatra\n saha
+	Insert Merge Field	Ampidirina ny saha fampiraisana
+	Insert Merge\nField	Ampidirina ny\nsaha fampiraisana
 	Insert New Equation	Ampidiro ny Equation Vaovao
 	Insert one text or another, depending on a field's value.	Ampidiro lahatsoratra iray na hafa, arakaraka ny sandan'ny saha.
 	Insert Page Field	Ampidiro saha Pejy
@@ -1141,10 +1141,10 @@ numerals	Context	Toe-javatra
 	Insert Table of Figures	Ampidiro ny tabilao misy tarehimarika
 	Insert Table…	Ampidirina ny tabilao…
 	Insert Time Field	Ampidiro saha Time
-	Insert\nAbove	Ampidiro\nEtsy ambony
+	Insert\nAbove	Ampidirina eo\nambony
 	Insert\nCaption	Ampidiro\nCaption
 	Insert\nCitation	Ampidiro\nCitation
-	Insert\nFootnote	Ampidiro\nFootnote
+	Insert\nFootnote	Ampidirina ny\nfanamarihana ambany pejy
 	Inserted	Ampidirina
 	Insertions and Deletions	Fampidirana sy famafana
 	Insertions:	Fampidirana:
@@ -1152,10 +1152,10 @@ numerals	Context	Toe-javatra
 	Inside Horizontal Border	Ao anatin'ny sisintany marindrano
 	Inside Vertical Border	Sisiny mitsangana anatiny
 	Inside:	Ao anatiny:
-	Inspect Styles at Selection	Jereo ny Styles amin'ny Selection
+	Inspect Styles at Selection	Dinihina ny fomba amin’ny safidy voamarika
 	Install	Apetraho
 	Install ({size})	Apetraho ({size})
-	Install Language Pack	Mametraka Language Pack
+	Install Language Pack	Apetraho ny fonosam-piteny
 	Install spelling ({size})	Apetraho ny rakibolana fanamarinana tsipelina ({size})
 	Installed	Napetraka
 	Installing turns on downloading of fonts and Language packs from GitHub.	Ny fametrahana dia mampiakatra ny fampidinana endritsoratra sy fonosan-teny avy amin'ny GitHub.
@@ -1170,7 +1170,7 @@ numerals	Context	Toe-javatra
 	Interface language:	Fitenin’ny rindrankajy:
 	Interface size:	Haben'ny interface:
 	Interface theme:	Lohahevitra eo amin'ny fifandraisan-davitra:
-	Interface\nTheme	Interface\nLohahevitra
+	Interface\nTheme	Lohahevitry ny\nrindrankajy
 	Internet addresses as links	Adiresy amin'ny Internet ho rohy
 	Intersection with Limits	Fifandonana amin'ny fetra
 	Intersection with Lower Limit	Fifandonana miaraka amin'ny fetra ambany
@@ -1203,7 +1203,7 @@ numerals	Context	Toe-javatra
 	Keep with next	Tohizo ny manaraka
 	Keeps the fonts and formatting of the copied text.	Mitazona ny endritsoratra sy ny fandrafetana ny lahatsoratra nadika.
 	Kerning for fonts:	Kerning ho an'ny endritsoratra:
-	Keyboard shortcuts:	Kitendry hitsin-dàlana:
+	Keyboard shortcuts:	Hitsin’ny fitendry:
 	Keys for this command:	Fanalahidy ho an'ity baiko ity:
 	Kuwait	Koety
 	Label changes with:	Fiovana etikety miaraka amin'ny:
@@ -1227,7 +1227,7 @@ numerals	Context	Toe-javatra
 	Latin text font:	endri-tsoratra latina:
 	Latvian	letonianina
 	Layout & Properties	Fandaminana sy toetra
-	Layout Summary	Famintinana ny Layout
+	Layout Summary	Famintinana ny fandaminana
 	Leader	Mpitarika
 	Leave a recipient out of the merge when a field has this value.	Avelao tsy hiditra ao amin'ny fampivondronana ny mpandray rehefa manana an'io sanda io ny saha iray.
 	Leave Equation	Avelao ny Equation
@@ -1273,7 +1273,7 @@ template	Letter	Taratasy
 	Levels:	Ambaratonga:
 	Licence: {licence}. Source: {source}	Fahazoan-dalana: {licence}. Loharano: {source}
 	Light Variations	Variations maivana
-	Light with Outline	Maivana miaraka amin'ny Outline
+	Light with Outline	Mazava misy sisiny
 	Limit	fetra
 	Limit and	Limit ary
 	Limit and\nLog	Mametra ary\nLog
@@ -1291,7 +1291,7 @@ template	Letter	Taratasy
 	Line Numbers	Laharana andalana
 	Line Spacing	Elanelan’andalana
 	Line Spacing Options…	Safidy elanelana andalana…
-	Line spacing:	Ny elanelan'ny tsipika:
+	Line spacing:	Elanelan’andalana:
 	Line Start	Manomboka andalana
 	Linear Diagonal - Bottom Left to Top Right	Diagonal Linear - Ambany havia mankany ambony havanana
 	Linear Diagonal - Bottom Right to Top Left	Diagonal Linear - Ambany havanana mankany ambony havia
@@ -1309,7 +1309,7 @@ template	Letter	Taratasy
 	Link to Previous	Rohy mankany amin'ny teo aloha
 	Link to:	Rohy mankany:
 	Linked style (paragraph and character)	Fomba mifandray (fehintsoratra sy toetra)
-	Links and References	Rohy sy References
+	Links and References	Rohy sy loharano
 	Link…	Rohy…
 	Linux display server	Mpizara fampisehoana Linux
 	List Definition	Famaritana lisitra
@@ -1348,8 +1348,8 @@ template	Letter	Taratasy
 	Malagasy	Malagasy
 	Malaysia	Malezia
 	Manage Sources	Mitantana loharano
-	Manage Styles	Mitantana Styles
-	Manage Styles…	Tantano ny Styles…
+	Manage Styles	Tantanana ireo fomba
+	Manage Styles…	Tantanana ireo fomba…
 	Manual Hyphenation	Fanamafisana an-tsoratra
 	Manual hyphenation is complete.	Vita ny fanoratana tanana.
 	Manual Line Break	Fiatoana andalana manual
@@ -1364,13 +1364,13 @@ template	Letter	Taratasy
 	Mark Index Entry	Mariho ny fidiran'ny Index
 	Mark selected text as:	Mariho hoe:
 	Mark the whole document as:	Mariho ny antontan-taratasy manontolo ho:
-	Mark\nCitation	Mariho\nCitation
-	Mark\nEntry	Mariho\nFidirana
+	Mark\nCitation	Asio marika ny\nloharano voatonona
+	Mark\nEntry	Asio marika ny\nteny fanondroana
 	Markdown (*.md)	Marka (*.md)
 	Markdown Source	Loharano Markdown
 	Markdown Source takes up to 2 MB of text	Ny Loharano Markdown dia maka lahatsoratra hatramin'ny 2 MB
 	Match Case	Hajaina ny sorabaventy sy ny sora-madinika
-	Match case	Raharaha lalao
+	Match case	Hajaina ny sorabaventy sy ny sora-madinika
 	Match Fields	Match saha
 	Match prefix	Tovona mifanandrify
 	Match suffix	Tovana mifanandrify
@@ -1411,8 +1411,8 @@ template	Letter	Taratasy
 	Move Pane: {title}	Afindrao ny tontonana: {title}
 	Move Paragraph Down	Alefaso ny paragrafy midina
 	Move Paragraph Up	Alefaso ny paragrafy ambony
-	Move Past Citation	Afindrao ny Citation taloha
-	Move Past\nCitation	Mandrosoa taloha\nCitation
+	Move Past Citation	Afindra ny loharano voatonona teo aloha
+	Move Past\nCitation	Afindra ny loharano\nvoatonona teo aloha
 	Move Selected Ink	Afindrao ny ranomainty voafantina
 	Move Table by Dragging	Afindrao ny latabatra amin'ny alalan'ny fisarihana
 	Move with Text	Mifindra miaraka amin'ny Text
@@ -1454,13 +1454,13 @@ template	Letter	Taratasy
 	New Label…	Label vaovao…
 	New Paragraph	Paragrafy vaovao
 	New shortcut:	hitsin-dàlana vaovao:
-	New Tab	Tab vaovao
+	New Tab	Kiheba vaovao
 	New Table Style	Fomba latabatra vaovao
 	New Table Style…	Fomba latabatra vaovao…
 	New word	Teny vaovao
 	New Zealand	Nouvelle Zélande
-	New\nComment	Vaovao\nHevitra
-	New\nWindow	Vaovao\n Window
+	New\nComment	Fanehoan-kevitra\nvaovao
+	New\nWindow	Varavarankely\nvaovao
 	Next Comment	Hevitra manaraka
 	Next Field	saha manaraka
 	Next Footnote	Fanamarihana ambany pejy
@@ -1578,9 +1578,9 @@ template	Letter	Taratasy
 	Old menu keys	Fanalahidin'ny sakafo taloha
 	Old menu keys: Alt, {keys}. Keep typing, or press Esc to cancel.	Fanalahidin'ny sakafo taloha: Alt, {keys}. Tohizo ny fanoratana, na tsindrio ny Esc raha hanafoana.
 	On X11, the touchpad follows the mouse wheel speed.	Amin'ny X11, manaraka ny hafainganam-pandehan'ny kodiaran'ny totozy ny touchpad.
-	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Mandeha: mitsambikina mankany amin'ny toerany vaovao ny caret rehefa manoratra na mampiasa ny fanalahidin'ny zana-tsipìka ianao, ary levona ny fanjerany. Mitsambikina: mitsambikina sy miposaka izy.
-	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Amin'ny: WordCraft dia misokatra amin'ny File › Home, miaraka amin'ny antontan-taratasy tsy misy dikany, ny môdely ary ny antontan-taratasinao vao haingana. Off: manokatra antontan-taratasy tsy misy dikany izany.
-	On: words pasted right after . , ; : ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Amin'ny: teny apetaka avy hatrany aorian'ny . , ; : ! sa ? alaivo ny toerana tsy hita eo anoloan'izy ireo. Vonoy mba hametaka kaody, adiresy na angona mitovy amin'ny voadika.
+	On: the caret glides to its new place when you type or use the arrow keys, and its blink fades. Off: it jumps and blinks on and off.	Mandeha: mikisaka moramora ny kitondro rehefa manoratra na mampiasa ny zana-tsipìka ianao, ary miandalana ny fisehony sy ny fanjavonany. Tsy mandeha: mifindra avy hatrany izy ary mipi-maso.
+	On: WordCraft opens on File › Home, with a blank document, the templates and your recent documents. Off: it opens a blank document.	Mandeha: misokatra ao amin’ny « Rakitra › Fandraisana » i WordCraft, ka hita ny antontan-taratasy banga, ny môdely ary ireo antontan-taratasy vao haingana. Tsy mandeha: manokatra antontan-taratasy banga izy.
+	On: words pasted right after . , ; : ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Mandeha: ampiana elanelana eo alohan’ny teny apetaka avy hatrany aorian’ny . , ; : ! na ?. Vonoy ity safidy ity raha hametaka kaody, adiresy na angona araka izay nadika.
 	One	Iray
 	One half	Ny antsasany
 	One label per recipient	Etikety iray isaky ny mpandray
@@ -1591,7 +1591,7 @@ template	Letter	Taratasy
 	Only comments can be added, except in regions marked editable.	Ny fanehoan-kevitra ihany no azo ampiana, afa-tsy any amin'ny faritra voamarika azo ovaina.
 	Only for the selected text	Ho an'ny lahatsoratra voafantina ihany
 	Only form fields can be filled in.	Sahan-drakitra ihany no azo fenoina.
-	only in Outline view	amin'ny fijery Outline ihany
+	only in Outline view	ao amin’ny fijery « Outline » ihany
 	Only in this document	Amin'ity antontan-taratasy ity ihany
 	Only label and number	Etikety sy laharana ihany
 	Only text properties can be changed.	Ny fananana lahatsoratra ihany no azo ovaina.
@@ -1604,11 +1604,11 @@ spacing	Open	Malalaka
 	Open a document first	Sokafy aloha ny antontan-taratasy
 	Open a file with WordCraft's own browser when the system file dialog doesn't appear.	Sokafy ny rakitra miaraka amin'ny navigateur WordCraft manokana rehefa tsy miseho ny fifanakalozan-dresaka momba ny fisie rafitra.
 	Open File	Sokafana ny rakitra
-	Open, and Save As for a document you have not saved yet, start in this folder.	Sokafy, ary tehirizo Raha ny antontan-taratasy mbola tsy voatahiry, manomboka amin'ity lahatahiry ity.
+	Open, and Save As for a document you have not saved yet, start in this folder.	Eto amin’ity lahatahiry ity no manomboka ny « Sokafana » sy ny « Tehirizina amin’ny anarana hafa » raha mbola tsy voatahiry ilay antontan-taratasy.
 	OpenDocument Text (*.odt)	Text OpenDocument (*.odt)
 	Opening print dialog…	Manokatra dinika fanontana…
 	Opens .docx, .doc, .rtf and .odt files and Word templates with WordCraft from now on.	Manokatra rakitra .docx, .doc, .rtf ary .odt ary môdely Word miaraka amin'ny WordCraft manomboka izao.
-	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	Manokatra Settings › Apps Default, izay isafidiananao WordCraft ho an'ny .docx sy ireo karazana antontan-taratasy hafa.
+	Opens Settings › Default apps, where you choose WordCraft for .docx and the other document types.	Sokafana ao Windows ny « Settings › Default apps », izay isafidianana an’i WordCraft ho an’ny .docx sy ireo karazan’antontan-taratasy hafa.
 	Operator Structures	Opérateur Structures
 	Operators	Opérateurs
 	Optional Hyphen	Tsipika azo atao
@@ -1629,7 +1629,7 @@ spacing	Open	Malalaka
 	Outline Level	Ambaratonga drafitra
 	Outline level	Ambaratonga drafitra
 	Outline levels	Ambaratonga drafitra
-	Outline State	State Outline
+	Outline State	Toetry ny fijery « Outline »
 	Outlining	Famaritana
 	Outside border	ivelan'ny sisintany
 	Outside Borders	ivelan'ny sisin-tany
@@ -1640,7 +1640,7 @@ spacing	Open	Malalaka
 	Own name and code	Anarana sy kaody manokana
 	Page Background	Pejy ambadika
 	Page Border	sisintany pejy
-	Page Borders	Pejy sisintany
+	Page Borders	Sisiny haingon’ny pejy
 	Page Break	Fanapahana pejy
 	Page Break Before	Pejy Mialoha
 	Page break before	Pejy tapaka teo aloha
@@ -1668,9 +1668,9 @@ spacing	Open	Malalaka
 	Page {page}	Pejy faha-{page}
 	Page {page} of {total}	Pejy faha-{page} amin’ny {total}
 	PAGE · NUMPAGES · DATE \\@ "MMMM d, yyyy" · AUTHOR · TITLE · SEQ Figure	PEJY · NUMPAGES · DATY \\@ "MMMM d, yyyy" · MPAMARANA · LOHATENY · Sary SEQ
-	Page\nBorders	Pejy\nSisintany
-	Page\nColor	Pejy\nloko
-	Page\nNumber	Pejy\nLaharana
+	Page\nBorders	Sisiny haingon’ny\npejy
+	Page\nColor	Lokon’ny\npejy
+	Page\nNumber	Laharan-pejy
 	Pages in the range	Pejy ao amin'ny faritra
 	Pages like 1-3, 5	Pejy 1-3, 5
 	Pages of bookmark:	Pejin'ny tsoratadidy:
@@ -1686,11 +1686,11 @@ spacing	Open	Malalaka
 	Paragraph Settings	Fepetra paragrafy
 	Paragraph Spacing	elanelana paragrafy
 	Paragraph style	Fomba paragrafy
-	Paragraph Tools	Fitaovana paragrafy
+	Paragraph Tools	Fitaovana ho an’ny andiam-pehezanteny
 	Paragraph Up	Paragrafy ambony
-	Paragraph\nTools	Fehintsoratra\nFitaovana
+	Paragraph\nTools	Fitaovana ho an’ny\nandiam-pehezanteny
 	Paragraphs	Fehintsoratra
-	Paragraph…	Paragrafy…
+	Paragraph…	Andiam-pehezanteny…
 	Paraguay	Paragoay
 	Parentheses	fononteny
 	Parentheses with Separator	Parenthese misy Separator
@@ -1701,10 +1701,10 @@ spacing	Open	Malalaka
 	Paste All	Apetaho daholo
 	Paste as Nested Table	Apetaho toy ny latabatra Nested
 	Paste as:	Apetaho toy ny:
-	Paste Clipboard Item	Apetaho ny singa clipboard
+	Paste Clipboard Item	Apetaka ny singa avy amin’ny fitanana vonjimaika
 	Paste Formatting	Mametaka Formatting
 	Paste function:	Fampiasa mametaka:
-	Paste Special…	Apetaho manokana…
+	Paste Special…	Fametahana manokana…
 	Paste: Keep Text Only	Apetaho: Tazony ny soratra fotsiny
 	Paste: Merge Formatting	Apetaho: Fampifangaroana endrika
 	Pastes the clipboard's picture.	Mametaka ny sarin'ny solaitrabe.
@@ -1713,8 +1713,8 @@ spacing	Open	Malalaka
 	Pens	penina
 	People	Olona
 	Persian	Persiana
-	Personal	manokana
-	Personal Templates	Templates manokana
+	Personal	Manokana
+	Personal Templates	Môdely manokana
 	Personalize	Ataovy manokana
 	Peru	Pero
 	Phonetic Guide	Torolàlana fonetika
@@ -1729,7 +1729,7 @@ spacing	Open	Malalaka
 	Picture Content Control	Fanaraha-maso ny votoatin'ny sary
 	Picture Format	Endrika sary
 	Picture source	Loharano sary
-	Picture Styles	Styles sary
+	Picture Styles	Fomba famolavolana sary
 	Picture transparency	Mangarahara sary
 	Picture watermark	Mari-drano sary
 	Pictures	Sary
@@ -1750,8 +1750,8 @@ spacing	Open	Malalaka
 	Preserve formatting during updates	Tehirizo ny endrika mandritra ny fanavaozana
 	Preset gradients	gradients preset
 	Press a key combination	Tsindrio ny fitambarana fanalahidy
-	Preview Results	Preview Valiny
-	Preview\nResults	Preview\nVokatra
+	Preview Results	Topi-mason’ny vokatra
+	Preview\nResults	Topi-mason’ny\nvokatra
 	Previous 1 or More	1 teo aloha na mihoatra
 	Previous Comment	Hevitra teo aloha
 	Previous Field	saha teo aloha
@@ -1768,11 +1768,12 @@ spacing	Open	Malalaka
 	Print job submitted: spooled {count} sheet(s)	Asa fanontana natolotra: spooled {count} sheet(s)
 	Print job submitted: {receipt}	Asa fanontana natolotra: {receipt}
 	Print Layout	Fandaminana ho an’ny fanontana
-	Print Markup	Atontao miaraka amin’ny mariky ny fanovana
+	Print Markup	Atonta miaraka amin’ny mariky ny fanovana
 	Print Preview	Topi-mason’ny fanontana
 	Print settings	Fanovana fanontana
 	Print the page color	Soraty ny lokon'ny pejy
 	Print to PDF	Manonta amin'ny PDF
+	Print\nLayout	Fandaminana ho\nan’ny fanontana
 	Printer default	Mpanonta printy default
 	Printer discovery failed.	Tsy nahomby ny fahitana mpanonta.
 	Printing cancelled. Nothing was sent to the printer.	Nofoanana ny fanontana. Tsy nisy na inona na inona nalefa tany amin'ny mpanonta.
@@ -1800,7 +1801,7 @@ spacing	Open	Malalaka
 	Puerto Rico	Porto Rico
 	Put the caret in a content control first.	Apetraho amin'ny fanaraha-maso votoaty aloha ny caret.
 	Put the caret in a table first.	Ataovy anaty latabatra aloha ny caret.
-	Put the default commands back on the Quick Access Toolbar?	Avereno ao amin'ny Quick Access Toolbar ny baiko mahazatra?
+	Put the default commands back on the Quick Access Toolbar?	Haverina ao amin’ny fitaovana idirana haingana ve ireo baiko raikitra?
 	Quick Access Toolbar	Fitaovana idirana haingana
 	Quick Parts	Ampahany haingana
 	Quick Tables	Tabilao efa voaomana
@@ -1811,7 +1812,7 @@ spacing	Open	Malalaka
 	Read Mode	Fomba famakiana
 	Read Only	Vakiana fotsiny
 	Read\nAloud	Vakio mafy\n
-	Read\nMode	Vakio\nMode
+	Read\nMode	Fomba\nfamakiana
 	Reading	Famakiana
 	Reading Column Width	Sakan'ny tsanganana famakiana
 	Reading Highlight	Famakiana Misongadina
@@ -1864,11 +1865,11 @@ spacing	Open	Malalaka
 	Remove Extra Spaces	Esory ny habaka fanampiny
 	Remove field	Esory ny saha
 	Remove Footer	Esory ny Footer
-	Remove from Quick Access Toolbar	Esory amin'ny Quick Access Toolbar
+	Remove from Quick Access Toolbar	Esorina amin’ny fitaovana idirana haingana
 	Remove gradient stop	Esory ny fijanonan'ny gradient
 	Remove Header	Esory ny Lohateny
 	Remove Hyperlink	Esory ny rohy Hyper
-	Remove Language Pack	Esory ny Language Pack
+	Remove Language Pack	Esorina ny fonosam-piteny
 	Remove Leading Spaces	Esory ny toerana voalohany
 	Remove Line Breaks	Esory ny fiatoana andalana
 	Remove my name from comments, changes and file properties when saving	Esory ny anarako amin'ny fanehoan-kevitra, fanovana ary fananana rakitra rehefa mitahiry
@@ -1893,12 +1894,12 @@ spacing	Open	Malalaka
 	Repeating Section Content Control	Fizarana miverimberina fanaraha-maso votoaty
 	Replace All	Soloina daholo
 	Replace as you type	Soloy rehefa manoratra ianao
-	Replace Document Text	Soloy ny soratry ny antontan-taratasy
-	Replace file	Soloy ny rakitra
+	Replace Document Text	Soloina ny soratry ny antontan-taratasy
+	Replace file	Soloina ny rakitra
 	Replace it with this document, or cancel and use Save As to keep both.	Soloina amin’ity antontan-taratasy ity ilay rakitra, na ajanona ny asa ary safidina ny « Tehirizina amin’ny anarana hafa » raha hotazonina izy roa.
 	Replace text as you type	Soloy lahatsoratra rehefa manoratra ianao
-	Replace with:	Soloy amin'ny:
-	Replace…	Soloy…
+	Replace with:	Soloina amin’ny:
+	Replace…	Soloina…
 	Replay	Avereno
 	Research	Fikarohana
 	Researcher	Mpikaroka
@@ -1907,12 +1908,12 @@ spacing	Open	Malalaka
 	Reset Character Formatting	Avereno ny fandrafetana toetra
 	Reset Crop	Avereno ny sary manontolo
 	Reset Default Formatting	Avereno ny format Default
-	Reset Graphic	Avereno ny sary
+	Reset Graphic	Averina amin’ny laoniny ny sary
 	Reset Paragraph Formatting	Avereno ny fandrafetana paragrafy
 	Reset Picture	Reset sary
 	Reset tips	Avereno ny toro-hevitra
 	Reset to Normal	Avereno amin'ny Normal
-	Reset\nGraphic	Avereno\nGraphique
+	Reset\nGraphic	Averina amin’ny\nlaoniny ny sary
 	Resize Pane	Hanova ny haben'ny Pane
 	Resize Table by Dragging	Hanova ny latabatra amin'ny alalan'ny fisarihana
 	Resolve	Manapa-kevitra
@@ -1923,17 +1924,18 @@ spacing	Open	Malalaka
 	Restart list after:	Avereno indray ny lisitra aorian'ny:
 	Restore opens an unsaved copy. Your original file stays unchanged.	Manokatra kopia tsy voatahiry ny Restore. Tsy miova ny rakitrao voalohany.
 	Restrict Editing	Fepetra ny fanitsiana
-	Restrict\nEditing	Fepetra\nNy fanovana
+	Restrict\nEditing	Fepetra ny\nfanitsiana
 	Results	Vokatra
 	Return address labels	Avereno ny etikety adiresy
 	Return address:	Adiresy fiverenana:
 	Revert “{name}” to the last saved version? Your changes will be lost.	Haverina amin’ny kinova farany voatahiry ve ny “{name}”? Ho very ny fanovanao.
 	Reviewing	Famerenana
-	Reviewing Pane	Review Pane
+	Reviewing Pane	Tontonana fandinihana
 	Reviewing — edits become suggestions	Famerenana — lasa soso-kevitra ny fanovana
 	Revised document	Taratasy nohavaozina
 	Rewinding. Tell me when to stop.	Famerenana. Lazao ahy ny fotoana hijanonana.
-	Ribbon and Quick Access Toolbar:	Ribbon sy Quick Access Toolbar:
+	Ribbon	Fehin-fitaovana
+	Ribbon and Quick Access Toolbar:	Fehin-fitaovana sy fitaovana idirana haingana:
 	Ribbon tabs	Kiheban’ny fehin-fitaovana
 	Rich Text Content Control	Fanaraha-maso votoaty manankarena
 	Rich Text Format (*.rtf)	Endrika soratra manankarena (*.rtf)
@@ -1982,7 +1984,7 @@ spacing	Open	Malalaka
 	Save these pages as PDF…	Tehirizo ho PDF ireo pejy ireo…
 	Saved. Edits in the formatted view meant writing the Markdown out again, so its own layout wasn't kept.	Voavonjy. Ny fanovana amin'ny fomba fijery voalamina dia midika fa nanoratra ny Markdown indray, ka tsy notazonina ny fisehon'izy ireo.
 	Saved. Saved again. Still saved. It's very saved.	Voavonjy. Voavonjy indray. Mbola voavonjy. Tena voavonjy.
-	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	Mitahiry môdely .dotx ao amin'ny lahatahiry môdely anao. Miseho ao amin'ny File › New under Personal.
+	Saves a .dotx template in your templates folder. It shows up in File › New under Personal.	Tehirizina ao amin’ny lahatahiry môdely ny môdely .dotx. Miseho ao amin’ny « Rakitra › Vaovao », eo ambanin’ny « Manokana », izy.
 	Saving {name} was cancelled, so it is still open and nothing was lost.	Nofoanana ny fitahirizana {name}, noho izany dia mbola misokatra ary tsy misy very.
 	Sayings	Ohabolana
 	Sayings:	Fiteny:
@@ -1990,7 +1992,7 @@ spacing	Open	Malalaka
 	Scale Font Sizes	Haben'ny endritsoratra
 	Scale to paper size	Ampifanaraho amin'ny haben'ny taratasy
 	Scatter	Miparitaka
-	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Ecran ihany. Mitahiry ny lokony ny laharan-taratasy, ny fanontana ary ny fanondranana. Pejy maizimaizina sy loko mibaribary amin'ny Read Mode no atao laharam-pahamehana.
+	Screen only. Document backgrounds, printing and exports keep their colours. Dark page and explicit Read Mode colours take precedence.	Eo amin’ny efijery ihany. Mitazona ny lokony ny lafiky ny antontan-taratasy, ny vokatra atonta ary ny vokatra aondrana. Laharam-pahamehana ny pejy maizina sy ny loko voafidy ao amin’ny « Fomba famakiana ».
 	Screen only. Subpixel smoothing makes the edges of page text finer sideways, with faint colour in them, and takes longer to draw. Printing and exports are unchanged.	Ecran ihany. Ny fanamafisam-peo amin'ny subpixel dia mahatonga ny sisin'ny lahatsoratra amin'ny pejy ho tsara kokoa amin'ny sisiny, miaraka amin'ny loko manjavozavo ao anatiny, ary maharitra kokoa ny fanaovana sary. Tsy miova ny fanontana sy fanondranana.
 	Screen Paper Color	Loko taratasy amin'ny efijery
 	Screen paper color:	Loko taratasy amin'ny efijery:
@@ -2074,12 +2076,12 @@ spacing	Open	Malalaka
 	Serbian (Latin)	Serba (latina)
 	Series name	Anaran'ny andiany
 	Series {n}	Andiany {n}
-	Set As Default	Ataovy ho Default
-	Set as default	Ataovy safidy raikitra
-	Set As Default (Font)	Ataovy ho Default (Endri-tsoratra)
-	Set As Default (Page Setup)	Ataovy ho Default (Fanamboarana pejy)
-	Set As Default (Paragraph)	Ataovy ho Default (andininy)
-	Set as Default Language	Apetraka ho Fiteny Default
+	Set As Default	Atao safidy raikitra
+	Set as default	Atao safidy raikitra
+	Set As Default (Font)	Atao safidy raikitra (Endri-tsoratra)
+	Set As Default (Page Setup)	Atao safidy raikitra (Fikirakirana pejy)
+	Set As Default (Paragraph)	Atao safidy raikitra (Andiam-pehezanteny)
+	Set as Default Language	Atao fiteny raikitra
 	Set Character Formatting	Mametraha endrika endrika
 	Set Date	Mametraha Daty
 	Set Equation	Mametraha Equation
@@ -2089,7 +2091,7 @@ spacing	Open	Malalaka
 	Set Proofing Language	Farito ny fiteny hohamarinina
 	Set Proofing Language…	Mametraha fiteny porofo…
 	Set the colors in the Text Pane to use custom colors.	Mametraha loko ao amin'ny Text Pane mba hampiasana loko manokana.
-	set your name in File › Options	apetraho ao amin'ny File › Options ny anaranao
+	set your name in File › Options	Apetraka ao amin’ny « Rakitra › Safidy » ny anaranao
 	Setting:	Fametrahana:
 	Shadow, glow and soft edges	Aloka, mamirapiratra ary malefaka sisiny
 	Shape color	Loko endrika
@@ -2108,7 +2110,7 @@ spacing	Open	Malalaka
 	Show changes at:	Aseho ny fanovana amin’ny:
 	Show changes in:	Aseho ny fanovana ao amin’ny:
 	Show Comments	Aseho ny fanehoan-kevitra
-	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	Asehoy ny antontan-taratasy miaraka amin'ny lokony mivadika, toy ny View › Switch Modes. Ny tahiry, ny fanontana ary ny PDF dia tsy miova.
+	Show documents with their colours inverted, like View › Switch Modes. Saving, printing and PDFs are unchanged.	Aseho amin’ny loko mivadika ny antontan-taratasy, toy ny ao amin’ny « Fijery › Ovaina ny fomba fijery ». Tsy miova ny rakitra tehirizina, ny fanontana ary ny PDF.
 	Show every bibliography field	Asehoy ny saha rehetra momba ny bibliographie
 	Show First Line Only	Aseho ny andalana voalohany ihany
 	Show in the Styles gallery	Aseho ao amin’ny lisitry ny fomba
@@ -2140,7 +2142,7 @@ spacing	Open	Malalaka
 	Show the equation on a line of its own	Asehoy amin'ny tsipika iray ny equation
 	Show the mini toolbar when text is selected	Asehoy ny bara fitaovana kely rehefa voafantina ny lahatsoratra
 	Show the ribbon	Aseho ny fehin-fitaovana
-	Show the Start screen when WordCraft starts	Asehoy ny efijery Start rehefa manomboka ny WordCraft
+	Show the Start screen when WordCraft starts	Aseho ny « Fandraisana » rehefa manomboka i WordCraft
 	Show the tips you asked not to see again.	Asehoy ireo torohevitra nangatahinao mba tsy ho hita intsony.
 	Show {row}	Aseho ny {row}
 	Show/Hide ¶	Aseho/Afenina ¶
@@ -2161,7 +2163,7 @@ spacing	Open	Malalaka
 	Shrink Font 1 Point	Ahenao isa 1 isa
 	Shrink text	Ahena ny lahatsoratra
 	Side to Side	Mifanila
-	Side\nto Side	Lafiny\ny sisiny
+	Side\nto Side	Mifanila
 	Sidebar	Tontonana an-tsisiny
 	Sides of a right triangle	Lafin'ny telozoro havanana
 	Signature Line	tsipika sonia
@@ -2224,7 +2226,7 @@ spacing	Open	Malalaka
 	Specify height:	Lazao ny haavony:
 	Speech	Kabary
 	Spelling & Grammar	Tsipelina & fitsipi-pitenenana
-	Spelling &\nGrammar	Tsipelina &\nGrammar
+	Spelling &\nGrammar	Tsipelina &\nfitsipi-pitenenana
 	Spelling and Grammar	Tsipelina sy fitsipi-pitenenana
 	Spelling and grammar are checked in English (United States).	Voamarina amin'ny teny anglisy (Etazonia) ny tsipelina sy ny fitsipi-pitenenana.
 	Spelling and grammar are checked in {language}.	Voamarina amin'ny {language} ny tsipelina sy ny fitsipi-pitenenana.
@@ -2243,11 +2245,11 @@ spacing	Open	Malalaka
 	Standard Colors	Loko mahazatra
 	Start	Atombohy
 	Start Enforcing Protection	Atombohy ny fampiharana ny fiarovana
-	Start Mail Merge	Manomboka Mail Merge
-	Start Mail\nMerge	Atombohy mailaka\nAtambatra
+	Start Mail Merge	Atomboka ny fampitambarana taratasy
+	Start Mail\nMerge	Atomboka ny\nfampitambarana taratasy
 	State	Fanjakana
 	Statement   5.50" × 8.50"	Fanambarana 5.50" × 8.50"
-	Status bar	Sata bar
+	Status bar	Tsipika manondro ny toetry ny antontan-taratasy
 	Status bar count:	Isan'ny sata mifehy:
 	Status count	Isan'ny sata
 	Still there? I can hear you thinking.	Mbola ao? Henoko mieritreritra ianao.
@@ -2298,9 +2300,9 @@ spacing	Open	Malalaka
 	Swahili	swahili
 	Swap footnotes and endnotes	Ampifamadiho ny fanamarihana ambany pejy sy ny fanamarihana farany
 	Swedish	Soedoà
-	Switch Modes	Hanova maody
+	Switch Modes	Ovaina ny fomba fijery
 	Switch Windows	Hanova Windows
-	Switch\nModes	Miova\nMody
+	Switch\nModes	Ovaina ny\nfomba fijery
 	Switzerland	Soisa
 	Synchronous Scrolling	Fikirakirana ny fihodinana miaraka
 	System dictionary	Rakibolana rafitra
@@ -2322,14 +2324,14 @@ spacing	Open	Malalaka
 	Table of Contents Options	Safidy lisitry ny atiny
 	Table of Contents Styles	Lohahevitra momba ny votoatiny
 	Table of Figures	Latabatra tarehimarika
-	Table of\nContents	Latabatra ny\nVatiny
+	Table of\nContents	Fizahan-takelaka
 	Table Properties	Toetran’ny tabilao
-	Table Properties…	Toetran'ny latabatra…
+	Table Properties…	Toetran’ny tabilao…
 	Table Row Height	Haavo andalana
 	Table size	Haben'ny latabatra
 	Table Style Options	Safidy Style Table
 	Table Styles	Fomba famolavolana tabilao
-	Table styles are edited from Table Design.	Ny endrika latabatra dia novaina avy amin'ny Table Design.
+	Table styles are edited from Table Design.	Ahitsy ao amin’ny « Volavolan’ny tabilao » ireo fomba famolavolana tabilao.
 	Tabloid   11.00" × 17.00"	Tabloid 11.00" × 17.00"
 	Tabs…	Tab…
 	Tabular List	Lisitry ny tabilao
@@ -2340,8 +2342,8 @@ spacing	Open	Malalaka
 	TC entry fields	TC fidirana saha
 	Technology	Teknolojia
 	Tell me when a document's missing fonts can be downloaded	Lazao ahy rehefa azo alaina ny endritsoratra tsy hita
-	Template	Modely
-	Templates and Add-ins	Templates sy Add-ins
+	Template	Môdely
+	Templates and Add-ins	Môdely sy fanampin’ny rindrankajy
 	Templates you save in your templates folder show up here.	Ireo môdely tehirizinao ao amin'ny lahatahiry môdely dia miseho eto.
 	Text Box	Boaty misy soratra
 	Text box frame	Frame boaty lahatsoratra
@@ -2349,12 +2351,12 @@ spacing	Open	Malalaka
 	text boxes can't go inside a text box	tsy afaka miditra anaty boaty lahatsoratra ny boaty lahatsoratra
 	Text Color	Lokon’ny soratra
 	Text cursor	Kursor lahatsoratra
-	Text Direction	Direction Text
+	Text Direction	Fitodiky ny soratra
 	Text direction	Torolàlana lahatsoratra
 	Text Effects	Efekta amin’ny soratra
 	Text Effects and Typography	Text Effects sy Typography
 	Text Fill	Famenoana soratra
-	Text from File	Lahatsoratra avy amin'ny File
+	Text from File	Soratra avy amin’ny rakitra
 	Text Highlight Color	Loko manasongadina lahatsoratra
 	Text in a missing font is shown in another font, so it may not look as it was written. The downloads are free of charge.	Ny lahatsoratra amin'ny endritsoratra tsy hita dia aseho amin'ny endritsoratra hafa, ka mety tsy hitovy amin'ny nanoratana azy. Maimaim-poana ny fampidinana.
 	Text indent at:	Indent lahatsoratra amin'ny:
@@ -2370,8 +2372,8 @@ spacing	Open	Malalaka
 	Text watermark	mari-pamantarana soratra
 	Text Wrapping	Famonosana lahatsoratra
 	Text wrapping	Famonosana lahatsoratra
-	Text\nBox	Text\nBoaty
-	Text\nDirection	Text\nTori-dalana
+	Text\nBox	Boaty misy\nsoratra
+	Text\nDirection	Fitodiky ny\nsoratra
 	That format doesn't keep everything, so the document is still open. Save it as a Word document (.docx) to go on.	Io endrika io dia tsy mitazona ny zava-drehetra, noho izany dia mbola misokatra ny antontan-taratasy. Tehirizo ho antontan-taratasy Word (.docx) hanohizana azy.
 	That password isn't right. Check it (passwords are case-sensitive) and try again.	Tsy mety io tenimiafina io. Hamarino izany (ny tenimiafina dia saro-pady) ary andramo indray.
 	That place is no longer in the document.	Tsy ao anaty antontan-taratasy intsony io toerana io.
@@ -2403,7 +2405,7 @@ spacing	Open	Malalaka
 	The recipient-list field that fills each part of an address block and greeting line.	Ny saha lisitry ny mpandray izay mameno ny ampahany tsirairay amin'ny sakana adiresy sy andalana fiarahabana.
 	The spelling and grammar check is complete.	Vita ny fanamarinana tsipelina sy fitsipi-pitenenana.
 	The spelling and hyphenation data WordCraft uses, and their licences.	Ny angon-drakitra momba ny tsipelina sy ny hyphenation izay ampiasain'ny WordCraft, ary ny fahazoan-dàlana.
-	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Tsy azo vakina ny rakibolana tsipelina ho an'ny {language}, ka tsy voamarika. File: {file}. Antony: {reason}
+	The spelling dictionary for {language} couldn't be read, so it isn't checked. File: {file}. Reason: {reason}	Tsy azo vakina ny rakibolana tsipelina ho an’ny {language}, ka tsy voamarina ny tsipeliny. Rakitra: {file}. Antony: {reason}
 	the Spike is empty	foana ny Spike
 	The system file dialog isn't available, so WordCraft shows its own. To get the system dialog, install a file chooser portal (such as xdg-desktop-portal-gtk) or zenity.	Tsy misy ny fifanakalozan-dresaka momba ny rakitra rafitra, noho izany dia asehon'ny WordCraft ny azy. Mba hahazoana ny fifanakalozan-kevitra momba ny rafitra dia apetraho ny vavahadin-tserasera mpifidy rakitra (toy ny xdg-desktop-portal-gtk) na zenity.
 	The text at the insertion point is marked Do not check spelling or grammar.	Ny lahatsoratra eo amin'ny teboka fampidirana dia misy marika Aza asiana tsipelina na fitsipi-pitenenana.
@@ -2433,7 +2435,7 @@ spacing	Open	Malalaka
 	this diagram can't be edited	tsy azo ovaina ity kisary ity
 	this diagram was made in another program: WordCraft shows it but can't edit it	ity diagram ity dia natao tamin'ny programa hafa: WordCraft dia mampiseho azy fa tsy afaka manova azy
 	This document	Ity antontan-taratasy ity
-	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Ity antontan-taratasy ity dia misy atiny tsy tazonin'ny Markdown. Ny fanovana ny lahatsoratra eto dia manala azy; ny iray Undo dia mamerina azy avy eo.
+	This document has content Markdown can't hold. Changing the text here removes it; one Undo afterwards brings it back.	Misy votoaty tsy zakan’ny Markdown ity antontan-taratasy ity. Raha ovaina eto ny soratra dia hoesorina izany; tsindrio indray mandeha ny « Foanana » mba hamerenana azy.
 	This document has no custom properties.	Ity antontan-taratasy ity dia tsy manana fananana manokana.
 	This document only?	Ity antontan-taratasy ity ihany?
 	This field has no options.	Tsy misy safidy ity saha ity.
@@ -2475,10 +2477,10 @@ preview	Title	Lohateny
 	Touchpad scroll speed:	Hafainganam-boky touchpad:
 	Track Changes	Arahina ny fanovana
 	Track Changes Options	Safidy fanarahana ny fanovana
-	Track Changes: On	Mandeha ny fanarahana ny fanovana
+	Track Changes: On	Arahina ny fanovana: mandeha
 	Track formatting	Fandrafetana lalana
-	Track\nChanges	Track\nFiovana
-	Track\nChanges ✓	Track\nFiovana ✓
+	Track\nChanges	Arahina ny\nfanovana
+	Track\nChanges ✓	Arahina ny\nfanovana ✓
 	Tracked changes	Narahina fiovana
 	Trademark	marika
 	Trademark Sign	Famantarana marika
@@ -2491,7 +2493,7 @@ preview	Title	Lohateny
 	Trust Center	Foibe fitokisana
 	Tue	Talata
 	Turkish	Tiorka
-	turn on View Side by Side first	Alefaso aloha ny View Side by Side
+	turn on View Side by Side first	Alefa aloha ny « Aseho mifanila »
 	Turning object	Mihodina zavatra
 	Two	roa
 	Two-sided printing	Fanontam-pirinty roa lafiny
@@ -2545,7 +2547,7 @@ preview	Title	Lohateny
 	Update fields before printing	Fanavaozana saha alohan'ny fanontana
 	Update Index	Fanondroana fanavaozana
 	Update Style to Match Selection	Fanavaozana ny fomba hifanaraka amin'ny fifantenana
-	Update Styles from Template	Fanavaozana ny Styles avy amin'ny Template
+	Update Styles from Template	Havaozina araka ny môdely ireo fomba
 	Update Table	Fanavaozana latabatra
 	Update Table of Figures	Fanavaozana ny tabilao misy tarehimarika
 	Update to Match	Fanavaozana ny Match
@@ -2577,8 +2579,8 @@ preview	Title	Lohateny
 	View Alt Text…	Jereo ny Alt Text…
 	View and edit the document's custom properties.	Jereo sy kitiho ny fananana manokana an'ny antontan-taratasy.
 	View Gridlines	Jereo ny Gridlines
-	View Side by Side	Jereo mifanila
-	View › Focus hides everything but your words. I'll wait outside.	Jereo › Focus dia manafina ny zava-drehetra afa-tsy ny teninao. Hiandry any ivelany aho.
+	View Side by Side	Aseho mifanila
+	View › Focus hides everything but your words. I'll wait outside.	Ny « Fijery › Mifantoka » dia manafina ny zava-drehetra afa-tsy ny soratrao. Hiandry any ivelany aho.
 	Viewing	Mijery
 	Viewing — view the file but make no changes	Fijerena - jereo ny rakitra fa aza manova
 	Visual effects	Vokatra hita maso
@@ -2588,10 +2590,11 @@ preview	Title	Lohateny
 	Wait for the print job to finish submitting before closing.	Miandrasa mandra-pahavitan'ny asa fanontana alohan'ny hanakatona.
 	Waiting for the save to finish…	Miandry ny fitehirizana ho vita…
 	Waiting for Zotero…	Miandry Zotero…
-	Warm Gradient with Outline	Gradient mafana miaraka amin'ny Outline
+	Warm Gradient with Outline	Fifindran-doko mafana misy sisiny
 	Warnings ({n})	Fampitandremana ({n})
 	Web Layout	Fandaminana ho an’ny tranonkala
 	Web page (*.html)	Pejin-tranonkala (*.html)
+	Web\nLayout	Fandaminana ho\nan’ny tranonkala
 	West	Andrefana
 	When this document was first created	Rehefa noforonina voalohany ity antontan-taratasy ity
 	When this document was most recently printed	Rehefa natao pirinty vao haingana io antontan-taratasy io
@@ -2621,7 +2624,7 @@ preview	Title	Lohateny
 	Words only	Teny ihany
 	Wrap Text	Fonosana lahatsoratra
 	Wrap Text Sides	Fonosana ny lafiny soratra
-	Wrap\nText	Fonosana\nText
+	Wrap\nText	Fonosana\nlahatsoratra
 	Write & Insert Fields	Soraty & Asio saha
 	Write a reply	Manorata valiny
 	Writer's block? I find staring at the cursor helps. It's been blinking at me for years.	Sakan'ny mpanoratra? Hitako fa manampy ny mijery ny cursor. Efa an-taonany maro izy io no nitsilopilopy tamiko.
@@ -2636,7 +2639,7 @@ preview	Title	Lohateny
 	Your system doesn't report an animation setting, so animation effects stay on.	Tsy mitatitra firafitry ny animation ny rafitrao, noho izany dia mijanona ny fiantraikan'ny animation.
 	Your system has animation effects turned off.	Voavono ny vokatry ny sarimiainao ny rafitrao.
 	Your system has animation effects turned on.	Misy fiantraikany amin'ny animation ny rafitrao.
-	Zoom to	Zoom amin'ny
+	Zoom to	Haben’ny fijery:
 	Zotero: cancelled	Zotero: nofoanana
 	Zotero: done	Zotero: vita
 	{added}; {count} couldn't be read: {names}	{added}; {count} tsy voavaky: {names}
@@ -2649,7 +2652,7 @@ preview	Title	Lohateny
 	{count} of {total} pages will print	{count} amin'ny {total} pejy dia hanonta
 	{count} of {total} recipients will be merged.	{count} amin'ny {total} mpandray dia hatambatra.
 	{field}, record {n}	{field}, firaketana {n}
-	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	{font} dia tsy napetraka amin'ity solosaina ity, noho izany dia aseho ao amin'ny {shown} ny lahatsorany. Ny fiatoana andalana sy ny isan'ny pejy dia mety tsy mitovy amin'ny toerana nanaovana ilay antontan-taratasy. Raha manana ny rakitra ianao dia ampio miaraka amin'ny Add Font… any amin'ny faran'ity lisitra ity.
+	{font} isn't installed on this computer, so its text is shown in {shown}. Line breaks and page count can differ from where the document was made. If you have the font file, add it with Add Font… at the end of this list.	Tsy napetraka amin’ity solosaina ity ny {font}, ka {shown} no endri-tsoratra anehoana ny soratra. Mety hiova ny fahatapahan’ny andalana sy ny isan’ny pejy. Raha manana ny rakitry ny endri-tsoratra ianao, dia safidio ny « Ampiana endri-tsoratra… » any amin’ny faran’ity lisitra ity.
 	{group} settings	Fikirana {group}.
 	{key} checks the spelling and grammar of the whole document.	{key} dia manamarina ny tsipelina sy ny fitsipi-pitenenan'ny antontan-taratasy manontolo.
 	{key} counts your words, characters and paragraphs.	{key} dia manisa ny teninao, ny toetranao ary ny fehintsoratrao.
@@ -2669,7 +2672,7 @@ preview	Title	Lohateny
 	{language}: WordCraft doesn't check spelling or grammar in this language yet.	{language}: WordCraft dia tsy mbola manamarina tsipelina na fitsipi-pitenenana amin'ity fiteny ity.
 	{language}: {file} (unreadable: {reason})	{language}: {file} (tsy azo vakina: {reason})
 	{names} and {n} more	{names} sy {n} hafa
-	{name} already exists. Choose Save again to replace it.	Efa misy ny {name}. Safidio indray ny Save mba hanoloana azy.
+	{name} already exists. Choose Save again to replace it.	Efa misy ny {name}. Safidio indray ny « Tehirizina » mba hanoloana azy.
 	{name} is protected with a password.	{name} dia voaaro amin'ny tenimiafina.
 	{name} options	{name} safidy
 	{name} wasn't found.	{name} tsy hita.

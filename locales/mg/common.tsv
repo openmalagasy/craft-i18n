@@ -91,7 +91,7 @@ theme	Appearance	Fisehoana
 	Columns	Tsanganana
 	Columns:	Tsanganana:
 	Combine	Atambatra
-	Commands:	baiko:
+	Commands:	Baiko:
 	Comment	Fanehoan-kevitra
 	Comments	Fanehoan-kevitra
 	Commits	Manome
@@ -167,11 +167,11 @@ theme	Appearance	Fisehoana
 	First commit	Fanoloran-tena voalohany
 	Flip Horizontal	Atsipazo mitsivalana
 	Flip Vertical	Atsimbadiho mitsangana
-	Focus	mifantoka
+	Focus	Mifantoka
 	Folder	Lahatahiry
 	Font	Endri-tsoratra
 	Font Size	Haben’ny soratra
-	Font:	endritsoratra:
+	Font:	Endri-tsoratra:
 	Fonts	Endri-tsoratra
 	Format	Endrika
 	Format:	endrika:
@@ -203,7 +203,7 @@ theme	Appearance	Fisehoana
 	Insert	Ampidirina
 	Inspect Document	Dinihina ny antontan-taratasy
 	Interface language	Fitenin’ny rindrankajy
-	Interface Theme	Lohahevitra Interface
+	Interface Theme	Lohahevitry ny rindrankajy
 	Intersection	fihaonan-dalana
 	Italian	italiana
 	Italic	Soratra misompirana
@@ -229,7 +229,7 @@ theme	Appearance	Fisehoana
 	Light	Mazava
 	Line	tsipika
 	Line delta	Delta tsipika
-	Line spacing	Ny elanelan'ny tsipika
+	Line spacing	Elanelan’andalana
 	Lines	tsipika
 	Lines +/−	Andalana +/−
 	Lines added	Niampy andalana
@@ -259,7 +259,7 @@ theme	Appearance	Fisehoana
 	New	Vaovao
 	New Document	Antontan-taratasy vaovao
 	New document	Antontan-taratasy vaovao
-	New from Template	Vaovao avy amin'ny Template
+	New from Template	Vaovao avy amin’ny môdely
 	New Group	Vondrona vaovao
 	New Style…	Fomba vaovao…
 	New Window	Varavarankely vaovao
@@ -275,8 +275,9 @@ theme	Appearance	Fisehoana
 	None	Tsy misy
 	Normal	Mahazatra
 	Odd pages only	Pejy hafahafa ihany
-	Off	Miala
+	Off	Tsy mandeha
 	OK	Ekena
+	On	Mandeha
 	Open	Sokafana
 	Open…	Sokafana…
 	Options	Safidy
@@ -338,7 +339,7 @@ theme	Appearance	Fisehoana
 	Revert	Averina amin’ny kinova voatahiry
 	Review	Fandinihana
 	Right	Ankavanana
-	Right:	havanana:
+	Right:	Ankavanana:
 	Rotate	Ahodina
 	Rotation	Fihodinana
 	Rotation:	Fihodinana:
@@ -361,7 +362,7 @@ theme	Appearance	Fisehoana
 	Selected pages	Pejy voafantina
 	Selection	Safidy voamarika
 	Send Backward	Alefaso Mihemotra
-	Set as Default	Ataovy ho Default
+	Set as Default	Atao safidy raikitra
 	Settings	Fikirana
 	Settings…	Fikirana…
 	Shadow	Aloka
@@ -402,9 +403,9 @@ theme	Appearance	Fisehoana
 	Table style	Fomba latabatra
 	Tables	Tabilao
 	Tabs	Kiheba
-	Templates	Modely
+	Templates	Môdely
 	Text	Soratra
-	Text:	Lahatsoratra:
+	Text:	Soratra:
 	The passwords don't match.	Tsy mifanentana ny tenimiafina.
 	Theme	Lohahevitra
 	Thickness	hateviny

@@ -87,11 +87,8 @@ theme	Appearance
 	Contains
 	Continue
 	Contributors
-	Convert
 	Copies
-	Copy
 	Country
-	Create
 	Crop
 	Current page
 	Custom
@@ -111,7 +108,6 @@ theme	Appearance
 	Diamond
 	Direction:
 	Discard
-	Display
 	Display name
 	Document
 	Document Title
@@ -303,7 +299,6 @@ theme	Appearance
 	Rectangle
 	Rectangular
 	Red
-	Redo
 	Refresh
 	Relaxed
 	Remove
@@ -413,7 +408,6 @@ theme	Appearance
 	Untitled
 	Up
 	Update
-	UPPERCASE
 	Value
 	Value:
 	Vertical
@@ -433,9 +427,6 @@ theme	Appearance
 	Yes
 	Your changes will be lost if you don't save them.
 	Zoom
-	Zoom In
-	Zoom Out
-@plural	{n} byte|{n} bytes
 @plural	{n} commit|{n} commits
 @plural	{n} item|{n} items
 @plural	{n} Layer|{n} Layers

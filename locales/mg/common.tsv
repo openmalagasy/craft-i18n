@@ -17,27 +17,27 @@
 	About	Momba an’i WordCraft
 	Accessibility	Fahazoan’ny rehetra mampiasa
 	Actual Size	Tena habeny
-	Add	Ampio
-	Add a comment	Manampia fanehoan-kevitra
-	Add to Dictionary	Ampio amin'ny rakibolana
-	Adjust	Ahitsio
+	Add	Ampiana
+	Add a comment	Ampiana fanehoan-kevitra
+	Add to Dictionary	Ampiana ao amin’ny rakibolana
+	Adjust	Ahitsy
 	Advanced	Safidy mandroso
-	Align	Ahitsio
-	Align Left	Alaharo ankavia
-	Align Right	Alaharo ankavanana
-	Align Text	Ahitsio Text
+	Align	Alahatra
+	Align Left	Alahatra ankavia
+	Align Right	Alahatra ankavanana
+	Align Text	Alahatra ny soratra
 	Alignment	Fampilaharan-tsoratra
-	Alignment:	Ahitsio
+	Alignment:	Fampilaharan-tsoratra:
 	All	Rehetra
-	All Caps	Caps rehetra
+	All Caps	Sorabaventy avokoa
 	All files	Ny rakitra rehetra
 	All pages	Pejy rehetra
 	Always	Foana
 	Animation	Sarimiaina
 theme	Appearance	Fisehoana
-	Apply	Ampiharo
-	Apply Character Style	Ampiharo ny endri-tsoratra
-	Apply to:	Ampiharo amin'ny:
+	Apply	Ampiharina
+	Apply Character Style	Ampiharina ny fomba fanoratana
+	Apply to:	Ampiharina amin’ny:
 	Area	Faritra
 	Arrange	Mandamina
 	Arrow	zana-tsipìka
@@ -59,7 +59,7 @@ theme	Appearance	Fisehoana
 	Borders	Sisiny
 	Bottom	Ambany
 	Bottom:	Ambany:
-	Break Link	Tapaho ny rohy
+	Break Link	Tapahina ny rohy
 	Bring Forward	Ento mandroso
 	Browse	Tsidiho
 	Browse…	Tsidiho…
@@ -71,14 +71,14 @@ theme	Appearance	Fisehoana
 	Center	Afovoany
 	Centered	Foibe
 	Centimeters	santimetatra
-	Change	Ovao
-	Change Case	Ovao ho sora-baventy na ho sora-madinika
+	Change	Ovaina
+	Change Case	Ovaina ho sorabaventy na ho sora-madinika
 	Character	Toetra
 	Characters	Toetra
 	Check for Updates	Hamarino raha misy fanavaozana
 	City	Tanàna
-	Clear	Mazava
-	Clear All	Fafao daholo
+	Clear	Fafana
+	Clear All	Fafana daholo
 	Clipboard	Fitanana vonjimaika
 	Close	Akatona
 	Close All	Akatona daholo
@@ -95,36 +95,36 @@ theme	Appearance	Fisehoana
 	Comment	Fanehoan-kevitra
 	Comments	Fanehoan-kevitra
 	Commits	Manome
-	Compare	Ampitahao
+	Compare	Ampitahaina
 	Comparison	fampitahana
 	Contains	Ahitana
-	Continue	Tohizo
+	Continue	Tohizina
 	Contributors	Mpandray anjara
-	Convert	Niova fo
+	Convert	Ovaina
 	Copies	kopia
-	Copy	Adikao
+	Copy	Adika
 	Country	Firenena
-	Create	Forony
+	Create	Foronina
 	Crop	voly
 	Current page	Pejy ankehitriny
 	Custom	Araka ny safidy
 	Customize…	Manamboara…
-	Cut	Hetezo
+	Cut	Tapahina
 	Dark	Maizina
 	Date	Daty
 	Date and Time	Daty sy ora
 	Date format	endrika daty
 	Decrease Font Size	Ahena ny haben'ny endritsoratra
 	Default	Safidy raikitra
-	Delete	Fafao
-	Delete Style	Fafao ny Style
+	Delete	Fafana
+	Delete Style	Fafana ny fomba
 	Deleted	Voafafa
 	Descending	Midina
 	Description:	Famaritana:
 	Diamond	diamondra
 	Direction:	Tari-dalana:
 	Discard	Aza tehirizina
-	Display	Asehoy
+	Display	Aseho
 	Display name	Anarana aseho
 	Document	Antontan-taratasy
 	Document Title	Lohatenin'ny antontan-taratasy
@@ -132,12 +132,12 @@ theme	Appearance	Fisehoana
 	Don't Save	Aza tehirizina
 	Dotted	Misy teboka
 	Down	Midina
-	Download	Alaivo
+	Download	Alaina
 	Draft	Drafitra
 	Draw	Manaova sary
 	Duplicate	Ataovy dika mitovy
 	Dutch	holandey
-	Edit	Hanitsy
+	Edit	Ahitsy
 	Editing	Fanitsiana
 	Envelope DL	valopy DL
 	Even pages only	Na pejy ihany
@@ -157,11 +157,11 @@ theme	Appearance	Fisehoana
 	File Name	Anaran-drakitra
 	Fill	Fenoy
 	Filter	Sivana
-	Find	Tadiavo
-	Find and Replace	Hitady sy hanolo
-	Find Next	Tadiavo ny manaraka
-	Find:	Mitadiava:
-	Find…	Tadiavo…
+	Find	Tadiavina
+	Find and Replace	Tadiavina sy soloina
+	Find Next	Tadiavina ny manaraka
+	Find:	Tadiavina:
+	Find…	Tadiavina…
 	Finish	vita
 	First	Voalohany
 	First commit	Fanoloran-tena voalohany
@@ -189,19 +189,19 @@ theme	Appearance	Fisehoana
 	Help	Fanampiana
 	Hidden	miafina
 	Hidden text	Lahatsoratra miafina
-	Hide	Afeno
+	Hide	Afenina
 	Home	Fandraisana
 	Horizontal	Marindrano
 	Ignore All	Aza miraharaha Rehetra
 	Image	Sary
-	Import	Ampidiro avy any ivelany
-	Import…	Manafatra…
+	Import	Ampidirina avy any ivelany
+	Import…	Ampidirina avy any ivelany…
 	Inches	santimetatra
 	Increase Font Size	Ampitomboy ny haben'ny endritsoratra
 	Index	Fanondroana
 	Info	Mombamomba
-	Insert	Ampidiro
-	Inspect Document	Diniho ny antontan-taratasy
+	Insert	Ampidirina
+	Inspect Document	Dinihina ny antontan-taratasy
 	Interface language	Fitenin’ny rindrankajy
 	Interface Theme	Lohahevitra Interface
 	Intersection	fihaonan-dalana
@@ -241,13 +241,13 @@ theme	Appearance	Fisehoana
 	lowercase	litera kely
 	Margins	Sisim-pejy
 	Medium	antonony
-	Merge	Manambatra
-	Merge Cells	Manambatra ny sela
+	Merge	Atambatra
+	Merge Cells	Atambatra ny sela
 	Merged PRs	PRs natambatra
 	Middle	Afovoany
 	Millimeters	milimetatra
 	Model	Maodely
-	Modify	Manova
+	Modify	Ovaina
 	More	Hafa
 	Move Down	Mandrosoa midina
 	Move Up	Miakatra
@@ -277,8 +277,8 @@ theme	Appearance	Fisehoana
 	Odd pages only	Pejy hafahafa ihany
 	Off	Miala
 	OK	Ekena
-	Open	Sokafy
-	Open…	Sokafy…
+	Open	Sokafana
+	Open…	Sokafana…
 	Options	Safidy
 	Options…	Safidy…
 	Orientation	Fitodiky ny pejy
@@ -289,7 +289,7 @@ theme	Appearance	Fisehoana
 	Paper	Taratasy
 	Paragraph	Andiam-pehezanteny
 	Password	Tenimiafina
-	Paste	Apetaho
+	Paste	Apetaka
 	Paste Special	Fametahana manokana
 	Path	Lalana
 	Pause	Miato
@@ -304,10 +304,10 @@ theme	Appearance	Fisehoana
 	Previous	Teo aloha
 	Previous Change	Fanovana teo aloha
 	Previous Page	Pejy teo aloha
-	Print	Atontao
+	Print	Atonta
 	Printer	Mpanonta
 	Printing	Fanontana
-	Print…	Atontao…
+	Print…	Atonta…
 	Protect	Miaro
 	Pyramid	Piramida
 	Real name	tena anarana
@@ -317,25 +317,25 @@ theme	Appearance	Fisehoana
 	Rectangle	efajoro
 	Rectangular	Mahitsizoro
 	Red	mena
-	Redo	Avereno natao
+	Redo	Averina atao
 	Refresh	Havaozina
 	Relaxed	Miadana
-	Remove	Esory
-	Remove Background	Esory ny Background
-	Rename	Ovao anarana
-	Rename Style	Ovao ny anaran’ny fomba
-	Rename…	Hanova anarana…
-	Repeat	Avereno
-	Replace	Soloy
-	Replace:	Soloy:
-	Reply	Valio
+	Remove	Esorina
+	Remove Background	Esorina ny lafika
+	Rename	Ovaina anarana
+	Rename Style	Ovaina ny anaran’ny fomba
+	Rename…	Ovaina anarana…
+	Repeat	Averina
+	Replace	Soloina
+	Replace:	Soloina:
+	Reply	Valiana
 	Report	Tatitra
-	Reset	Avereno amin’ny laoniny
-	Reset…	Avereno…
-	Restore	Avereno
+	Reset	Averina amin’ny laoniny
+	Reset…	Averina amin’ny laoniny…
+	Restore	Averina
 	Result	Vokatra
 	Reverse the order	Avereno ny baiko
-	Revert	Avereno amin’ny kinova voatahiry
+	Revert	Averina amin’ny kinova voatahiry
 	Review	Fandinihana
 	Right	Ankavanana
 	Right:	havanana:
@@ -347,17 +347,17 @@ theme	Appearance	Fisehoana
 	Ruler	Fitaovam-pandrefesana
 	Rulers	Mpitondra
 	Russian	Rosiana
-	Save	Tehirizo
-	Save a Copy	Tehirizo ny dika mitovy
-	Save As	Tehirizo amin’ny anarana hafa
-	Save as Template	Tehirizo ho môdely
-	Save As…	Tehirizo amin’ny anarana hafa…
+	Save	Tehirizina
+	Save a Copy	Tehirizina ny dika mitovy
+	Save As	Tehirizina amin’ny anarana hafa
+	Save as Template	Tehirizina ho môdely
+	Save As…	Tehirizina amin’ny anarana hafa…
 	Saved	Voatahiry
 	Scale	mizana
-	Search	Hitady
-	Select	Safidio
-	Select All	Safidio daholo
-	Select Objects	Safidio ireo zavatra
+	Search	Tadiavina
+	Select	Safidina
+	Select All	Safidina daholo
+	Select Objects	Safidina ireo zavatra
 	Selected pages	Pejy voafantina
 	Selection	Safidy voamarika
 	Send Backward	Alefaso Mihemotra
@@ -370,16 +370,16 @@ theme	Appearance	Fisehoana
 	Shapes	Endrika
 	Share	Zarao
 	Sharpen	maranitra
-	Show	Asehoy
-	Show All	Asehoy daholo
-	Show rulers	Asehoy ny mpitondra
+	Show	Aseho
+	Show All	Aseho daholo
+	Show rulers	Aseho ny fitaovam-pandrefesana
 	Size	Habe
 	Size:	Habe:
 	Small Caps	Satroka kely
 	Soft	Malefaka
 	Soften	Manalefaka
-	Sort	Alaharo
-	Sort by	Alaharo araka
+	Sort	Alahatra
+	Sort by	Alahatra araka
 	Spacing	Elanelana
 	Spacing:	elanelana:
 	Special	manokana
@@ -389,7 +389,7 @@ theme	Appearance	Fisehoana
 	Stacked	Voatavo
 	Start at:	Manomboka amin'ny:
 	Status Bar	Tsipika manondro ny toetry ny antontan-taratasy
-	Stop	Atsaharo
+	Stop	Atsahatra
 	Strikethrough	Soratra voatsipika afovoany
 	Style	Fomba
 	Styles	Fomba
@@ -419,15 +419,15 @@ theme	Appearance	Fisehoana
 	Type:	Karazana:
 	Typing	fanoratana
 	Underline	Tsipika ambany
-	Undo	Foano
-	Undo {action}	Foano: {action}
-	Ungroup	Esory ny vondrona
+	Undo	Foanana
+	Undo {action}	Foanana: {action}
+	Ungroup	Esorina ny vondrona
 	Unknown	Tsy fantatra
 	Unsaved changes	Fanovana mbola tsy voatahiry
 	Untitled	Tsy misy lohateny
 	Up	Miakatra
-	Update	Havaozy
-	UPPERCASE	TOKONY
+	Update	Havaozina
+	UPPERCASE	SORABAVENTY
 	Value	Sanda
 	Value:	Sanda:
 	Vertical	Mitsangana
@@ -447,9 +447,9 @@ theme	Appearance	Fisehoana
 	Yes	Eny
 	Your changes will be lost if you don't save them.	Ho very ny fanovanao raha tsy tehirizinao.
 	Zoom	Fampiova haben’ny fijery
-	Zoom In	Lehibezo ny fijery
-	Zoom Out	Aheno ny haben’ny fijery
-@plural	{n} byte|{n} bytes	{n} baity|{n} baity
+	Zoom In	Alehibehazina ny fijery
+	Zoom Out	Ahena ny haben’ny fijery
+@plural	{n} byte|{n} bytes	{n} ôktety|{n} ôktety
 @plural	{n} commit|{n} commits	Firaketana {n}|Firaketana {n}
 @plural	{n} item|{n} items	Singa {n}|Singa {n}
 @plural	{n} Layer|{n} Layers	Sosona {n}|Sosona {n}

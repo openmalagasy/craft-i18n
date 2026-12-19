@@ -1,0 +1,431 @@
+# Unreviewed Malagasy translations for PhotoCraft.
+# Context and English source key, separated by a tab.
+	1. Select the images to process
+	16 Bit
+	16 Bits
+	2. Select location to save processed images
+	3. File Type
+	32 Bit
+	32 Bits
+	3DLUT File
+	4. Preferences
+	50% gray
+	8 Bit
+	8 Bits
+	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.
+	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.
+	Add Anchor Point
+	Add Anchor Point tool
+	Add Transparency Mask
+	Add from device
+	Add image
+	Add to mask
+	Adds an anchor point to a path.
+	Adds crispness to the area you paint over.
+	Adds or removes color saturation where you paint.
+	Adds text that runs across the page.
+	Adds text that runs down the page.
+	Adds, moves and resizes artboards.
+	Adjustment Brush tool
+	Align Layers to Selection
+	All Visible Layers
+	Also process images in nested source folders
+	Always use Pressure for Opacity. When off, Brush Preset controls pressure
+	Always use sidecar XMP files
+	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.
+	Art History Brush tool
+	Artboard Content Only
+	Artboard Guides
+	Artboard tool
+	As:
+	Ask where to export each time
+	Automatic (recommended)
+	Background Eraser tool
+	Batch completed with errors. See the error log for details.
+	Batch finished, but the error log could not be saved.
+	Bevel & Emboss…
+	Black Point Compensation
+	Black and White
+	Bleed
+	Bleed...
+	Blend Images Together
+	Blur tool
+	Brush Preview
+	Brush Preview Color
+	Brush Settings
+	Brush Tip Outline
+	Brush tool
+	Burn tool
+	Cancel any current edits
+	Cancel current crop operation
+	Canvas Guides
+	Choose a Workspace
+	Choose a batch folder…
+	Choose a file type that supports this document's colour mode and bit depth.
+	Choose a source folder.
+	Choose an action to run.
+	Choose package destination
+	Choose the folder containing source images
+	Clockwise
+	Clone Source
+	Clone Stamp tool
+	Close All Other Groups
+	Close This Group
+	Collage
+	Color Handling
+	Color Replacement tool
+	Color Sampler tool
+	Command Palette
+	Commit
+	Commit any current edits
+	Commit current crop operation
+	Commit or cancel the transform first
+	Content-Aware Fill Transparent Areas
+	Content-Aware Move tool
+	Convert Point tool
+	Convert Profile to sRGB
+	Convert to Mockup
+	Converted to a linked Smart Object
+	Copy CSS
+	Copy Layer Style
+	Copy Shape Attributes
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.
+	Could not open the Image Processor settings file.
+	Count tool
+	Crop Shield color
+	Crop Tool
+	Crop tool
+	Crops a four-cornered area and straightens its perspective.
+	Curvature Pen tool
+	Custom Shape tool
+	Cuts the image into slices for export.
+	Darkens the area you paint over.
+	Data Order
+	Delete Anchor Point tool
+	Density
+	Destination does not exist.
+	Detail
+	Direct Selection tool
+	Disable Layer Effects
+	Disable Vector Mask
+	Disable mask
+	Document Per Artboard
+	Document Profile
+	Dodge tool
+	Don't Enlarge
+	Drags layers and selected pixels to a new place.
+	Draws a frame that holds and masks an image.
+	Draws a path that follows the pointer.
+	Draws a shape from the shape library.
+	Draws ellipses and circles.
+	Draws paths and shapes from anchor points and curves.
+	Draws rectangles and rounded rectangles.
+	Draws shapes with as many sides as you set.
+	Draws stars with as many points as you set.
+	Draws straight lines and arrows.
+	Draws triangles.
+	Duplicate Group
+	Duplicate Group…
+	Duplicate:
+	Edit Adjustment…
+	Ellipse tool
+	Elliptical Marquee tool
+	Enable Layer Effects
+	Enable Mask
+	Enable mask
+	Enabled
+	Encoding
+	Enhance edge
+	Equalize Histogram
+	Eraser tool
+	Erases pixels of a similar color with one click.
+	Erases pixels to transparency or the background color.
+	Erases the color under the brush center and keeps edges.
+	Export Data Sets as Files
+	Export Layers To Files
+	Export Selected Artboards
+	Export files to an assets folder next to the current document
+	Exposure:
+	Eyedropper tool
+	File Extension
+	File Info
+	File Name Prefix
+	File Name Prefix:
+	File Picker
+	File Type
+	File Type:
+	Fill background with color
+	Fill with neutral color
+	Fills or strokes an outline you draw.
+	Fills pixels of a similar color with the foreground color.
+	Fills with a blend between colors along a line you drag.
+	Filter Gallery
+	Filter Gallery…
+	Flow
+	Frame Rate
+	Frame tool
+	Freeform Pen tool
+	Geometric Distortion Correction
+	Global Light…
+	Gradient Editor
+	Gradient Map
+	Gradient Map…
+	Gradient Options
+	Gradient Overlay…
+	Gradient Preset Options
+	Gradient picker
+	Gradient stops
+	Gradient tool
+	Gradient…
+	Grid Size
+	Gridline Every
+	Grows a selection over similar areas as you paint.
+	Hand tool
+	Healing Brush tool
+	Hide Group
+	History Brush tool
+	Horizontal Type Mask tool
+	Horizontal Type tool
+	ICC Profile
+	If you can't see the system file picker, you can continue in PhotoCraft. Its file picker shows only folders PhotoCraft already has access to.
+	Ignore sidecar XMP files
+	Image source
+	Imported {name}
+	Include All sub-folders
+	Include Background in Export
+	Include Overlapping Areas
+	Intersect Transparency Mask
+	Invalid Zoom
+	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.
+	Keep Waiting
+	Lasso tool
+	Layer Cleanup
+	Layer Comps
+	Layer Comps to Files
+	Layer Comps to Files…
+	Layer Edges
+	Layer From Background
+	Layer Knocks Out Drop Shadow
+	Layer Mask
+	Layer Mask Hides Effects
+	Layer from Background
+	Layer from Background…
+	Layers to Files
+	Layers to Files needs a document with multiple layers.
+	Layers to Files…
+	Lightens the area you paint over.
+	Line Color
+	Line tool
+	Load
+	Load a settings file from disk
+	Load as selection
+	Lock Group
+	Locked by group
+	Log Errors to File
+	Magic Eraser tool
+	Magic Wand tool
+	Magnetic Lasso tool
+	Makes a selection in the shape of horizontal text.
+	Makes a selection in the shape of vertical text.
+	Mask Channel
+	Mask properties
+	Mask view
+	Mask…
+	Maximize Compatibility
+	Measures distances and angles in the image.
+	Memory Usage Percent
+	Merge Clipping Mask
+	Merge Group
+	Merge Visible
+	Merged
+	Minimum: 0%, Maximum: 100%
+	Mixer Brush tool
+	More Properties
+	Move Toolbar to the Left
+	Move Toolbar to the Right
+	Move tool
+	Moves a selection and fills the hole it leaves.
+	Multi-Page Document
+	Neutral color
+	Neutral color: {color}
+	New Artboard
+	New Artboard…
+	No document is open.
+	No images have been selected
+	No layer comp is selected or applied, so nothing was exported.
+	No slices are selected. Click a slice in the preview to select it.
+	Numbers the things you click on, to count them.
+	Object Selection tool
+	On layers
+	Open Other Groups
+	Open This Group
+	Open a document or choose a source folder.
+	Opened Files
+	Outline Fill tool
+	Output Folder
+	Paint Bucket tool
+	Painting Mode
+	Paints a copy of the image from a source point you pick.
+	Paints a new color over the colors under the brush.
+	Paints a selection on or off with a brush.
+	Paints an adjustment onto part of the image.
+	Paints an earlier state back in with stylized strokes.
+	Paints an earlier state of the image back in.
+	Paints hard-edged strokes with no smoothing.
+	Paints out spots and blemishes from the area around them.
+	Paints over an object to remove it and fill in what was behind.
+	Paints strokes in the foreground color with the current brush.
+	Paints with a pattern.
+	Paints with wet color that blends with the image.
+	Panel Color
+	Paste Shape Attributes
+	Patch tool
+	Path Selection tool
+	Pattern Stamp tool
+	Patterns
+	Pen tool
+	Pencil tool
+	Perceptual
+	Perspective Crop tool
+	Pick a source folder
+	Pick an XML file to load
+	Pick an XML file to save
+	Picks a color from the image as the foreground color.
+	Picks and moves single anchor points and segments.
+	Picks and moves whole paths and shapes.
+	Picks, moves and resizes slices.
+	Pins a text note to the image.
+	Pixel Art Preview
+	Pixel Grid
+	Pixel Length:
+	Pixel Replacement
+	Place Embedded
+	Places points whose color values the Info panel shows.
+	Placing is not available for Indexed Color documents.
+	Please specify destination.
+	Please specify the format and location for saving each layer as a file.
+	Please specify the format and location for saving each layer comp as a file.
+	Polygon tool
+	Polygonal Lasso tool
+	Pressure Curve
+	Printer Profile
+	Printer Properties needs an open PhotoCraft window.
+	Pushes color around like a finger in wet paint.
+	Quick Selection tool
+	Rasterize Vector Mask
+	Rectangle tool
+	Rectangular Marquee tool
+	Red Eye tool
+	Remember to disable the printer's color management in the print settings dialog box.
+	Remember to enable the printer's color management in the print settings dialog box.
+	Remove Ghosts
+	Remove background
+	Remove tool
+	Removes an anchor point from a path.
+	Removes red eye from flash photos with a click.
+	Rendering Intent
+	Repairs an area with pixels from a source point you pick.
+	Replace Adjustment
+	Replaces a selected area with pixels from another area.
+	Reposition
+	Reset All Warning Dialogs
+	Reset Tool
+	Reset Transform
+	Reset layer mask
+	Resize to Fit
+	Resolution Unit
+	Reverse Page Order
+	Rich Tooltips
+	Rotate View tool
+	Ruler tool
+	Run
+	Run Action
+	Same as Source
+	Satin…
+	Save as JPEG
+	Save as PSD
+	Save as TIFF
+	Save the current dialog settings to disk
+	Scale (%)
+	Script Files
+	Scrolls the view by dragging.
+	Search for tools, help, and more
+	Select Pixels
+	Selected Adjustments
+	Selected Layer Comps Only
+	Selection Brush tool
+	Selection Edges
+	Selects a freehand shape you draw.
+	Selects a rectangle; hold Shift for a square.
+	Selects a shape made of straight edges, one click per corner.
+	Selects along the edges the pointer follows.
+	Selects an ellipse; hold Shift for a circle.
+	Selects one column of pixels down the image.
+	Selects one row of pixels across the image.
+	Selects pixels of a similar color with one click.
+	Selects the object inside a box or lasso you draw.
+	Separations
+	Set flow rate for stroke
+	Set opacity for stroke
+	Sharpen tool
+	Show Group
+	Show overlay
+	Single Column Marquee tool
+	Single Row Marquee tool
+	Slice Select tool
+	Slice tool
+	Smart Filters
+	Smart Object
+	Smudge tool
+	Softens the area you paint over.
+	Source Folder
+	Sponge tool
+	Spot Healing Brush tool
+	Square Pixels
+	Star tool
+	Starting Serial Number
+	Stop for Errors
+	Stroke…
+	Subtract Transparency Mask
+	Subtract from mask
+	Switches an anchor point between a corner and a curve.
+	System alerts (always active)
+	Text Anti-aliasing
+	Text Engine
+	Text Orientation
+	The PDF has {count} pages in the page range; pages {first} to {last} are placed (the page limit is {limit})
+	The active document changed. Return to the original document or reopen the dialog.
+	The destination document is no longer open. Choose another one.
+	The document name must be text.
+	The document or selected layers changed. Choose Duplicate Layer again.
+	The selected components have no width or height to resize
+	The settings file name is not valid text.
+	This bleed does not fit the print layout.
+	This layer uses a font that is not installed.
+	This tool has no options.
+	Triangle tool
+	Trim Layers
+	Trims or extends the canvas and can straighten it.
+	Turns the view without changing the image.
+	Use Open Documents
+	Use Open Images
+	Use PhotoCraft File Picker
+	Use a folder
+	Use previous layer to create clipping mask
+	Vertical Type Mask tool
+	Vertical Type tool
+	Visible Layers Only
+	You must choose a destination folder.
+	You must choose a source folder.
+	You must save to at least one file type.
+	Zoom tool
+	Zooms the view in or out where you click.
+	black
+	couldn't read the file
+	it is a folder, not a file; drop the files inside it instead
+	no destination document
+	pixels
+	pixels/cm
+	pixels/inch
+	white
+	{count} stored slices past the first {max} were ignored

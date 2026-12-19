@@ -702,8 +702,8 @@
 	Create new tool preset	Mamorona preset fitaovana vaovao
 	Create warped text	Mamorona lahatsoratra mivadika
 	Create…	Foronina…
-	Crop Shield color	Loko Crop Shield
-	Crop Tool	Fitaovana Crop
+	Crop Shield color	Lokon’ny sarona ivelan’ny faritra hotazonina
+	Crop Tool	Fitaovana fanapahana sisiny
 	Crop and Straighten Photos	Hetezo sy hanitsy sary
 	Cross	Hazo fijaliana
 	Crystallize…	Ataovy kristaly…
@@ -1107,8 +1107,8 @@
 	Fill:	Fenoy:
 	Fill…	Fenoy…
 	Film & Video	Sarimihetsika & Video
-	Filter Gallery	Sivana Gallery
-	Filter Gallery…	Sivana Gallery…
+	Filter Gallery	Tahirin-tsivana
+	Filter Gallery…	Tahirin-tsivana…
 	Filter Options	Safidy sivana
 	Filter for adjustment layers	Sivana ho an'ny sosona fanitsiana
 	Filter for embedded smart objects	Sivana ho an'ny zavatra marani-tsaina tafiditra
@@ -1239,17 +1239,17 @@
 	Grade Blending	Fampifangaroana kilasy
 	Grade Highlights	Hevitra misongadina
 	Grade Shadows	Aloka kilasy
-	Gradient Editor	Mpanonta gradient
-	Gradient Map	Sarintany gradient
-	Gradient Map…	Sarintany gradient…
-	Gradient Options	Safidy gradient
-	Gradient Preset Options	Safidy Preset Gradient
-	Gradient Tool	Fitaovana gradient
-	Gradient picker	Mpifidy gradient
-	Gradient stops	Mijanona ny gradient
+	Gradient Editor	Fanovana fifindran-doko
+	Gradient Map	Fampiharana fifindran-doko araka ny famirapiratana
+	Gradient Map…	Fampiharana fifindran-doko araka ny famirapiratana…
+	Gradient Options	Safidin’ny fifindran-doko
+	Gradient Preset Options	Safidin’ny fifindran-doko voatahiry
+	Gradient Tool	Fitaovana fifindran-doko
+	Gradient picker	Fifidianana fifindran-doko
+	Gradient stops	Teboka mamaritra ny fifindran-doko
 	Gradient-corrected interpolation: sharp and fast, with some color fringing on fine detail.	Fifandimbiasana voahitsy gradient: maranitra sy haingana, misy loko miloko amin'ny antsipiriany tsara.
 	Gradient-corrected interpolation: sharp and fast, with some colour fringing on fine detail.	Fifandimbiasana voahitsy gradient: maranitra sy haingana, misy loko miloko amin'ny antsipiriany tsara.
-	Gradient…	gradient…
+	Gradient…	Fifindran-doko…
 	Grain	voamaina
 	Grain Amount	Vola voamaina
 	Grain Roughness	Grain roughness
@@ -1513,20 +1513,20 @@
 	Latin 1	latina 1
 	Latin Extended-B	Latina Extended-B
 	Layer	sosona
-	Layer Comps to Files	Layer Comps amin'ny rakitra
-	Layer Comps to Files…	Layer Comps amin'ny rakitra…
+	Layer Comps to Files	Aondrana ho rakitra ny firafitry ny sosona
+	Layer Comps to Files…	Aondrana ho rakitra ny firafitry ny sosona…
 	Layer Content Options…	Safidy atiny sosona…
-	Layer From Background	Layer avy amin'ny background
+	Layer From Background	Sosona avy amin’ny lafika
 	Layer From Background…	Sosona avy amin'ny lamosina…
-	Layer Knocks Out Drop Shadow	Layer Mandondona ny Drop Shadow
+	Layer Knocks Out Drop Shadow	Saron’ny sosona ny aloka ivelany ao ambaniny
 	Layer Mask Display Options…	Safidy fampisehoana saron-tava sosona…
-	Layer Mask Hides Effects	Layer Mask manafina ny vokany
+	Layer Mask Hides Effects	Manafina ny vokatra fanampiny ny saron-tavan’ny sosona
 	Layer deleted, but confirmation preference could not be saved: {error}	Voafafa ny sosona, saingy tsy azo tehirizina ny safidin'ny fanamafisana: {error}
-	Layer from Background	Layer avy amin'ny Background
-	Layer from Background…	Layer avy amin'ny lamosina…
+	Layer from Background	Sosona avy amin’ny lafika
+	Layer from Background…	Sosona avy amin’ny lafika…
 	Layers	Sosona
-	Layers to Files	Layers amin'ny rakitra
-	Layers to Files…	Layers amin'ny rakitra…
+	Layers to Files	Aondrana ho rakitra ny sosona
+	Layers to Files…	Aondrana ho rakitra ny sosona…
 	Layer…	sosona…
 	Leading	Mitarika
 	Leading (set to the font size × auto-leading when Auto)	Mitarika (apetraka amin'ny haben'ny endritsoratra × mitarika mandeha ho azy rehefa Auto)
@@ -1642,7 +1642,7 @@
 	Luminance Smoothness	Fahasosorana Luminance
 	Magenta  ·  Green	Magenta · Maitso
 	Magic Eraser Tool	Fitaovana famafana ody
-	Magic Wand Tool	Fitaovana Magic Wand
+	Magic Wand Tool	Fifantenana loko mitovy
 	Magnetic Lasso	Magnetika Lasso
 	Magnetic Lasso Tool	Magnetika Lasso Tool
 	Maintain aspect ratio	Mitazona aspect ratio
@@ -1671,7 +1671,7 @@
 	Mask	Maska
 	Mask All	Saron-tava Rehetra
 	Mask All Objects	Saron-tava ny zavatra rehetra
-	Mask Channel	Channel saron-tava
+	Mask Channel	Fantson’ny saron-tava
 	Mask Incomplete Blocks	Saron-tava tsy feno sakana
 	Mask None	Maska Tsy misy
 	Mask Options	Safidy saron-tava
@@ -1762,8 +1762,8 @@
 	Move	Mifindra
 	Move Group Down	Afindrao midina ny vondrona
 	Move Group Up	Afindrao ny vondrona miakatra
-	Move Toolbar to the Left	Alefaso miankavia ny Toolbar
-	Move Toolbar to the Right	Alefaso miankavanana ny Toolbar
+	Move Toolbar to the Left	Afindra miankavia ny fehin-fitaovana
+	Move Toolbar to the Right	Afindra miankavanana ny fehin-fitaovana
 	Move bar	Afindrao ny bara
 	Move effect down	Afindrano midina
 	Move effect layer down	Atsofohy midina ny sosona vokatry
@@ -1789,7 +1789,7 @@
 	Never Show Overlay	Aza aseho mihitsy ny Overlay
 	New Action…	Hetsika vaovao…
 	New Adjustment Layer	Layer fanitsiana vaovao
-	New Artboard…	Artboard vaovao…
+	New Artboard…	Takelaka famolavolana vaovao…
 	New Blank Video Layer	Layer Video Blank Vaovao
 	New Brush	Borosy vaovao
 	New Brush Preset	Preset Brush vaovao
@@ -2088,10 +2088,10 @@
 	Picture Package…	Fonosana sary…
 	Pin Depth:	Pin Halany:
 	Pin bar position	toeran'ny pin bar
-	Pixel Art Preview	Preview Art Pixel
+	Pixel Art Preview	Fijery mialoha ny sary vita amin’ny piksel
 	Pixel Aspect Ratio Correction	Fanitsiana ny lafiny Pixel
-	Pixel Length:	Halavan'ny Pixel:
-	Pixel Replacement	Fanoloana Pixel
+	Pixel Length:	Halavan’ny piksel:
+	Pixel Replacement	Fanoloana piksel
 	Place Embedded…	Toerana voarakitra…
 	Place Linked	Toerana mifandray
 	Place Linked…	Toerana mifandray…
@@ -3310,3 +3310,449 @@ smartSvg	SVG editor opened. Save the SVG to update this Smart Object.	Nisokatra 
 smartSvg	Save to the opened SVG file. Each saved change becomes one undo step in PhotoCraft.	Tehirizo ao amin'ny rakitra SVG misokatra. Ny fanovana voatahiry tsirairay dia lasa dingana iray manafoana ao amin'ny PhotoCraft.
 smartSvg	Stop syncing this Smart Object	Atsaharo ny fampitahana ity Smart Object ity
 smartSvg	Updates wait while another document or an editing dialog is active.	Miandry ny fanavaozana raha mbola misy antontan-taratasy hafa na fifanakalozan-dresaka fanovana.
+	Actions	Hetsika
+	Add Anchor Point	Fanampiana teboka vatofantsika
+	Add Anchor Point tool	Fitaovana fanampiana teboka vatofantsika
+	Adjustment Brush tool	Borosy fanitsiana
+	Art History Brush tool	Borosy famerenana amin’ny endrika zavakanto
+	Artboard	Takelaka famolavolana
+	Artboard tool	Fitaovana takelaka famolavolana
+	Background Eraser tool	Famafana ny lafika
+	Blur tool	Fitaovana fanalefahana
+	Brush tool	Borosy
+	Burn tool	Fanamafisana aloka
+	Clone Stamp tool	Fitaovana fakana tahaka
+	Color Replacement tool	Fitaovana fanoloana loko
+	Color Sampler tool	Fitaovana fakana santionan-doko
+	Content-Aware Move tool	Famindrana manaraka ny votoaty
+	Convert Point tool	Fitaovana fanovana teboka
+	Count tool	Fitaovana fanisana
+	Crop tool	Fitaovana fanapahana sisiny
+	Curvature Pen tool	Penina fanaovana fiolahana
+	Custom Shape tool	Fitaovana endrika ampanarahina
+	Delete Anchor Point tool	Fitaovana famafana teboka vatofantsika
+	Direct Selection tool	Fitaovana fifantenana mivantana
+	Dodge tool	Fanamafisana hazavana
+	Ellipse tool	Fitaovana endrika lavalava
+	Elliptical Marquee tool	Fifantenana amin’ny endrika lavalava
+	Eraser tool	Famafana
+	Eyedropper tool	Fitaovana fakana loko
+	Frame tool	Fitaovana zana-tsisiny
+	Freeform Pen tool	Penina fanaovana tsipika malalaka
+	Gradient tool	Fitaovana fifindran-doko
+	Hand tool	Fitaovana famindrana ny fijery
+	Healing Brush tool	Borosy fanarenana
+	History Brush tool	Borosy famerenana
+	Horizontal Type Mask tool	Fifantenana miendrika soratra mitsivalana
+	Horizontal Type tool	Fitaovana soratra mitsivalana
+	Lasso tool	Tady fifantenana
+	Line tool	Fitaovana fanaovana tsipika
+	Magic Eraser tool	Famafana loko mitovy
+	Magic Wand tool	Fifantenana loko mitovy
+	Magnetic Lasso tool	Tady fifantenana manaraka sisiny
+	Mixer Brush tool	Borosy fampifangaroana loko
+	Move tool	Fitaovana famindrana
+	Object Selection tool	Fitaovana fifantenana singa
+	Outline Fill tool	Fitaovana famenoana endrika voasoritra
+	Paint Bucket tool	Siny fandokoana
+	Patch tool	Fitaovana fanarenana faritra
+	Path Selection tool	Fitaovana fifantenana lalana
+	Pattern Stamp tool	Tombo-kase misy motifa
+	Pen tool	Penina
+	Pencil tool	Pensilihazo
+	Perspective Crop tool	Fanapahana manitsy fomba fijery
+	Polygon tool	Fitaovana endrika maro lafy
+	Polygonal Lasso tool	Tady fifantenana misy lafy mahitsy
+	Quick Selection tool	Fitaovana fifantenana haingana
+	Rectangle tool	Fitaovana mahitsizoro
+	Rectangular Marquee tool	Fifantenana mahitsizoro
+	Red Eye tool	Fanesorana maso mena
+	Remove tool	Fitaovana fanesorana
+	Rotate View tool	Fitaovana fanodinana ny fijery
+	Ruler tool	Fitaovam-pandrefesana
+	Selection Brush tool	Borosy fifantenana
+	Sharpen tool	Fitaovana fanamafisana ny antsipiriany
+	Single Column Marquee tool	Fifantenana tsanganana piksel iray
+	Single Row Marquee tool	Fifantenana andalana piksel iray
+	Slice Select tool	Fitaovana fifantenana silaky ny sary
+	Slice tool	Fitaovana fizarana sary ho silaka
+	Smudge tool	Fitaovana fanosorana loko
+	Sponge tool	Sponjy fanitsiana tanjaky ny loko
+	Spot Healing Brush tool	Borosy fanesorana pentina
+	Star tool	Fitaovana endrika kintana
+	Triangle tool	Fitaovana endrika telozoro
+	Vertical Type Mask tool	Fifantenana miendrika soratra mitsangana
+	Vertical Type tool	Fitaovana soratra mitsangana
+	Zoom tool	Fitaovana fanovana haben’ny fijery
+	Adds an anchor point to a path.	Manampy teboka vatofantsika amin’ny lalana iray.
+	Adds crispness to the area you paint over.	Manamafy ny antsipiriany amin’ny faritra kasihin’ny borosy.
+	Adds or removes color saturation where you paint.	Mampitombo na mampihena ny tanjaky ny loko amin’ny faritra kasihin’ny borosy.
+	Adds text that runs across the page.	Manampy soratra mitsivalana eo amin’ny pejy.
+	Adds text that runs down the page.	Manampy soratra mitsangana eo amin’ny pejy.
+	Adds, moves and resizes artboards.	Manampy, mamindra ary manova ny haben’ny takelaka famolavolana.
+	Crops a four-cornered area and straightens its perspective.	Manapaka faritra misy zorony efatra sady manitsy ny fomba fijery.
+	Cuts the image into slices for export.	Mizara ny sary ho silaka haondrana.
+	Darkens the area you paint over.	Manamaizina ny faritra kasihin’ny borosy.
+	Drags layers and selected pixels to a new place.	Mamindra ny sosona sy ny piksel voafantina ho amin’ny toerana hafa.
+	Draws a frame that holds and masks an image.	Manao zana-tsisiny ametrahana sary sy hanaronana ny ampahany ivelany.
+	Draws a path that follows the pointer.	Manao lalana manaraka ny fanondro.
+	Draws a shape from the shape library.	Manao endrika avy ao amin’ny tahirin’endrika.
+	Draws ellipses and circles.	Manao endrika lavalava sy faribolana.
+	Draws paths and shapes from anchor points and curves.	Manao lalana sy endrika amin’ny alalan’ny teboka vatofantsika sy fiolahana.
+	Draws rectangles and rounded rectangles.	Manao mahitsizoro misy zorony maranitra na boribory.
+	Draws shapes with as many sides as you set.	Manao endrika misy lafy araka ny isa voafaritrao.
+	Draws stars with as many points as you set.	Manao kintana misy tendrony araka ny isa voafaritrao.
+	Draws straight lines and arrows.	Manao tsipika mahitsy sy zana-tsipìka.
+	Draws triangles.	Manao telozoro.
+	Erases pixels of a similar color with one click.	Mamafa piksel mitovitovy loko amin’ny tsindry iray.
+	Erases pixels to transparency or the background color.	Mamafa piksel mba hangarahara na hisoloana azy amin’ny lokon’ny lafika.
+	Erases the color under the brush center and keeps edges.	Mamafa ny loko eo ambanin’ny afovoan’ny borosy sady mitahiry ny sisiny.
+	Fills or strokes an outline you draw.	Mameno na manoritra ny sisin’ny endrika nataonao.
+	Fills pixels of a similar color with the foreground color.	Mameno ny piksel mitovitovy loko amin’ny loko aloha.
+	Fills with a blend between colors along a line you drag.	Mameno amin’ny fifindran-doko manaraka ny tsipika tarihinao.
+	Grows a selection over similar areas as you paint.	Manitatra ny fifantenana amin’ny faritra mitovy rehefa miborosy ianao.
+	Lightens the area you paint over.	Manazava ny faritra kasihin’ny borosy.
+	Makes a selection in the shape of horizontal text.	Mifantina faritra miendrika soratra mitsivalana.
+	Makes a selection in the shape of vertical text.	Mifantina faritra miendrika soratra mitsangana.
+	Measures distances and angles in the image.	Mandrefy halavirana sy zoro ao amin’ny sary.
+	Moves a selection and fills the hole it leaves.	Mamindra ny faritra voafantina sady mameno ny banga navelany.
+	Numbers the things you click on, to count them.	Manisy laharana ny singa tsindrinao mba hanisana azy.
+	Paints a copy of the image from a source point you pick.	Mandoko dikan’ny sary avy amin’ny teboka loharano voafidinao.
+	Paints a new color over the colors under the brush.	Manolo amin’ny loko vaovao ireo loko eo ambanin’ny borosy.
+	Paints a selection on or off with a brush.	Mampiditra na manaisotra faritra amin’ny fifantenana amin’ny borosy.
+	Paints an adjustment onto part of the image.	Mampihatra fanitsiana amin’ny ampahany amin’ny sary amin’ny borosy.
+	Paints an earlier state back in with stylized strokes.	Mamerina ny toetry ny sary teo aloha amin’ny tsoritra voarafitra.
+	Paints an earlier state of the image back in.	Mamerina ny toetry ny sary teo aloha amin’ny borosy.
+	Paints hard-edged strokes with no smoothing.	Manao tsoritra misy sisiny maranitra, tsy misy fanalefahana.
+	Paints out spots and blemishes from the area around them.	Manala pentina sy tasy amin’ny fampiasana ny piksel manodidina azy.
+	Paints over an object to remove it and fill in what was behind.	Mandoko eo ambonin’ny singa mba hanesorana azy sy hamenoana ny toerana nisy azy.
+	Paints strokes in the foreground color with the current brush.	Manao tsoritra amin’ny loko aloha sy ny borosy voafidy.
+	Paints with a pattern.	Mandoko amin’ny motifa iray.
+	Paints with wet color that blends with the image.	Mandoko amin’ny loko lena mifangaro amin’ny sary.
+	Picks a color from the image as the foreground color.	Maka loko avy amin’ny sary hatao loko aloha.
+	Picks and moves single anchor points and segments.	Mifantina sy mamindra teboka vatofantsika na ampahan-tsipika tsirairay.
+	Picks and moves whole paths and shapes.	Mifantina sy mamindra lalana na endrika manontolo.
+	Picks, moves and resizes slices.	Mifantina, mamindra ary manova ny haben’ny silaka.
+	Pins a text note to the image.	Mametaka fanamarihana an-tsoratra eo amin’ny sary.
+	Places points whose color values the Info panel shows.	Mametraka teboka izay asehon’ny tontonana Fampahalalana ny sandan’ny lokony.
+	Pushes color around like a finger in wet paint.	Manosotra loko toy ny rantsantanana amin’ny loko mbola lena.
+	Removes an anchor point from a path.	Manala teboka vatofantsika amin’ny lalana.
+	Removes red eye from flash photos with a click.	Manala ny maso mena amin’ny sary nalaina tamin’ny tselatra amin’ny tsindry iray.
+	Repairs an area with pixels from a source point you pick.	Manarina faritra amin’ny piksel avy amin’ny teboka loharano voafidinao.
+	Replaces a selected area with pixels from another area.	Manolo ny faritra voafantina amin’ny piksel avy amin’ny faritra hafa.
+	Scrolls the view by dragging.	Mamindra ny fijery rehefa tarihina.
+	Selects a freehand shape you draw.	Mifantina ny endrika nataonao an-tanana.
+	Selects a rectangle; hold Shift for a square.	Mifantina mahitsizoro; hazòny ny Shift raha efamira no ilaina.
+	Selects a shape made of straight edges, one click per corner.	Mifantina endrika misy sisiny mahitsy, tsindry iray isaky ny zorony.
+	Selects along the edges the pointer follows.	Mifantina manaraka ny sisiny izoran’ny fanondro.
+	Selects an ellipse; hold Shift for a circle.	Mifantina endrika lavalava; hazòny ny Shift raha faribolana no ilaina.
+	Selects one column of pixels down the image.	Mifantina tsanganana piksel iray manaraka ny haavon’ny sary.
+	Selects one row of pixels across the image.	Mifantina andalana piksel iray manaraka ny sakan’ny sary.
+	Selects pixels of a similar color with one click.	Mifantina piksel mitovitovy loko amin’ny tsindry iray.
+	Selects the object inside a box or lasso you draw.	Mifantina ny singa ao anatin’ny efajoro na tady fifantenana nataonao.
+	Softens the area you paint over.	Manalefaka ny faritra kasihin’ny borosy.
+	Switches an anchor point between a corner and a curve.	Manova teboka vatofantsika ho teboka an-jorony na teboka miolaka.
+	Trims or extends the canvas and can straighten it.	Manapaka na manitatra ny sehatra fiasana, ary afaka manitsy ny fitongilanany.
+	Turns the view without changing the image.	Manodina ny fijery fa tsy manova ny sary.
+	Zooms the view in or out where you click.	Mampitombo na mampihena ny haben’ny fijery eo amin’ny toerana tsindrinao.
+	50% gray	Volondavenona 50%
+	Add Transparency Mask	Ampiana saron-tava mangarahara
+	Align Layers to Selection	Alahatra amin’ny fifantenana ny sosona
+	Angle	Zoro
+	Artboards	Takelaka famolavolana
+	Bevel & Emboss…	Sisiny mitongilana sy endrika mibontsina…
+	Black Point Compensation	Fanonerana ny teboka mainty
+	Bleed	Sisiny fanampiny hotapahina
+	Bleed...	Sisiny fanampiny hotapahina...
+	Blend Mode	Fomba fampifangaroana
+	Brush Preview	Fizahana mialoha ny borosy
+	Brush Settings	Fikirana ny borosy
+	Canvas	Sehatra fiasana
+	Cancel any current edits	Foanana ny fanovana ankehitriny
+	Cancel current crop operation	Foanana ny fanapahana ankehitriny
+	Channels	Fantson-doko
+	Choose a Workspace	Misafidiana toeram-piasana
+	Choose package destination	Misafidiana toerana hametrahana ny fonosana
+	Clear Guides	Fafana ny tsipika mpitari-drafitra
+	Clone Source	Loharano fakana tahaka
+	Close All Other Groups	Akatona ny vondrona hafa rehetra
+	Close This Group	Akatona ity vondrona ity
+	Color Handling	Fomba itantanana ny loko
+	Color Management	Fitantanana ny loko
+	Color Picker	Fifidianana loko
+	Command Palette	Lisitry ny baiko
+	Commit	Ankatoavina
+	Commit any current edits	Ankatoavina ny fanovana ankehitriny
+	Commit current crop operation	Ankatoavina ny fanapahana ankehitriny
+	Convert to Mockup	Avadika ho modely santionany
+	Copy CSS	Alao dika ny CSS
+	Copy Layer Style	Alao dika ny endriky ny sosona
+	Copy Shape Attributes	Alao dika ny toetran’ny endrika
+	Disable Layer Effects	Vonoina ny vokatra fanampin’ny sosona
+	Disable Vector Mask	Vonoina ny saron-tava vektora
+	Document Profile	Mombamomba ny lokon’ny rakitra
+	Drop Shadow…	Aloka ivelany…
+	Duplicate Group	Alaina dika ny vondrona
+	Duplicate Group…	Alaina dika ny vondrona…
+	Duplicate Layer	Alaina dika ny sosona
+	Duplicate:	Alaina dika:
+	Edit Adjustment…	Ovaina ny fanitsiana…
+	Enable Layer Effects	Alefa ny vokatra fanampin’ny sosona
+	Enhance edge	Hatsaraina ny sisiny
+	Fill with neutral color	Fenoina loko tsy miandany
+	Flow	Tahan’ny fikorianana
+	Functions	Fiasa
+	Global Light…	Hazavana iombonana…
+	Glyphs	Endriky ny tarehintsoratra
+	Gradient Overlay…	Sosona ambony misy fifindran-doko…
+	Gradients	Fifindran-doko
+	Hide Group	Afenina ny vondrona
+	Intersect Transparency Mask	Tazonina ny fihaonana amin’ny saron-tava mangarahara
+	Invalid Zoom	Tsy ekena ny haben’ny fijery
+	Layer Cleanup	Fanadiovana sosona
+	Layer Comps	Firafitry ny sosona voatahiry
+	Lock Group	Hidiana ny vondrona
+	Lock Guides	Hidiana ny tsipika mpitari-drafitra
+	Locked by group	Voahidin’ny vondrona
+	Merge Clipping Mask	Atambatra ny saron-tava mpametra
+	Merge Group	Atambatra ny vondrona
+	Merge Visible	Atambatra ny sosona hita
+	Minimum: 0%, Maximum: 100%	Farany ambany: 0%, farany ambony: 100%
+	Mode	Fomba
+	Navigator	Fivezivezena ao amin’ny sary
+	Neutral color	Loko tsy miandany
+	Neutral color: {color}	Loko tsy miandany: {color}
+	New Artboard	Takelaka famolavolana vaovao
+	Opacity:	Taha tsy mangarahara:
+	Open Other Groups	Sokafana ny vondrona hafa
+	Open This Group	Sokafana ity vondrona ity
+	Painting Mode	Fomba fandokoana
+	Paragraph Styles	Endriky ny andininy
+	Paste Shape Attributes	Apetaka ny toetran’ny endrika
+	Patterns	Motifa
+	Pixel Grid	Tsipika mampisaraka piksel
+	Printer Profile	Mombamomba ny lokon’ny mpanonta
+	Rasterize Vector Mask	Avadika ho piksel ny saron-tava vektora
+	Rendering Intent	Fomba fampifanarahana loko
+	Replace Adjustment	Soloina ny fanitsiana
+	Reset Tool	Averina amin’ny laoniny ny fitaovana
+	Reset Transform	Averina amin’ny laoniny ny fanovana endrika
+	Rulers & Grids	Fitaovam-pandrefesana sy tsipika mifampita
+	Satin…	Mamirapiratra toy ny satina…
+	Saturation	Tanjaky ny loko
+	Scale (%)	Mari-drefy (%)
+	Script Files	Rakitry ny andian-baiko
+	Search for tools, help, and more	Karohina ny fitaovana, fanampiana ary zavatra hafa
+	Select Pixels	Fidina ny piksel
+	Separations	Fanasarahana loko
+	Set flow rate for stroke	Faritana ny tahan’ny fikorianan’ny tsoritra
+	Set opacity for stroke	Faritana ny taha tsy mangaraharan’ny tsoritra
+	Show Group	Aseho ny vondrona
+	Smart Filters	Sivana azo ovaina
+	Smart Object	Singa azo ovaina
+	Stroke	Tsoritra
+	Stroke…	Tsoritra…
+	Subtract Transparency Mask	Esorina amin’ny fifantenana ny saron-tava mangarahara
+	Text Anti-aliasing	Fanalefahana ny sisin-tsoratra
+	Text Orientation	Fitodihan’ny soratra
+	The destination document is no longer open. Choose another one.	Tsy misokatra intsony ilay rakitra haleha. Mifidiana hafa.
+	The document name must be text.	Tsy maintsy soratra ny anaran’ny rakitra.
+	The document or selected layers changed. Choose Duplicate Layer again.	Niova ny rakitra na ny sosona voafantina. Fidio indray ny «Alaina dika ny sosona».
+	The selected components have no width or height to resize	Tsy misy sakany na haavo azo ovaina ireo singa voafantina
+	This bleed does not fit the print layout.	Tsy antonona amin’ny fandaminana ny fanontana ity sisiny fanampiny ity.
+	This layer uses a font that is not installed.	Mampiasa endri-tsoratra tsy voapetraka ity sosona ity.
+	This tool has no options.	Tsy misy safidy ho an’ity fitaovana ity.
+	Tools	Fitaovana
+	Transform	Ovaina endrika
+	Units	Ventin-drefy
+	Use previous layer to create clipping mask	Ampiasaina ny sosona eo ambany hamoronana saron-tava mpametra
+	black	mainty
+	no destination document	tsy misy rakitra haleha
+	white	fotsy
+	1. Select the images to process	1. Safidio ny sary hokarakaraina
+	16 Bit	16 bita
+	16 Bits	16 bita
+	2. Select location to save processed images	2. Safidio ny toerana hitahirizana ny sary voakarakara
+	3. File Type	3. Karazan-drakitra
+	32 Bit	32 bita
+	32 Bits	32 bita
+	3DLUT File	Rakitra 3D LUT
+	4. Preferences	4. Safidy
+	8 Bit	8 bita
+	8 Bits	8 bita
+	A Background layer cannot be moved, reordered, or given a different blending mode or opacity. Convert it to a normal layer to make those changes.	Tsy azo afindra na alahatra indray ny sosona Lafika, ary tsy azo ovaina ny fomba fampifangaroana na ny taha tsy mangaraharany. Avadiho ho sosona tsotra izy hanaovana ireo fanovana ireo.
+	A bleed this wide leaves no image inside the trim. Use a width of {limit} {unit} or less.	Tsy mamela ampahany amin’ny sary ao anatin’ny sisiny hotapahina io sakany io. Ampiasao ny sakany {limit} {unit} na latsaka.
+	Add from device	Ampiana avy amin’ny fitaovana
+	Add image	Ampiana sary
+	Add to mask	Ampiana amin’ny saron-tava
+	All Visible Layers	Ny sosona hita rehetra
+	Also process images in nested source folders	Karakaraina koa ny sary ao amin’ny lahatahiry anatiny
+	Always use Pressure for Opacity. When off, Brush Preset controls pressure	Ampiasaina foana ny tsindrin’ny penina hifehy ny taha tsy mangarahara. Raha vonoina izany, ny fikirana voatahiry ho an’ny borosy no mifehy ny tsindry
+	Always use sidecar XMP files	Ampiasaina foana ny rakitra XMP miaraka amin’ny sary
+	Any bleed leaves no image inside the trim at this print size. Enter 0 {unit} for no bleed.	Raha asiana sisiny fanampiny amin’ity habe fanontana ity dia tsy misy sary tavela ao anatin’ny faritra hotapahina. Ampidiro ny 0 {unit} raha tsy ilaina ny sisiny fanampiny.
+	Artboard Content Only	Ny votoatin’ny takelaka famolavolana ihany
+	Artboard Guides	Tsipika mpitari-drafitry ny takelaka
+	As:	Ho:
+	Ask where to export each time	Anontaniana isaky ny manondrana ny toerana hitahirizana
+	Automatic (recommended)	Ho azy (atolotra)
+	Batch	Fikarakarana andiany
+	Batch completed with errors. See the error log for details.	Vita ny fikarakarana andiany saingy nisy hadisoana. Jereo ny tatitry ny hadisoana raha mila antsipiriany.
+	Batch finished, but the error log could not be saved.	Vita ny fikarakarana andiany, saingy tsy voatahiry ny tatitry ny hadisoana.
+	Black and White	Mainty sy fotsy
+	Black and white	Mainty sy fotsy
+	Blend Images Together	Afangaro ireo sary
+	Brush Preview Color	Lokon’ny fijery mialoha ny borosy
+	Brush Tip Outline	Sisin’ny tendron’ny borosy
+	Canvas Guides	Tsipika mpitari-drafitry ny sehatra fiasana
+	Channel	Fantson-doko
+	Choose a batch folder…	Misafidiana lahatahiry ho an’ny andiany…
+	Choose a file type that supports this document's colour mode and bit depth.	Misafidiana karazan-drakitra afaka mitahiry ny fomba loko sy ny isan’ny bita ampiasain’ity rakitra ity.
+	Choose a source folder.	Misafidiana lahatahiry loharano.
+	Choose an action to run.	Misafidiana hetsika halefa.
+	Choose the folder containing source images	Misafidiana ny lahatahiry misy ny sary loharano
+	Clockwise	Manaraka ny famantaranandro
+	Collage	Fametahana sary
+	Commit or cancel the transform first	Ankatoavy na foano aloha ny fanovana endrika
+	Crop	Tapahina ny sisiny
+	Content-Aware Fill Transparent Areas	Fenoina araka ny votoaty manodidina ny faritra mangarahara
+	Convert Profile to sRGB	Avadika ho sRGB ny mombamomba ny loko
+	Converted to a linked Smart Object	Voavadika ho singa azo ovaina misy rohy
+	Could not open "{name}" because PhotoCraft does not recognize this type of file.	Tsy voasokatra ny "{name}" satria tsy fantatr’i PhotoCraft io karazan-drakitra io.
+	Could not open the Image Processor settings file.	Tsy voasokatra ny rakitry ny fikirana ho an’ny fikarakarana sary.
+	Data Order	Filaharan’ny angona
+	Density	Hakitroky
+	Destination does not exist.	Tsy misy ilay toerana haleha.
+	Detail	Antsipiriany
+	Direction	Fizotra
+	Disable mask	Vonoina ny saron-tava
+	Document Per Artboard	Rakitra iray isaky ny takelaka famolavolana
+	Don't Enlarge	Tsy ampitomboina ny habe
+	Enable Mask	Alefa ny saron-tava
+	Enable mask	Alefa ny saron-tava
+	Enabled	Mandeha
+	Encoding	Fandrafetana kaody
+	Equalize Histogram	Ampitoviana ny fipariahan’ny histograma
+	Error	Hadisoana
+	Export Data Sets as Files	Aondrana ho rakitra ny vondron’angona
+	Export Layers To Files	Aondrana ho rakitra ny sosona
+	Export Selected Artboards	Aondrana ny takelaka voafantina
+	Export files to an assets folder next to the current document	Aondrana ao amin’ny lahatahiry eo akaikin’ny rakitra ankehitriny ny rakitra vokarina
+	Exposure	Tahan’ny hazavana
+	Exposure:	Tahan’ny hazavana:
+	File Extension	Tovan’anaran-drakitra
+	File Info	Fampahalalana momba ny rakitra
+	File Name Prefix	Tovona amin’ny anaran-drakitra
+	File Name Prefix:	Tovona amin’ny anaran-drakitra:
+	File Picker	Fifidianana rakitra
+	File Type	Karazan-drakitra
+	File Type:	Karazan-drakitra:
+	Fill background with color	Fenoina loko ny lafika
+	Frame Rate	Isan’ny sary isan-tsegondra
+	Gradient	Fifindran-doko
+	Free Transform	Fanovana endrika malalaka
+	Geometric Distortion Correction	Fanitsiana ny fiolakolaky ny endrika
+	Grid Size	Haben’ny efamira amin’ny tsipika mifampita
+	Gridline Every	Tsipika isaky ny
+	ICC Profile	Mombamomba ny loko ICC
+	If you can't see the system file picker, you can continue in PhotoCraft. Its file picker shows only folders PhotoCraft already has access to.	Raha tsy hitanao ny fifidianana rakitra an’ny rafitra, dia afaka manohy ao amin’i PhotoCraft ianao. Ireo lahatahiry efa azon’i PhotoCraft idirana ihany no asehony.
+	Ignore sidecar XMP files	Tsy ampiasaina ny rakitra XMP miaraka amin’ny sary
+	Image source	Loharanon’ny sary
+	Imported {name}	Nafarana ny {name}
+	Include All sub-folders	Ampidirina ny lahatahiry anatiny rehetra
+	Include Background in Export	Ampidirina amin’ny fanondranana ny lafika
+	Include Overlapping Areas	Ampidirina ny faritra mifanindry
+	Intersect	Tazonina ny faritra iombonana
+	Invalid numeric entry. A number between {low} and {high} is required. Restored last valid value.	Tsy ekena ny isa nampidirina. Isa eo anelanelan’ny {low} sy {high} no ilaina. Naverina ny sanda manan-kery farany.
+	Keep Waiting	Mbola andrasana
+	Labels	Marika
+	Layer Edges	Sisin’ny sosona
+	Layer Mask	Saron-tavan’ny sosona
+	Layers to Files needs a document with multiple layers.	Mila rakitra misy sosona maromaro ny fanondranana sosona ho rakitra.
+	Line Color	Lokon’ny tsipika
+	Load	Ampidirina
+	Load a settings file from disk	Ampidirina avy amin’ny kapila ny rakitry ny fikirana
+	Load as selection	Ampidirina ho fifantenana
+	Log Errors to File	Soratana anaty rakitra ny hadisoana
+	Mask properties	Toetran’ny saron-tava
+	Mask view	Fijerin’ny saron-tava
+	Mask…	Saron-tava…
+	Maximize Compatibility	Atao mifanaraka amin’ny rindrankajy maro araka izay azo atao
+	Memory Usage Percent	Isan-jaton’ny fitadidiana ampiasaina
+	Merged	Natambatra
+	More Properties	Toetra hafa
+	Multi-Page Document	Rakitra misy pejy maromaro
+	No document is open.	Tsy misy rakitra misokatra.
+	No images have been selected	Tsy misy sary voafantina
+	No layer comp is selected or applied, so nothing was exported.	Tsy nisy firafitry ny sosona voafantina na nampiharina, ka tsy nisy naondrana.
+	No slices are selected. Click a slice in the preview to select it.	Tsy misy silaka voafantina. Tsindrio ao amin’ny fijery mialoha ilay silaka hofantenana.
+	Offset	Takisaka
+	On layers	Eo amin’ny sosona
+	Open a document or choose a source folder.	Sokafy ny rakitra iray na mifidiana lahatahiry loharano.
+	Opened Files	Rakitra nosokafana
+	Output Folder	Lahatahiry hitahirizana ny vokatra
+	Overlay	Sosona ambony
+	Panel Color	Lokon’ny tontonana
+	Perceptual	Araka ny fahitan’ny maso
+	Pick a source folder	Misafidiana lahatahiry loharano
+	Pick an XML file to load	Misafidiana rakitra XML hampidirina
+	Pick an XML file to save	Misafidiana rakitra XML hitahirizana
+	Place Embedded	Apetaka ao anatin’ny rakitra
+	Placing is not available for Indexed Color documents.	Tsy azo ametrahana sary ny rakitra mampiasa loko voalahatra anaty tabilao.
+	Please specify destination.	Farito ny toerana haleha.
+	Please specify the format and location for saving each layer as a file.	Farito ny endrika sy ny toerana hitahirizana ny sosona tsirairay ho rakitra.
+	Please specify the format and location for saving each layer comp as a file.	Farito ny endrika sy ny toerana hitahirizana ny firafitry ny sosona tsirairay ho rakitra.
+	Pressure Curve	Fiolahan’ny tanjaky ny tsindry
+	Preset:	Fikirana voatahiry:
+	Printer Properties needs an open PhotoCraft window.	Mila varavarankely PhotoCraft misokatra ny toetran’ny mpanonta.
+	Radius	Antsasaky ny savaivony
+	Remember to disable the printer's color management in the print settings dialog box.	Tsarovy ny mamono ny fitantanana loko ataon’ny mpanonta ao amin’ny fikirana fanontana.
+	Remember to enable the printer's color management in the print settings dialog box.	Tsarovy ny mandefa ny fitantanana loko ataon’ny mpanonta ao amin’ny fikirana fanontana.
+	Remove Ghosts	Esorina ny aloky ny zavatra nihetsika
+	Remove background	Esorina ny lafika
+	Reposition	Afindra toerana
+	Reset All Warning Dialogs	Averina amin’ny laoniny ny fampitandremana rehetra
+	Reset layer mask	Averina amin’ny laoniny ny saron-tavan’ny sosona
+	Resize to Fit	Ampifanarahina amin’ny habe
+	Resolution Unit	Ventin’ny famaha
+	Reverse Page Order	Avadika ny filaharan’ny pejy
+	Rich Tooltips	Fanazavana amin’ny antsipiriany momba ny fitaovana
+	Run	Alefa
+	Run Action	Alefa ny hetsika
+	Same as Source	Mitovy amin’ny loharano
+	Save as JPEG	Tehirizina ho JPEG
+	Save as PSD	Tehirizina ho PSD
+	Save as TIFF	Tehirizina ho TIFF
+	Save the current dialog settings to disk	Tehirizina ao amin’ny kapila ny fikirana ankehitriny
+	Selected Adjustments	Fanitsiana voafantina
+	Selected Layer Comps Only	Ny firafitry ny sosona voafantina ihany
+	Selection Edges	Sisin’ny fifantenana
+	Show overlay	Aseho ny sosona ambony
+	Slices	Silaka
+	Smart Guides	Tsipika mpitari-drafitra mandeha ho azy
+	Source Folder	Lahatahiry loharano
+	Square Pixels	Piksel efamira
+	Starting Serial Number	Laharana fanombohana
+	Stop for Errors	Ajanona raha misy hadisoana
+	Subtract from mask	Esorina amin’ny saron-tava
+	System alerts (always active)	Fampandrenesana avy amin’ny rafitra (mandeha foana)
+	Target	Kendrena
+	Text Engine	Motera mandrafitra soratra
+	The PDF has {count} pages in the page range; pages {first} to {last} are placed (the page limit is {limit})	Misy pejy {count} ao amin’ilay elanelam-pejin’ny PDF; ny pejy {first} ka hatramin’ny {last} no apetraka (pejy {limit} no fetra)
+	The active document changed. Return to the original document or reopen the dialog.	Niova ny rakitra iasana. Miverena amin’ilay rakitra voalohany na sokafy indray ity boaty ity.
+	The settings file name is not valid text.	Tsy soratra manan-kery ny anaran’ny rakitry ny fikirana.
+	Trim Layers	Tapahina ny sisin’ny sosona
+	Use Open Documents	Ampiasaina ny rakitra misokatra
+	Use Open Images	Ampiasaina ny sary misokatra
+	Use PhotoCraft File Picker	Ampiasaina ny fifidianana rakitra an’i PhotoCraft
+	Use a folder	Ampiasaina ny lahatahiry iray
+	Visible Layers Only	Ny sosona hita ihany
+	White	Fotsy
+	You must choose a destination folder.	Tsy maintsy misafidy lahatahiry hitahirizana ianao.
+	You must choose a source folder.	Tsy maintsy misafidy lahatahiry loharano ianao.
+	You must save to at least one file type.	Tsy maintsy mitahiry amin’ny karazan-drakitra iray farafahakeliny ianao.
+	couldn't read the file	tsy voavaky ilay rakitra
+	it is a folder, not a file; drop the files inside it instead	lahatahiry io; ireo rakitra ao anatiny no tarihina eto
+	pixels	piksel
+	pixels/cm	piksel/cm
+	pixels/inch	piksel/isaky ny ankihibe
+	{count} stored slices past the first {max} were ignored	Tsy noraharahaina ny silaka voatahiry {count} taorian’ny silaka {max} voalohany

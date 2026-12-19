@@ -2698,3 +2698,134 @@ preview	Title	Lohateny
 	✓ None	✓ Tsy misy
 	➕ New comment	➕ Hevitra vaovao
 	📂  Browse…	📂 Hijery…
+	3-D	3D
+	Accent	Loko fanasongadinana
+	Accent {n}	Loko fanasongadinana {n}
+	Actions	Hetsika
+	Agents	Mpanampy AI
+	Alt:	Soratra solony:
+	Alt\nText	Soratra\nsolony
+	An export is still in progress. Try again when it finishes.	Mbola eo am-pamoahana rakitra. Averina andramana rehefa vita izany.
+	Angle	Zoro
+	AutoCorrect	Fanitsiana ho azy
+	AutoFit	Fampifanentanana habe ho azy
+	Balloons	Boatin-kafatra
+	Bookmarks	Tsoratadidy
+	Border\nPainter	Fandokoana\nsisin-tsela
+	Box	Boaty
+	Breaks	Fisarahana
+	Bullet Library	Tahirin’ny marika lisitra
+	Captions	Soratra fanazavana
+	Cell	Sela
+	Cell\nMargins	Sisin’ny\nsela
+	Choose a paper size from the selected printer.	Safidio amin’ireo habe tohanan’ny mpanonta voafidy ny haben’ny taratasy.
+	Choose an app to open the file with.	Misafidiana rindrankajy hanokafana ilay rakitra.
+	Citations	Fitononana loharano
+	Contextual	Miankina amin’ny teny manodidina
+	Controls	Singa fanaraha-maso
+	Could not open printer properties: {error}	Tsy voasokatra ny toetran’ny mpanonta: {error}
+	Couldn't make a copy to open: {error}	Tsy voaforona ny dika hosokafana: {error}
+	Couldn't show the app chooser ({error}). Use Save As instead.	Tsy naseho ny safidy rindrankajy ({error}). Ampiasao ny «Tehirizina amin’ny anarana hafa».
+	Cross-reference	Rohy mankamin’ny fizarana hafa
+	Custom Properties	Toetra ampanarahina
+	Czech	Tseky
+	Data	Angona
+	Demote	Ampidinina ambaratonga
+	Diagonal	Mitsivalana an-jorony
+	Diagram Styles	Endriky ny kisary
+	Dictate	Atao soratra ny teny tenenina
+	Direction	Fizotra
+	Discretionary	Araka ny safidy
+	Document1	Rakitra1
+	Downloading {name}	Alaina ny {name}
+	Edit…	Ovaina…
+	Effects	Vokatra fanampiny
+	Embedded file	Rakitra natsofoka
+	Enclosure	Famantarana manodidina
+	Equation frame	Faritra misy raikipohy
+	Eraser	Famafana
+	Fit	Ampifanarahina amin’ny habe
+	Font…	Endri-tsoratra…
+	Formula	Raikipohy
+	Formula:	Raikipohy:
+	Glow	Hazavana manodidina
+	Grid	Tsipika mifampita
+	Gujarati	Gojaraty
+	Hindi	Hindy
+	Historical	Ara-tantara
+	Hyphenation	Fisarahan-teny
+	Immersive	Fijery tsy misy fanelingelenana
+	Indentation	Takisaka
+	Indented	Misy takisaka
+	Inline	Anaty andalana
+	Interface	Seha-pampiasa
+	Inverse	Mifanohitra
+	Label:	Marika:
+	Labels	Marika
+	Lasso	Tady fifantenana
+	Lasso selection	Fifantenana amin’ny tady
+	Layouts	Fandaminana
+	Legend	Fanazavana marika
+	Level	Ambaratonga
+	Macros	Andian-baiko
+	Manual…	Atao tanana…
+	Mark	Asiana marika
+	Math AutoCorrect	Fanitsiana marika matematika ho azy
+	More >>	Misimisy kokoa >>
+	Number	Isa
+	Offset (pt):	Takisaka (pt):
+	Omit	Avela
+	On: words pasted right after . ! or ? get the missing space in front of them. Turn it off to paste code, addresses or data exactly as copied.	Raha mandeha: ampiana elanelana alohan’ny teny apetaka avy hatrany aorian’ny . ! na ?. Vonoy raha hametaka kaody, adiresy na angona araka ny nakana dika azy.
+	Open With shows your system's list of apps to choose from. Save As saves a copy.	Ny «Sokafana amin’ny» dia mampiseho ny lisitry ny rindrankajy ao amin’ny rafitrao. Ny «Tehirizina amin’ny anarana hafa» dia mitahiry dika iray.
+	Open With…	Sokafana amin’ny…
+	Opening embedded files isn't available on this system yet. Save a copy instead.	Mbola tsy azo sokafana amin’ity rafitra ity ny rakitra natsofoka. Tehirizo dika iray.
+	Opening embedded files isn't available on this system yet. You can save a copy.	Mbola tsy azo sokafana amin’ity rafitra ity ny rakitra natsofoka. Azo tehirizina ny dika iray.
+	Order	Filaharana
+	Outline	Drafitra
+	Outline Tools	Fitaovana fandaminana drafitra
+	Overtype	Fanoratana manolo
+	Pen	Penina
+	Play	Alefa
+	Printer Properties…	Toetran’ny mpanonta…
+	Properties	Toetra
+	Recipients	Mpandray
+	Record	Raketina
+	Records	Singa voarakitra
+	Rewind	Averina mihemotra
+	Row	Andalana
+	Run-in	Mitohy amin’ny andalana iray
+	Saved {path}	Voatahiry ny {path}
+	Select\nRecipients	Fantenana\nmpandray
+	Separator:	Fanasarahana:
+	Shading	Loko afara
+	Sheets	Takelaka
+	Soft Edges	Sisiny manjavozavo
+	Source code: github.com/storytold/wordcraft	Kaody fototra: github.com/storytold/wordcraft
+	Space	Elanelana
+	Spaces	Elanelana
+	Split	Zaraina
+	Standard	Manara-penitra
+	Start-up	Fanombohana
+	Status	Toetra ankehitriny
+	Structures	Rafitra
+	Style:	Endrika:
+	Styles:	Endrika:
+	Subentry:	Zana-teny:
+	Switch\nWindows	Ovaina ny\nvaravarankely
+	Symbols	Marika
+	Symbol…	Marika…
+	Synonyms	Teny mitovy hevitra
+	That is an open document. Choose another name for the embedded file.	Efa misokatra io rakitra io. Mifidiana anarana hafa ho an’ilay rakitra natsofoka.
+	The driver did not return settings for the selected printer.	Tsy nanome fikirana ho an’ilay mpanonta voafidy ny rindrankajy mpamily.
+	The selection changed before the embedded file could be saved. Select the object and try again.	Niova ny fifantenana talohan’ny nitahirizana ilay rakitra natsofoka. Fidio ilay singa ary avereno andramana.
+	Thesaurus	Rakibolana misy teny mitovy hevitra
+	This kind of file can only be saved, not opened from the document.	Azo tehirizina ihany ity karazana rakitra ity fa tsy azo sokafana avy ao amin’ilay tahirin-kevitra.
+	This object holds {name}.	Misy ny {name} ao amin’ity singa ity.
+	To:	Ho an’i:
+	Tools	Fitaovana
+	Transform	Ovaina endrika
+	Type	Karazana
+	Views	Fijery
+	{name} (embedded)	{name} (natsofoka)
+	{n} characters	Tarehintsoratra {n}
+	{n} pt and above	{n} pt no ho miakatra

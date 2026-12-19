@@ -98,10 +98,10 @@
 	Alt\nText	Alt\nSoratra
 	An open-source, clean-room project. Not affiliated with Microsoft.	Tetik'asa malalaka sy efitra madio. Tsy mifandray amin'ny Microsoft.
 	Animated GIF (.gif)	GIF mihetsika (.gif)
-	Animation Painter (double-click to keep it on)	Animation Painter (tsindrio indroa mba hitohy)
+	Animation Painter (double-click to keep it on)	Fakana tahaka ny sarimiaina (tsindrio indroa mba hitohy)
 	Animation Styles	Styles Animation
 	Animation\nPainter	Sarimiaina\nmpanao hosodoko
-	Animation\nPane	Sarimiaina\nPane
+	Animation\nPane	Tontonana\nsarimiaina
 	Animations	Sarimiaina
 	Appear	Miseho
 	Applies to this presentation's theme colours.	Mihatra amin'ny loko lohahevitry ity famelabelarana ity.
@@ -689,7 +689,7 @@
 	New Photo Album…	Raki-tsary vaovao…
 	New Presentation	Fampisehoana vaovao
 	New Slide	Takelaka fampisehoana vaovao
-	New Slide (⇧⌘N)	Slide vaovao (⇧⌘N)
+	New Slide (⇧⌘N)	Takelaka fampisehoana vaovao (⇧⌘N)
 	New Text Box	Boaty lahatsoratra vaovao
 	New Window needs a slide	Ny Window vaovao dia mila slide
 	New Window needs an open presentation	Mila famelabelarana misokatra ny New Window
@@ -831,13 +831,13 @@
 	Pie	Kisary boribory
 	Plan\nBuild\nLaunch	Plan\nKinova\nAlefaso
 	Plastic	plastika
-	Play Across Slides	Lalao Across Slides
-	Play Full Screen	Lalao Full Screen
-	Play Narrations	Lalao Narrations
+	Play Across Slides	Alefa amin’ny takelaka maro
+	Play Full Screen	Alefa manontolo efijery
+	Play Narrations	Alefa ny fitantarana
 	Play animated GIF	Milalao GIF animation
-	Play from Current Slide	Milalao amin'ny Slide Current
+	Play from Current Slide	Alefa avy amin’ny takelaka ankehitriny
 	Play from Start	Lalao manomboka manomboka
-	Play from\nCurrent Slide	Lalao avy amin'ny\nSlide ankehitriny
+	Play from\nCurrent Slide	Alefa avy amin’ny\ntakelaka ankehitriny
 	Play from\nStart	Lalao avy amin'ny\nAtombohy
 	Play or pause media	Alefaso na atsaharo ny haino aman-jery
 	Play the shape's media	Alefaso ny median'ny endrika
@@ -853,9 +853,9 @@
 	PowerPoint Presentation (.pptx)	Fampisehoana PowerPoint (.pptx)
 	Presentations	Famelabelarana
 	Presentations and slide shows, rebuilt from scratch in pure Rust.	Famelabelarana sy seho an-tsary, naorina hatrany am-boalohany tamin'ny Rust madio.
-	Presentations you open show up here. Use Open to browse for one.	Ireo famelabelarana nosokafanao dia miseho eto. Ampiasao ny Open raha hijery iray.
+	Presentations you open show up here. Use Open to browse for one.	Miseho eto ireo fampisehoana nosokafanao. Ampiasao ny «Sokafana» hitadiavana iray.
 	Presented by a speaker (full screen)	Atolotry ny mpandahateny (ecran feno)
-	Presenter View	View Mpanolotra
+	Presenter View	Fijerin’ny mpanolotra
 	Presenter View — DeckCraft	Vidin'ny mpanolotra — DeckCraft
 	Presenter\nView	mpanolotra\nFijery
 	Preset gradients	gradients preset
@@ -925,9 +925,9 @@
 	Reset 3-D	Avereno 3-D
 	Reset Background	Avereno averina
 	Reset Crop	Avereno ny sary manontolo
-	Reset Picture	Reset sary
-	Reset Slide Background	Avereno indray ny Slide Background
-	Reset to Defaults	Hiverina any amin'ny Defaults
+	Reset Picture	Averina amin’ny laoniny ny sary
+	Reset Slide Background	Averina amin’ny laoniny ny afaran’ny takelaka
+	Reset to Defaults	Averina amin’ny fikirana voalohany
 	Resize shape to fit text	Hanova endrika mba hifanaraka amin'ny lahatsoratra
 	Resolve	Manapa-kevitra
 	Resolve Thread	Famahana kofehy
@@ -1034,26 +1034,26 @@
 	Size and Position	Habe sy toerana
 	Size and Position…	Habe sy toerana…
 	Slide	Takelaka fampisehoana
-	Slide background fill	Fameno ny lamosina Slide
-	Slide number	Laharan'ny Slide
-	Slide text	Slide lahatsoratra
+	Slide background fill	Famenoana ny afaran’ny takelaka
+	Slide number	Laharan’ny takelaka
+	Slide text	Soratra eo amin’ny takelaka
 	Slide timings recorded.	Voarakitra ny fotoana Slide.
-	Slide title	Lohateny Slide
+	Slide title	Lohatenin’ny takelaka
 	Slide {n}	Vidin'ny {n}
 	Slide {n} of {total}	Ampahany {n} ny {total}
-	Slide {n}: {issue} — {name}	Slide {n}: {issue} - {name}
-	Slide {n}: “{word}”	Slide {n}: "{word}"
+	Slide {n}: {issue} — {name}	Takelaka {n}: {issue} — {name}
+	Slide {n}: “{word}”	Takelaka {n}: “{word}”
 	Slide\nMaster	Takelaka fampisehoana\nTompoko
 	Slide\nNumber	Takelaka fampisehoana\nIsa
 	Slide\nSize	Takelaka fampisehoana\nHabe
-	Slide\nSorter	Takelaka fampisehoana\nSorter
+	Slide\nSorter	Fandaharana\ntakelaka
 	Slides	Takelaka fampisehoana
-	Slides (e.g. 1,3,5):	Slides (oh : 1, 3, 5):
-	Slides Per\nPage: {n}	Slides Per\nPejy: {n}
-	Slides from Outline	Slides avy amin'ny Outline
-	Slides from Outline…	Slides avy amin'ny Outline…
-	Slides per page	Slides isaky ny pejy
-	Slides sized for:	Slides natao ho an'ny:
+	Slides (e.g. 1,3,5):	Takelaka (ohatra: 1, 3, 5):
+	Slides Per\nPage: {n}	Takelaka isaky ny\npejy: {n}
+	Slides from Outline	Takelaka avy amin’ny drafitra
+	Slides from Outline…	Takelaka avy amin’ny drafitra…
+	Slides per page	Takelaka isaky ny pejy
+	Slides sized for:	Haben’ny takelaka araka ny:
 	Slides: choose a range from 1 to {n}	Slides: mifidiana isan-karazany manomboka amin'ny 1 ka hatramin'ny {n}
 	Slide…	Takelaka fampisehoana…
 	Small (640 px wide)	Kely (640 px ny sakany)
@@ -1272,3 +1272,171 @@
 @plural	{n} Slide|{n} Slides	Vidin'ny {n}|Ireo singa mifandraika amin'ny {n}
 @plural	{n} contributor|{n} contributors	Ireo singa mifandraika amin'ny {n}|Ireo singa mifandraika amin'ny {n}
 @plural	{n} presentation|{n} presentations	Ampahany {n}|Ireo singa mifandraika amin'ny {n}
+	  Present  	Aseho
+	(missing)	(tsy hita)
+	3-D	3D
+	3-D Format	Endrika 3D
+	Across	Manaraka ny sakany
+	Action on click	Hetsika rehefa tsindrina
+	Add Point	Ampiana teboka
+	Add Shape After	Ampiana endrika eo aoriana
+	Agents use DeckCraft without a window. The ArtCraft Launcher's Settings › AI agents switch lets them into the open window once the suite's AI-MCP flag is on.	Mampiasa DeckCraft tsy misy varavarankely ny mpanampy AI. Rehefa alefa ny AI-MCP, ny safidy Fikirana › Mpanampy AI ao amin’ny ArtCraft Launcher no mamela azy ireo hampiasa ny varavarankely misokatra.
+	Angle	Zoro
+	Animation Pane	Tontonana ho an’ny sarimiaina
+	Animation Painter	Fakana tahaka ny sarimiaina
+	Appearance	Endrika ivelany
+	Apply to	Ampiharina amin’ny
+	Audio	Feo
+	AutoCorrect	Fanitsiana ho azy
+	Autofit	Fampifanentanana habe ho azy
+	Bevel	Sisiny voakapa mitongilana
+	Box	Boaty
+	Briefing	Fampahafantarana fohy
+	By	Araka ny
+	Cameo	Sarin’ny fakantsary mivantana
+	Camera	Fakantsary
+	Canvas	Sehatra fiasana
+	Caps	Sora-baventy
+	Chime	Feon-dakolosy
+	Command Palette	Lisitry ny baiko
+	Compress	Ahenina ny habeny
+	Copy shapes to keep their source formatting.	Alaivo dika ireo endrika mba hitazonana ny fandrafetana niaviany.
+	Copy shapes to paste them as a picture.	Alaivo dika ireo endrika mba hametahana azy ho sary.
+	Corner Point	Teboka an-jorony
+	Custom character	Tarehintsoratra ampanarahina
+	Custom show	Fampisehoana manokana
+	Dark appearance, switch to light	Endrika maizina, avadika ho mazava
+	Dash	Tsipi-panohizana
+	Dash Dot	Tsipi-panohizana sy teboka
+	Dashes	Tsipi-panohizana
+	Demote	Ampidinina ambaratonga
+	Diagonal Up Border	Sisiny mitsivalana miakatra
+	Diagram Styles	Endriky ny kisary
+	Direction	Fizotra
+	Drawing	Sary atao tanana
+	Effect Options	Safidin’ny vokatra fanampiny
+	Effects	Vokatra fanampiny
+	Fade in (s):	Mipoitra tsikelikely (s):
+	Fade out (s):	Manjavona tsikelikely (s):
+	Fit	Ampifanarahina amin’ny habe
+	Font size	Haben’ny endri-tsoratra
+	Footers	Soram-pejy ambany
+	Format Background	Amboarina ny loko na sary afara
+	Frame Slides	Asiana zana-tsisiny ny takelaka
+	Freeform	Endrika malalaka
+	From	Avy amin’ny
+	Glow	Hazavana manodidina
+	Grid	Tsipika mifampita
+	Grid Options	Safidin’ny tsipika mifampita
+	Grow & Turn	Mihalehibe sy mihodina
+	Guides	Tsipika mpitari-drafitra
+	Hierarchy	Rafitra misy ambaratonga
+	Images	Sary
+	In	Ao anatiny
+	Inset	Atsofoka anatiny
+	Layout Placeholders	Toerana natokana ao amin’ny fandaminana
+	Layouts	Fandaminana
+	Light appearance, switch to dark	Endrika mazava, avadika ho maizina
+	Long Dash	Tsipi-panohizana lava
+	Long Dash Dot	Tsipi-panohizana lava sy teboka
+	Margins (pt)	Elanelana amin’ny sisiny (pt)
+	Measurement units	Ventin-drefy
+	Media	Haino aman-jery
+	Motion Paths	Lalan’ny fihetsehana
+	Mouse Click	Tsindrin’ny totozy
+	Mouse Over	Rehefa andalovan’ny totozy
+	Move Guide	Afindra ny tsipika mpitari-drafitra
+	Move Handle	Afindra ny tahony
+	Move Point	Afindra ny teboka
+	Move Slide	Afindra ny takelaka
+	Notes Master	Modelin’ny pejy fanamarihana
+	Notes Placeholders	Toerana natokana ho an’ny fanamarihana
+	Nudge	Afindra kely
+	Offset X	Takisaka X
+	Offset Y	Takisaka Y
+	On Click	Rehefa tsindrina
+	On Click Of	Rehefa tsindrina ny
+	Open Dialog	Sokafana ny boaty fifampiresahana
+	Open Path	Lalana tsy mikatona
+	Open from	Sokafana avy amin’ny
+	Opened presentation	Fampisehoana nosokafana
+	Order Objects	Fandaharana singa
+	Orientation:	Fitodihana:
+	Outline (*.txt)	Drafitra (*.txt)
+	Outline (.txt)	Drafitra (.txt)
+	Outline View	Fijery drafitra
+	Outline/RTF (*.rtf)	Drafitra/RTF (*.rtf)
+	Outline/RTF (.rtf)	Drafitra/RTF (.rtf)
+	Pane	Tontonana
+	Pattern	Motifa
+	Pen Style	Endriky ny penina
+	Pens	Penina
+	Pitch	Haavon’ny feo
+	Play	Alefa
+	Playback	Fandefasana
+	Portrait Orientation	Fitodihana mitsangana
+	Preview Animations	Zahàna mialoha ny sarimiaina
+	Properties	Toetra
+	Quick Styles	Endrika vonona hampiasaina
+	Recolor	Ovaina ny loko
+	Record	Raketina
+	Regroup	Atambatra indray
+	Reorder Animation	Ovaina ny filaharan’ny sarimiaina
+	Replacements	Soloina ho azy
+	Reset Effects	Averina amin’ny laoniny ny vokatra fanampiny
+	Reset Slide	Averina amin’ny laoniny ny takelaka
+	Reset Style	Averina amin’ny laoniny ny endrika
+	Resolution	Hamafin-tsary
+	Ribbon Tab	Sokajy ao amin’ny fehin-tsafidy
+	Sample deck: Northern Lights	Fampisehoana santionany: Hazavana any avaratra
+	Scale X	Mari-drefy X
+	Scale Y	Mari-drefy Y
+	Search commands	Karohina ny baiko
+	Select None	Fafana ny fifantenana
+	Set Text	Faritana ny soratra
+	Shading	Loko afara
+	Size & Properties	Habe sy toetra
+	Size (% of text)	Habe (% amin’ny soratra)
+	Slide Image	Sarin’ny takelaka
+	Slide Master	Modelin’ny takelaka fampisehoana
+	Slide Number	Laharan’ny takelaka
+	Slide Show	Fampandehanana ny fampisehoana
+	Slide Size	Haben’ny takelaka
+	Slide Sorter	Fandaharana takelaka
+	Slide Zoom	Fampitodihana amin’ny takelaka iray
+	Smaller PDF (150 DPI)	PDF maivana kokoa (150 DPI)
+	Smooth Corners	Hamafisina ho boribory ny zorony
+	Smooth Point	Teboka mampitohy miolaka
+	Snap	Miraikitra amin’ny tsipika
+	Soft Edges	Sisiny manjavozavo
+	Square Dot	Teboka efa-joro
+	Standard (4:3)	Manara-penitra (4:3)
+	Start	Fanombohana
+	Start at	Manomboka amin’ny
+	Symbols	Marika
+	Task Pane	Tontonana fiasana
+	Text Options	Safidin’ny soratra
+	Text Transform	Fanovana endriky ny soratra
+	The file was not saved	Tsy voatahiry ilay rakitra
+	Thesaurus	Rakibolana misy teny mitovy hevitra
+	This presentation has no custom shows.	Tsy misy fampisehoana manokana ato.
+	Tools	Fitaovana
+	Top bevel	Sisiny ambony voakapa mitongilana
+	Transform	Ovaina endrika
+	Trigger	Fampanombohana
+	Trim	Tapahina ny ampahany
+	Trim Media	Tapahina ny ampahan’ny haino aman-jery
+	Type	Karazana
+	Variants	Safidy endrika
+	Vertical In	Miditra mitsangana
+	Very Loose	Malalaka dia malalaka
+	Video	Horonan-tsary
+	Warp	Ovaina ny fiolahana
+	Wavy	Misamboaravoara
+	White Outline	Sisiny fotsy
+	Zig zag	Mivilivily
+	Zoom on	Alehibehazina ny fijery amin’ny
+	Your name (comments)	Anaranao (fanehoan-kevitra)
+	e.g. 1-3, 5	ohatra: 1-3, 5
+	{name} (opened presentation)	{name} (fampisehoana nosokafana)
+	▶ Play From	▶ Alefa manomboka amin’ny

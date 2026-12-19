@@ -1,0 +1,1274 @@
+# Malagasy (mg) interface catalog. Machine-assisted draft from English sources.
+# Clean room: translated from the plain meaning of English interface labels.
+# Missing keys show in English. See ATTRIBUTION.md for provenance.
+
+	  Fixed date (empty = update automatically):	  Daty raikitra (foana = fanavaozana ho azy):
+	  Footer text:	  lahatsoratra amin'ny footer:
+	  Format:	  endrika:
+	 (not checked)	 (tsy voamarina)
+	 (notes)	 (naoty)
+	 — Edited	 — Ovaina
+	(no spelling suggestions)	(tsy misy soso-kevitra tsipelina)
+	+ Add	+ Manampy
+	+ New Comment	+ Hevitra vaovao
+	+ New Slide	+ Slide vaovao
+	+ Row	+ Andalana
+	+ Series	+ Série
+	1 picture	Sary 1
+	1 picture with title	Sary 1 misy lohateny
+	1 slide per page	1 isaky ny pejy
+	1.5 lines	Ireo singa mifandraika amin'ny 1.5
+	100% Stacked Bar	Bara mifampitohy 100%
+	100% Stacked Column	Tsanganana mifanaingina 100%
+	2 pictures	Sary 2
+	2 pictures with title	Sary 2 misy lohateny
+	2 slides per page	Ireo singa mifandraika amin'ny 2
+	3 slides per page	Ireo singa mifandraika amin'ny 3
+	3-D Rotation	Ny fiovan'ny 3-D
+	4 pictures	Sary 4
+	4 pictures with title	Sary 4 misy lohateny
+	4 slides per page	Ireo singa mifandraika amin'ny 4
+	6 slides per page	Ireo singa mifandraika amin'ny 6
+	9 slides per page	Ireo singa mifandraika amin'ny 9
+	A fixed copy that keeps its layout on any device	Kopia raikitra izay mitazona ny filaharany amin'ny fitaovana rehetra
+	A photo album holds at most 48 pictures or text boxes	Ny rakitsary iray dia mitazona sary na boaty lahatsoratra 48 indrindra
+	ALL pictures black and white	Sary mainty sy fotsy REHETRA
+	About DeckCraft	Ireo singa mifandraika amin'ny DeckCraft
+	Accent 1	Vidiny 1
+	Accent 2	Vidiny 2
+	Accent 3	Vidiny 3
+	Accent 4	Vidiny 4
+	Accent 5	Vidiny 5
+	Accent 6	Vidiny 6
+	Accept	Ekena
+	Accept All ({n})	Ekeo daholo ({n})
+	Accept Revision	Ekeo ny Fanavaozana
+	Accept\nAll	Ekena\nRehetra
+	Accessibility Checker	Fanamarinana ny fahazoan’ny rehetra mampiasa
+	Account	Kaonty
+	Action	Asa
+	Action Button: {kind}	bokotra hetsika: {kind}
+	Action Buttons	bokotra hetsika
+	Action Settings	Fikirana hetsika
+	Action Settings…	Fikirana hetsika…
+	Action on mouse over	Hetsika amin'ny totozy
+	Add Animation	Ampio Animation
+	Add Assistant	Ampio Assistant
+	Add Horizontal Guide	Ampio Torolalana mitsivalana
+	Add Pictures…	Ampio sary…
+	Add Section	Ampio fizarana
+	Add Shape	Ampiana endrika
+	Add Shape Above	Ampio endrika ambony
+	Add Shape Before	Ampio endrika aloha
+	Add Shape Below	Ampio endrika eto ambany
+	Add Vertical Guide	Ampio Torolàlana mitsangana
+	Add a category	Hanampy sokajy
+	Add a picture or a text box first	Ampio sary na boaty lahatsoratra aloha
+	Add a tag	Manampia marika
+	Add a title	Manampia lohateny
+	Add a title with a picture or some text to get layout ideas.	Manampia lohateny misy sary na lahatsoratra mba hahazoana hevitra momba ny fandrindrana.
+	Add an author	Ampio mpanoratra
+	Add comments	Ampio fanehoan-kevitra
+	Add to Quick Access Toolbar	Ampiana ao amin’ny fitaovana idirana haingana
+	Add\nAnimation	Ampiana\nSarimiaina
+	Address:	Adiresy:
+	Adjust Shape	Ahitsio Endriky
+	After	Taorian'izay
+	After Previous	Taorian'ny teo aloha
+	After text	Aorian'ny lahatsoratra
+	After:	Taorian'ny:
+	Airplane	fiaramanidina
+	Album theme	Lohahevitra momba ny rakikira
+	Align Bottom	Ahitsio Ambany
+	Align Cell Text	Ampifanaraho ny Text Cell
+	Align Center	Alaharo eo afovoany
+	Align Middle	Ahitsio Afovoany
+	Align Selected Objects	Ahitsio ireo zavatra voafantina
+	Align Top	Ahitsio Ambony
+	Align text to the bottom of the cell	Ampifanitsy amin'ny faran'ny sela ny lahatsoratra
+	Align text to the center of the cell	Ampifanitsy amin'ny afovoan'ny sela ny lahatsoratra
+	Align text to the top of the cell	Ampifanitsy amin'ny tampon'ny sela ny lahatsoratra
+	Align to Slide	Ampifanaraho amin'ny Slide
+	All Borders	Borders rehetra
+	All caps	Sorabaventy avokoa
+	All slides	Slide rehetra
+	All slides on	Mandeha ny slide rehetra
+	Alt Text	Soratra fanolo
+	Alt text	Soratra fanolo
+	Alt\nText	Alt\nSoratra
+	An open-source, clean-room project. Not affiliated with Microsoft.	Tetik'asa malalaka sy efitra madio. Tsy mifandray amin'ny Microsoft.
+	Animated GIF (.gif)	GIF mihetsika (.gif)
+	Animation Painter (double-click to keep it on)	Animation Painter (tsindrio indroa mba hitohy)
+	Animation Styles	Styles Animation
+	Animation\nPainter	Sarimiaina\nmpanao hosodoko
+	Animation\nPane	Sarimiaina\nPane
+	Animations	Sarimiaina
+	Appear	Miseho
+	Applies to this presentation's theme colours.	Mihatra amin'ny loko lohahevitry ity famelabelarana ity.
+	Apply Animation	Ampiharo ny Animation
+	Apply Design Idea	Ampiharo hevitra famolavolana
+	Apply To All	Ampiharina amin’ny rehetra
+	Apply only to this picture	Ampiharo amin'ity sary ity ihany
+	Apply to All	Ampiharina amin’ny rehetra
+	Apply\nTo All	Ampiharina\nHo an'ny rehetra
+	Arrow at end	Arrow amin'ny farany
+	Arrow at start	Arrow eo am-piandohana
+	Arrows at both ends	Zana-tsipìka amin'ny sisiny roa
+	Artistic Effects	Vokatra ara-javakanto
+	Artistic\nEffects	Artistika\nVokatra hita maso
+	As One Object	Toy ny zavatra iray
+	As:	toy ny:
+	Audio from File…	Audio avy amin'ny rakitra…
+	AutoCorrect Options…	Safidin’ny fanitsiana mandeha ho azy…
+	AutoCorrect as you type	AutoCorrect rehefa manoratra ianao
+	Automatic bulleted and numbered lists	Lisitra misy bala sy laharana mandeha ho azy
+	Available formats:	Misy endrika:
+	Back	Hiverina
+	Back (Esc)	Miverina (Esc)
+	Back 0.25 seconds	Miverena 0.25 segondra
+	Back or Previous	Miverina na teo aloha
+	Background\nStyles	Lafika\nFomba
+	Balanced	Mifandanja
+	Banded Columns	Tsanganana misy tarika
+	Banded Rows	Andalana mifandimby loko
+	Basic Cycle	Cycle fototra
+	Basic List	Lisitra fototra
+	Basic Process	Dingana fototra
+	Before text	Alohan'ny lahatsoratra
+	Begin arrow	Manomboka zana-tsipìka
+	Begin size	Atombohy ny habeny
+	Beginning	Manomboka
+	Black Pen	Pen mainty
+	Black on	Mainty eo
+	Blank Presentation	Famelabelarana banga
+	Blinds	Jamba
+	Blue Pen	Pen manga
+	Body	Vatana
+	Body font	Endriky ny vatana
+	Body sample  {font}	Vidiny {font}
+	Body:	Vatana:
+	Bold Flash	Flash mafy
+	Bottom Border	Border ambany
+	Bottom bevel	Bevel ambany
+	Bottom left	Ambany ankavia
+	Bottom right	Ambany havanana
+	Bounce Left	Mitsambikina ankavia
+	Box and Whisker	Box sy Whisker
+	Bright room	Efitrano mamirapiratra
+	Brightness {pct}	Famirapiratana {pct}
+	Brightness {pct}%	Famirapiratana {pct}%
+	Bring\nForward	Ento\nMandrosoa
+	Browse for Themes needs the desktop app for now	Mila ny rindranasa desktop amin'izao fotoana izao ny fikarohana lohahevitra
+	Browse for Themes…	Mikaroka lohahevitra…
+	Browsed at a kiosk (full screen)	Nojerena tao amin'ny kiosk (ecran feno)
+	Browsed by an individual (window)	Nojeren'olona iray (varavarankely)
+	Bubble	Kisary boribory miova habe
+	Bulleted	Bala
+	Bullets	Marika anaty lisitra
+	Bullets and Numbering	Bala sy fanisana
+	Bullets and Numbering…	Bala sy fanisana…
+	By Paragraph	Amin'ny fehintsoratra
+	Camera capture is not available yet	Mbola tsy misy ny fakan-tsary
+	Cap type	Karazana satroka
+	Capitalize Each Word	Asio renibeny ny Teny tsirairay
+	Capitalize first letter of sentences	Ataovy ny litera voalohany amin'ny fehezanteny
+	Capitalize names of days	Soraty amin'ny renibeny ny anaran'ny andro
+	Captions under pictures	Soso-kevitra eo ambanin'ny sary
+	Cartoon	Sariitatra
+	Cell Margins	Ny sisin'ny sela
+	Change Chart Type	Ovaina ny karazan’ny kisary
+	Change Colors	Hanova loko
+	Change File Type	Ovaina ny karazan-drakitra
+	Change Layout	Ovaina ny fandaminana
+	Change Picture	Hanova sary
+	Change Picture…	Ova ny sary…
+	Change Shape	Hanova endrika
+	Change Spelling	Hanova tsipelina
+	Change to:	Ovay ho:
+	Change\nChart Type	Ovaina\nKarazana tabilao
+	Character Spacing	Ny elanelan'ny toetra
+	Character spacing must be a number	Tokony ho isa ny elanelan'ny litera
+	Chart	Kisary
+	Chart Data	Data tabilao
+	Chart Design	Volavolan’ny kisary
+	Chart Elements	Singa tabilao
+	Chart cell	Selan'ny tabilao
+	Chart…	Kisary…
+	Check Accessibility	Hamarinina ny fahazoan’ny rehetra mampiasa
+	Check for Issues	Jereo ny olana
+	Check for Updates…	Hamarino raha misy fanavaozana…
+	Check\nAccessibility	Jereo\nFahazoan’ny rehetra mampiasa
+	Checking for updates…	Mijery fanavaozana…
+	Chilly	Mangatsiaka
+	Choose a Diagram Graphic	Mifidiana sary kisary
+	Choose a SmartArt Graphic	Mifidiana SmartArt Graphic
+	Choose a body font.	Misafidiana endritsoratra vatana.
+	Choose a font	Misafidiana endritsoratra
+	Choose a heading font.	Misafidiana endri-tsoratra.
+	Choose a slide to show it, or press G to return.	Mifidiana slide hanehoana azy, na tsindrio G raha hiverina.
+	Choose where to save	Fidio ny toerana hotehirizina
+	Choosing a presentation to reuse needs the desktop app	Mila ny fampiharana desktop ny fisafidianana famelabelarana hampiasaina indray
+	Choosing a sound file needs the desktop app	Mila ny app desktop ny fisafidianana rakitra feo
+	Clear All Formatting	Fafao ny format rehetra
+	Clear the tab at {pos}	Esory ny tabilao ao amin'ny {pos}
+	Click	Tsindrio
+	Click a colour in the picture to make it transparent	Kitiho loko iray amin'ny sary mba hahatonga azy ho mangarahara
+	Click a symbol to insert it at the insertion point.	Kitiho marika iray hampidirana azy eo amin'ny teboka fampidirana.
+	Click icon to add SmartArt graphic	Kitiho ny kisary mba hanampiana sary SmartArt
+	Click icon to add chart	Kitiho ny icon raha te hampiditra tabilao
+	Click icon to add media	Kitiho ny icon raha te hampiditra media
+	Click icon to add picture	Kitiho ny icon raha te hanampy sary
+	Click icon to add table	Kitiho ny icon raha te hanampy latabatra
+	Click the preview to zoom.	Kitiho ny topi-maso mba zoom.
+	Click the slide to take the colour under the pointer	Kitiho ny sary mba haka ny loko eo ambanin'ny fanondro
+	Click the slide to zoom in. Esc cancels.	Kitiho ny slide raha te-hanao zoom in. Esc dia hanafoana.
+	Click to add first slide	Kitiho raha te hampiditra slide voalohany
+	Click to add notes	Kitiho raha te hanampy naoty
+	Click to add subtitle	Kitiho raha te hanampy dikanteny
+	Click to add text	Kitiho raha te hanampy lahatsoratra
+	Click to add title	Kitiho raha te hanampy lohateny
+	Click to change this one; Shift-click to change all	Tsindrio raha hanova ity iray ity; Tsindrio Shift hanova ny rehetra
+	Clock	famantaranandro
+	Clockwise	Manaraka ny famantaranandro
+	Close Path	Akatona ny lalana
+	Close\nMaster View	Akatona\nMaster View
+	Clustered Bar	Bara mivondrona
+	Clustered Column	Tsanganana mivondrona
+	Collapse the Ribbon	Ampio ny Ribbon
+	Color Pulse	Loko Pulse
+	Colorful	Miloko
+	Colorful Range - Accent Colors 2 to 3	Karazana miloko - Loko Accent 2 hatramin'ny 3
+	Colorful Range - Accent Colors 3 to 4	Karazana miloko - Loko Accent 3 hatramin'ny 4
+	Colorful Range - Accent Colors 4 to 5	Karazana miloko - Loko Accent 4 hatramin'ny 5
+	Colorful Range - Accent Colors 5 to 6	Karazana miloko - Loko Accent 5 hatramin'ny 6
+	Columns…	Tsanganana…
+	Combo	Kisary mifangaro
+	Community Links	Rohy fiaraha-monina
+	Compare needs the desktop app for now	Ny fampitahana dia mila ny fampiharana desktop amin'izao fotoana izao
+	Compare this presentation with a revised copy from Review › Compare.	Ampitahao ity famelabelarana ity amin'ny kopia nohavaozina avy amin'ny Review › Compare.
+	Compared with {name}	Ampitahao amin'ny {name}
+	Compare…	Ampitahaina…
+	Complementary Color	Loko mifameno
+	Compose Text	Mamorona lahatsoratra
+	Compound type	Karazana kanto
+	Compress Pictures	Ahena ny haben’ny rakitra sary
+	Compression options	Safidy famatrarana
+	Connect Shapes	Ampifandraiso ireo endrika
+	Content	Votoaty
+	Contract	fifanarahana
+	Contrast {pct}	Ireo singa mifandraika amin'ny {pct}
+	Contrast {pct}%	Mifanohitra {pct}%
+	Contrasting	Mifanohitra
+	Convert to Diagram	Hiverina any amin'ny Diagram
+	Convert to Shapes	Ovaina ho endrika
+	Convert to SmartArt	Hiova ho SmartArt
+	Convert to Text	Ovaina ho soratra
+	Copied the path	Nandika ny lalana
+	Copy path	Mandika lalana
+	Coral Reef	haran-dranomasina
+	Correct TWo INitial CApitals	Ahitsy ny litera roa voalohany raha samy sorabaventy
+	Correct accidental use of cAPS LOCK key	Ahitsio ny fampiasana tsy nahy ny famaha cAPS LOCK
+	Corrections	Fanitsiana
+	Couldn't save AutoRecover information: {error}	Tsy afaka mitahiry fampahalalana AutoRecover: {error}
+	Counterclockwise	Mifanohitra amin'ny famantaranandro
+	Create Handouts	Mamorona toromarika
+	Create New Theme Colors	Mamorona loko Lohahevitra Vaovao
+	Create New Theme Fonts	Mamorona endri-tsoratra Lohahevitra Vaovao
+	Create PDF	Mamorona PDF
+	Create PDF Document	Mamorona rakitra PDF
+	Create a PDF Document	Mamorona antontan-taratasy PDF
+	Crescent Moon	Volana volana
+	Crop 10% each side	Amboary 10% ny lafiny tsirairay
+	Crop 20% each side	Amboary 20% ny lafiny tsirairay
+	Crop to Shape	Tetehina ho endrika
+	Crush	Manorotoro
+	Cube	Goba
+	Curtains	curtains
+	Curved Segment	Segment miolikolika
+	Curved Square	Kianja miolikolika
+	Custom Path	Lalana manokana
+	Custom Range	Kilalao manokana
+	Custom Show	Fampisehoana manokana
+	Custom Show 1	Asehoy manokana 1
+	Custom Shows	Fampisehoana manokana
+	Custom Show…	Fampisehoana manokana…
+	Custom Slide Show	Slide Show manokana
+	Custom character:	toetra manokana:
+	Custom width	Ny sakany manokana
+	Custom\nShow	Araka ny safidy\nAseho
+	Customize Colors…	Manamboara loko…
+	Customize Fonts…	Manamboara endritsoratra…
+	Customize Quick Access Toolbar	Amboarina ny fitaovana idirana haingana
+	Dark Mode	Endrika maizina
+	Dark appearance	Maizina endrika
+	Dark downward diagonal	Diagonaly midina maizina
+	Dark horizontal	maizina marindrano
+	Dark upward diagonal	Diagonaly miakatra maizina
+	Dark vertical	maizina mitsangana
+	Dark\nMode	Maizina\nMode
+	Dashed downward diagonal	Diagonaly midina midina
+	Dashed horizontal	Mitsivalana mitsivalana
+	Dashed upward diagonal	Diagonaly miakatra
+	Dashed vertical	Mitsangana mitsangana
+	Date & Time	Daty & Ora
+	Date &\nTime	Daty &\nOra
+	Date and time	Daty sy ora
+	Decaying Wave	Onja simba
+	Decimal	Desimala
+	Decimal Tab	Tab desimal
+	DeckCraft Presentation (*.deckcraft)	Fampisehoana DeckCraft (*.deckcraft)
+	DeckCraft can't export “{format}”	DeckCraft dia tsy afaka manondrana "{format}"
+	DeckCraft can't find “{text}”.	DeckCraft dia tsy mahita "{text}".
+	DeckCraft has no accounts: there is nothing to sign in to, and your presentations stay on your device.	DeckCraft dia tsy manana kaonty: tsy misy na inona na inona hidirana ary mijanona ao amin'ny fitaovanao ny famelabelaranao.
+	DeckCraft prints through a PDF: it downloads, ready to print from your browser or PDF viewer.	DeckCraft dia manonta amin'ny alàlan'ny PDF: misintona izy, vonona ny hanonta avy amin'ny navigateur na PDF mpijery.
+	DeckCraft prints through a PDF: it opens in your PDF viewer, where you choose the printer.	DeckCraft dia manonta amin'ny alàlan'ny PDF: misokatra amin'ny mpijery PDF ianao, izay isafidiananao ny mpanonta.
+	DeckCraft's own format: everything is kept	Ny endrika DeckCraft manokana: voatahiry daholo ny zava-drehetra
+	Decorative Text	Text Decorative
+	Decorative Text style {n}	Fomba fanoratana haingo {n}
+	Decrease List Level	Ahena ny haavon'ny lisitra
+	Decrease {label}	Ahena {label}
+	Default tab stops (in):	Fijanonana kiheba Default (ao):
+	Delay	Fanemorana
+	Delay:	Fahatarana:
+	Delete Columns	Fafana ireo tsanganana
+	Delete Comment	Fafao ny fanehoan-kevitra
+	Delete Guide	Fafao ny Guide
+	Delete Layout	Fafao ny Layout
+	Delete Point	Fafao ny teboka
+	Delete Repeated Word	Fafao ny teny miverimberina
+	Delete Rows	Fafana ireo andalana
+	Delete Segment	Fafao ny fizarana
+	Delete Slide	Fafao ny Slide
+	Delete Surrounding Text	Fafao ny lahatsoratra manodidina
+	Delete Table	Fafana ny tabilao
+	Delete Text	Hamafa lahatsoratra
+	Delete cropped areas of pictures	Fafao ny faritra voatetika amin'ny sary
+	Design	Volavola
+	Design Ideas	Hevitra famolavolana
+	Design\nIdeas	Volavola\nHevitra
+	Diagonal Down Border	Sisintany ambany diagonal
+	Diagonal Down Right	Diagonal Miankavanana
+	Diagonal Up Right	Diagonal ambony havanana
+	Diagonal brick	biriky diagonal
+	Diagonal cross	Lakroa diagonal
+	Diagram	Kisarisary
+	Diagram Design	Famolavolana kisary
+	Diagram items	Zavatra kisary
+	Diagram text	Lahatsoratra diagram
+	Diamonds From Left	Diamondra avy any ankavia
+	Dictionary: {name}	Rakibolana: {name}
+	Disappear	Manjavona
+	Display drawing guides on screen	Asehoy eo amin'ny efijery ny torolalana fanaovana sary
+	Display grid on screen	Asehoy ny kisary eo amin'ny efijery
+	Dissolve	levona
+	Dissolve Out	Atsaharo
+	Distance from ground	Lavitra ny tany
+	Distribute Columns	Mizara Tsanganana
+	Distribute Horizontally	Zarazarao marindrano
+	Distribute Rows	Zarao andalana
+	Distribute Vertically	Zarao mitsangana
+	Distributed	Nozaraina
+	Dk edge	Dk sisiny
+	Do not Autofit	Aza Autofit
+	Do not check spelling or grammar	Aza mijery tsipelina na fitsipi-pitenenana
+	Do you want to save the changes you made to {what}?	Te-hitahiry ny fanovana nataonao tamin'ny {what} ve ianao?
+	Do you want to save the changes you made to “{name}”?	Te-hitahiry ny fanovana nataonao tamin'ny "{name}" ve ianao?
+	Don't show on title slide	Aza aseho amin'ny lohateny slide
+	Doors	Varavarana
+	Dotted diamond	diamondra misy teboka
+	Dotted grid	Grid misy teboka
+	Double	Roa sosona
+	Double Left	Indroa ankavia
+	Doughnut	Donut
+	Download the file	Ampidino ny rakitra
+	Downward diagonal	Diagonal midina
+	Draw Table	Manaova tabilao
+	Drum Roll	Amponga Roll
+	Duplicate Selected Slides	Duplicate Slides voafantina
+	Duplicate Slide	Slide duplicate
+	Duration	Faharetana
+	Duration handle {n}	Fifehezana maharitra {n}
+	Duration:	Faharetana:
+	Dynamic Content	Votoaty mavitrika
+	E-mail (96 ppi): minimise document size for sharing	E-mail (96 ppi): manamaivana ny haben'ny antontan-taratasy ho zaraina
+	Edit Alt Text…	Ahitsio Alt Text…
+	Edit Data	Ahitsy ny angona
+	Edit Diagram Text	Hanova ny soratra diagram
+	Edit Header & Footer	Ahitsio Lohateny & Tohiny
+	Edit Photo Album…	Hanova raki-tsary…
+	Edit Points	Ahitsio teboka
+	Edit SmartArt Text	Ahitsio SmartArt Text
+	Edit Text	Ahitsy ny soratra
+	Edit the data: first row = series names, first column = categories.	Ahitsio ny angona: laharana voalohany = anaran'ny andiany, tsanganana voalohany = sokajy.
+	Edit\nData	Ahitsy\nAngona
+	Edit\nShape	Ahitsy\nEndrika
+	Effect\nOptions	Effect\nSafidy
+	Email Address	Adiresy mailaka
+	Email address:	Adiresy mailaka:
+	Emphasis	Fanamafisana
+	End	Famaranana
+	End Review	Famaranana ny famerenana
+	End Show	Famaranana ny fampisehoana
+	End arrow	zana-tsipìka farany
+	End of slide show	Faran'ny fampisehoana slide
+	End of slide show, click to exit.	Faran'ny fampisehoana slide, tsindrio raha hivoaka.
+	End size	Haben'ny farany
+	End trim (s):	Famaranana (s):
+	End\nReview	Famaranana\nFandinihana
+	English (United Kingdom)	Anglisy (Royaume-Uni)
+	English (United States)	anglisy (Etazonia)
+	Enter a scheme name.	Ampidiro anarana tetika.
+	Enter a zoom percent	Ampidiro isan-jato zoom
+	Entrance	Fidirana
+	Equation	Raikipohy
+	Evening Talk	Lahateny hariva
+	Exactly	tena marina
+	Exciting	mampientanentana
+	Exit Edit Points	Mialà amin'ny Edit Points
+	Export the presentation as:	Manondrana ny famelabelarana ho:
+	Exported {name}	Aondrana {name}
+	Extra Large (1920 px wide)	Lehibe fanampiny (1920 px ny sakany)
+	Eyedropper: click the slide (Esc cancels)	Eyedropper: tsindrio ny slide (Esc hanafoana)
+	Ferris Wheel	Kodiarana Ferris
+	Field Notes	Fanamarihana saha
+	Fill & Line	Fenoy & andalana
+	Fill Color	Lokon’ny famenoana
+	Filled Radar	Radar feno
+	Find what:	Tadiavina:
+	Find whole words only	Mitadiava teny manontolo ihany
+	First Column	Tsanganana voalohany
+	First Slide	Slide voalohany
+	First line	Andalana voalohany
+	Fit slide to current window	Ampifanaraho amin'ny fikandrana ankehitriny ny slide
+	Fit to Window	Mifanaraka amin'ny Window
+	Fit to slide	Mifanaraka amin'ny slide
+	Fit to\nWindow	Mifanaraka amin'ny\nVaravarankely
+	Float Out	Mitsinkafona mivoaka
+	Flood	Tondra-drano
+	Fly Out	Manidina mivoaka
+	Fly Through	Manidina
+	Follow Path	Araho ny lalana
+	Follow the layout	Araho ny layout
+	Font Color	Lokon’ny soratra
+	Font name	Anaran'ny endritsoratra
+	Font size must be a number	Tsy maintsy isa ny haben'ny endritsoratra
+	Font…	Endri-tsoratra…
+	Footer	Tongotry ny pejy
+	For rectangles and rounded rectangles	Ho an'ny mahitsizoro sy boribory boribory
+	Foreground	mialoha
+	Format Background…	Format lafika…
+	Format Painter	Mpamorona endrika
+	Format Painter (double-click to keep it on)	Fandikana fandrafetana (tsindrio indroa mba hijanonany hiasa)
+	Format Shape	endrika endrika
+	Format Shape…	endrika endrika…
+	Format\nBackground	Endrika\nLafika
+	Format\nPane	Endrika\nPane
+	Forward 0.25 seconds	Mandrosoa 0.25 segondra
+	Forward or Next	Mandrosoa na Manaraka
+	Fracture	Tapaka
+	Fragment	Sombiny
+	Frame shape	Endriky ny frame
+	Freezing	Mangatsiaka
+	French (France)	frantsay (France)
+	From Bottom	Avy any ambany
+	From Bottom-Left	Avy any ambany-ankavia
+	From Left	Avy ankavia
+	From Right	Avy amin'ny havanana
+	From Top	Avy any ambony
+	From bottom left	Avy any ambany havia
+	From bottom right	Avy any ambany havanana
+	From center	Avy any afovoany
+	From slide:	Avy amin'ny slide:
+	From the top-left corner of the slide	Avy amin'ny zoro ambony havia amin'ny slide
+	From top left	Avy ambony havia
+	From top right	Avy ambony havanana
+	From\nBeginning	Avy amin'ny\nManomboka
+	From\nCurrent Slide	Avy amin'ny\nSlide ankehitriny
+	Full Page Slides	Pejy feno Slides
+	Funnel	Kisary miendrika lalan-drano
+	Glitter	Mamirapiratra
+	Go to	Mandehana any
+	Go to slide {n}	Mandehana any amin'ny slide {n}
+	Grab bag	Raiso ny kitapo
+	Gradient Range - Accent 1	Salan'ny gradient - Accent 1
+	Gradient Range - Accent 2	Salan'ny gradient - Accent 2
+	Gradient Range - Accent 3	Salan'ny gradient - Accent 3
+	Gradient Range - Accent 4	Salan'ny gradient - Accent 4
+	Gradient Range - Accent 5	Salan'ny gradient - Accent 5
+	Gradient Range - Accent 6	Salan'ny gradient - Accent 6
+	Gradient bar	Bara gradient
+	Gradient fill	Famenoana gradient
+	Gradient stop {n}	Fijanonana gradient {n}
+	Gradient stops	Mijanona ny gradient
+	Gradient…	gradient…
+	Grid Options…	Safidy Grid…
+	Grid and Guides	Grid sy Guides
+	Grid\nOptions	Grid\nSafidy
+	Gridlines	Tsipika mpitari-drafitra
+	Group Objects	Vondrona zavatra
+	Grow/Shrink	Mitombo/Mihena
+	HD (330 ppi): good quality for high-definition displays	HD (330 ppi): kalitao tsara ho an'ny fampisehoana avo lenta
+	Half	antsasaky
+	Handout Master	Taratasy Mpitarika
+	Handout Placeholders	Mpiasan'ny toerana fizarana
+	Handout\nMaster	Taratasy\nTompoko
+	Handouts (1 slide per page)	Taratasy (1 sary isaky ny pejy)
+	Handouts (2 slides per page)	Taratasy (2 sary isaky ny pejy)
+	Handouts (3 slides per page)	Taratasy (3 sary isaky ny pejy)
+	Handouts (4 slides per page)	Taratasy (4 sary isaky ny pejy)
+	Handouts (6 slides per page)	Taratasy (6 sary isaky ny pejy)
+	Handouts (9 slides per page)	Taratasy (9 sary isaky ny pejy)
+	Hanging	mihantona
+	Hard edge	Hard sisiny
+	Header &\nFooter	Lohateny &\nTongotry ny pejy
+	Header Row	Lohateny laharana
+	Header and Footer	Lohateny sy Tohiny
+	Header and Footer…	Lohateny sy Tohiny…
+	Heading and body fonts for this presentation.	Lohateny sy endri-tsoratra ho an'ity famelabelarana ity.
+	Heading font	endri-tsoratra lohateny
+	Heading sample  {font}	Ireo singa mifandraika amin'ny {font}
+	Heading:	Lohateny:
+	Heartbeat	Fitempon'ny fo
+	Heavy	mavesatra
+	Height (in):	Haavo (in):
+	Height ({abbr}):	Haavo ({abbr}):
+	Hexagons From Top	Hexagons avy any ambony
+	Hidden slides	Sarimihetsika miafina
+	Hide Background Graphics	Afeno sary an-tsary
+	Hide During Show	Afeno mandritra ny fampisehoana
+	Hide Slide	Afeno ny Slide
+	Hide background graphics	Afeno ny sary lafika
+	Hide\nSlide	Afenina\nTakelaka fampisehoana
+	Highlight click	Asongadino ny tsindrio
+	Highlighter	Fanasongadinana
+	Honeycomb	Toho-tantely
+	Horizontal (in):	Marindrano (in):
+	Horizontal Figure 8	Sary marindrano 8
+	Horizontal brick	biriky marindrano
+	How would you describe this object and its context to someone who is blind or has low vision?	Ahoana no hamariparitanao an’io zavatra io sy ny teny manodidina azy amin’ny olona iray jamba na tsy mahita tsara?
+	Hyperlink to:	Rohy ho an'ny:
+	Icons	Kisary
+	Include hidden slides	Ampidiro ny slides miafina
+	Increase List Level	Ampitomboy ny haavon'ny lisitra
+	Increase {label}	Ampitomboy ny {label}
+	Indent after text must be a number of inches	Ny indent aorian'ny lahatsoratra dia tokony ho santimetatra maromaro
+	Indent before text must be a number of inches	Ny indent alohan'ny lahatsoratra dia tokony ho santimetatra maromaro
+	Information	Mombamomba
+	Ink to Math	Ranomainty amin'ny Matematika
+	Ink to Math (coming soon)	Ink to Math (ho avy tsy ho ela)
+	Ink to Shape	Ranomainty ho endrika
+	Ink to Shape: turn drawn lines, rectangles, ovals and triangles into shapes	Ranomainty ho endrika: avadika ho endrika ny tsipika, mahitsizoro, oval ary telozoro
+	Ink to Text	Ranomainty amin'ny soratra
+	Ink to Text (coming soon)	Ink to Text (ho avy tsy ho ela)
+	Ink to\nMath	Ink ho\nMatematika
+	Ink to\nShape	Ink ho\nEndrika
+	Ink to\nText	Ink ho\nSoratra
+	Inner	anatiny
+	Insert Above	Ampidirina eo ambony
+	Insert Below	Ampidiro eto ambany
+	Insert Hyperlink	Ampidiro hyperlink
+	Insert Layout	Ampidiro ny Layout
+	Insert Left	Ampidiro ankavia
+	Insert Picture	Ampidirina ny sary
+	Insert Picture in Diagram	Ampidiro ao anaty kisary ny sary
+	Insert Picture in Diagram…	Ampidiro ao anaty kisary ny sary…
+	Insert Picture in SmartArt	Ampidiro ao amin'ny SmartArt ny sary
+	Insert Picture in SmartArt…	Ampidiro ao amin'ny SmartArt ny sary…
+	Insert Placeholder	Ampidiro ny placeholder
+	Insert Right	Ampidiro havanana
+	Insert Synonym	Ampidiro Synonym
+	Insert Table	Ampidirina ny tabilao
+	Insert Table…	Ampidirina ny tabilao…
+	Insert picture from file…	Ampidiro sary avy amin'ny rakitra…
+	Insert slides from {name} after the current slide:	Ampidiro ny sary avy amin'ny {name} aorian'ny diany:
+	Insert\nAbove	Ampidirina\nAmbony
+	Insert\nBelow	Ampidirina\nambany
+	Insert\nLayout	Ampidirina\nFandaminana
+	Insert\nLeft	Ampidirina\nAnkavia
+	Insert\nPlaceholder	Ampidirina\nplaceholder
+	Insert\nRight	Ampidirina\nAnkavanana
+	Insert…	Ampidirina…
+	Inside Borders	Sisiny anatiny
+	Inside Horizontal Border	Ao anatin'ny sisintany marindrano
+	Inside Vertical Border	Sisiny mitsangana anatiny
+	Inspect Presentation	Jereo ny fanolorana
+	Intense Effect	Vokany Mafy
+	Interface language:	Fitenin’ny rindrankajy:
+	Interface size	Haben’ny seha-pampiasa
+	Isometric bottom down	Isometrika ambany ambany
+	Isometric bottom up	Isometrika ambany
+	Isometric left down	Isometric havia midina
+	Isometric left up	Isometrika sisa
+	Isometric right down	Isometrika ambany
+	Isometric right up	Isometrika ambony
+	Isometric top down	Isometrika ambony ambany
+	Isometric top up	Isometrika ambony
+	JPEG Picture (*.jpg)	Sary JPEG (*.jpg)
+	JPEG image (current slide)	Sary JPEG (sary misy ankehitriny)
+	JPEG images (all slides)	Sary JPEG (sary rehetra)
+	Join our community on Discord	Midira ao amin'ny vondrom-piarahamoninay ao amin'ny Discord
+	Join the ArtCraft community on Discord	Midira ao amin'ny vondrom-piarahamonina ArtCraft ao amin'ny Discord
+	Join type	Karazana fidirana
+	Justify low	Manamarina ambany
+	Keep Source Formatting	Tazony ny fandrafetana loharano
+	Keep Text Only	Tehirizo Text Ihany
+	Keep mouse cursor visible	Ataovy hita maso ny cursor totozy
+	Keep source formatting	Tohizo ny fandrafetana loharano
+	Keeps the layout, fonts and pictures	Mitazona ny lamina, endritsoratra ary sary
+	Landscape Orientation	Orientation amin'ny tany
+	Language for All Text	Fiteny ho an'ny lahatsoratra rehetra
+	Large (1280 px wide)	Lehibe (1280 px ny sakany)
+	Large checkerboard	Tilikambo lehibe
+	Large confetti	Confetti lehibe
+	Large grid	Grid lehibe
+	Last Column	Tsanganana farany
+	Last Slide	Slide farany
+	Last Slide Viewed	Slide farany nijery
+	Learn\nMore	Mianara\nHafa
+	Leave the slide background out: only what is on the slide is drawn	Avelao tsy ho eo ny lamosin'ny slide: izay eo amin'ny slide ihany no atao sary
+	Left Border	sisintany havia
+	Left Tab	Tab ankavia
+	Less Brightness	Kely kokoa ny famirapiratana
+	Less Contrast	Les Contrast
+	Lesson	Lesona
+	Light downward diagonal	Diagonaly midina midina
+	Light horizontal	Maivana marindrano
+	Light upward diagonal	Mamirapiratra diagonaly miakatra
+	Light vertical	Mitsangana maivana
+	Light/Dark appearance	Fisehoana maivana/maizina
+	Line Color	Loko andalana
+	Line Spacing	Elanelan’andalana
+	Line Spacing Options…	Safidy elanelana andalana…
+	Line spacing must be a number	Tokony ho isa ny elanelan'ny tsipika
+	Line with Markers	Tsipika misy marika
+	Link…	Rohy…
+	Lock aspect ratio	Aspect ratio
+	Loop Until Next Sound	Loop hatramin'ny feo manaraka
+	Loop continuously until 'Esc'	Mihodina tsy tapaka hatramin'ny 'Esc'
+	Loop forever	Loop mandrakizay
+	Loop until Stopped	Miverena hatramin'ny nijanona
+	Loose	Malalaka
+	MIT OR Apache-2.0 · © 2026 ArtCraft Team and the DeckCraft contributors	MIT OR Apache-2.0 · © 2026 ArtCraft Team sy ireo mpandray anjara DeckCraft
+	Manage Presentation	Mitantana Famelabelarana
+	Map	Sarintany
+	Mark all text in the presentation as:	Mariho ho toy izao ny lahatsoratra rehetra ao amin'ny famelabelarana:
+	Mark as decorative	Mariho ho haingo
+	Mark selected text as:	Mariho hoe:
+	Match case	Hajaina ny sorabaventy sy ny sora-madinika
+	Match {n} of {total} on slide {slide} (notes).	Ampifanaraho amin'ny {n} an'ny {total} eo amin'ny slide {slide} (notes).
+	Match {n} of {total} on slide {slide}.	Ampifanaraho amin'ny {n} ny {total} eo amin'ny slide {slide}.
+	Maximize content (else ensure fit)	Amboary ny atiny (raha tsy izany dia ho azo antoka fa mety)
+	Measurement units:	Unity fandrefesana:
+	Media control	Fanaraha-maso media
+	Media position	Toetran'ny media
+	Medium (960 px wide)	antonony (960 px ny sakany)
+	Merge Shapes	Manambatra endrika
+	Merge\nCells	Atambatra\nsela
+	Merge\nShapes	Atambatra\nEndrika
+	Mirror type	Karazana fitaratra
+	Missing alternative text	Tsy misy lahatsoratra hafa
+	Missing slide title	Lohatenin-tsary tsy hita
+	Month names and AM/PM are listed for English. Other languages list the numeric date and 24-hour time.	Ny anaran'ny volana sy ny AM/PM dia voatanisa ho an'ny teny anglisy. Ny fiteny hafa dia mitanisa ny datin'ny isa sy ny ora 24-ora.
+	More Brightness	Famirapiratana bebe kokoa
+	More Colors… #	Loko misimisy kokoa… #
+	More Columns…	Tsanganana misimisy kokoa…
+	More Contrast	Mifanohitra bebe kokoa
+	More presentations	Famelabelarana bebe kokoa
+	More templates	Môdely bebe kokoa
+	More themes	Lohahevitra misimisy kokoa
+	Morning	maraina
+	Move Section	Mifindra fizarana
+	Move Section Down	Afindrao midina ny fizarana
+	Move Section Up	Alefaso ny fizarana ambony
+	Multiple	maromaro
+	Mute	Mangina
+	Narrow	tery
+	Narrow horizontal	Tery marindrano
+	Narrow vertical	Mitsangana tery
+	New Comment	Fanehoan-kevitra vaovao
+	New Photo Album…	Raki-tsary vaovao…
+	New Presentation	Fampisehoana vaovao
+	New Slide	Takelaka fampisehoana vaovao
+	New Slide (⇧⌘N)	Slide vaovao (⇧⌘N)
+	New Text Box	Boaty lahatsoratra vaovao
+	New Window needs a slide	Ny Window vaovao dia mila slide
+	New Window needs an open presentation	Mila famelabelarana misokatra ny New Window
+	New show name:	Anarana fampisehoana vaovao:
+	New\nComment	Vaovao\nFanehoan-kevitra
+	New\nSlide	Vaovao\nTakelaka fampisehoana
+	New\nWindow	Vaovao\nVaravarankely
+	Next Slide	Takelaka manaraka
+	Next ▶	Manaraka ▶
+	No Border	Tsy misy sisintany
+	No Fill	Tsy feno
+	No Glow	Tsy misy Glow
+	No Outline	Tsy misy drafitra
+	No Recolor	Tsy misy Recolor
+	No Reflection	Tsy misy Reflection
+	No Shadow	Tsy misy aloka
+	No Soft Edges	Tsy misy sisiny malefaka
+	No Transform	Tsy misy fiovana
+	No accessibility issues found. People with disabilities should not have difficulty reading this document.	Tsy misy olana amin'ny fidirana. Tsy tokony hanahirana ny olona manana fahasembanana mamaky ity taratasy ity.
+	No comments.	Tsy asian-teny.
+	No contributor data was built into this copy.	Tsy nisy angona mpandray anjara natsangana tamin'ity kopia ity.
+	No differences left.	Tsy misy fahasamihafana tavela.
+	No fill	Tsy feno
+	No icons match.	Tsy misy kisary mifanandrify.
+	No line	Tsy misy andalana
+	No model credits were built into this copy.	Tsy nisy crédit modely natsangana tamin'ity kopia ity.
+	No notes.	Tsy misy naoty.
+	No pictures yet	Tsy mbola misy sary
+	No presentation is open.	Tsy misy famelabelarana misokatra.
+	No recent presentations match “{query}”.	Tsy misy famelabelarana vao haingana mifanandrify amin'ny "{query}".
+	No slides.	Tsy misy slide.
+	No synonyms for "{word}".	Tsy misy mitovitovy amin'ny "{word}".
+	No themes or templates match “{query}”.	Tsy misy lohahevitra na môdely mifanaraka amin'ny "{query}".
+	No {lang} dictionary is installed, so only common misspellings are found. Put a Hunspell .aff/.dic pair in {folder}.	Tsy misy rakibolana {lang} napetraka, ka diso tsipelina mahazatra ihany no hita. Asio mpivady Hunspell .aff/.dic amin'ny {folder}.
+	Not a copy of this presentation: slides are matched by position.	Tsy dika mitovy amin'ity famelabelarana ity: ny slides dia mifanandrify amin'ny toerana.
+	Not saved yet	Tsy mbola voavonjy
+	Notes	Fanamarihana
+	Notes Page	Pejy fanamarihana
+	Notes Pages	Pejy fanamarihana
+	Notes\nMaster	Fanamarihana\nTompoko
+	Notes\nPage	Fanamarihana\nPejy
+	Nothing to print: every slide in the range is hidden.	Tsy misy azo pirinty: miafina ny sary rehetra ao amin'ny faritra.
+	Number must be a whole number from 1 to 16	Ny isa dia tsy maintsy isa manontolo manomboka amin'ny 1 ka hatramin'ny 16
+	Number of columns:	Isan'ny tsanganana:
+	Number of rows:	Isan'ny andalana:
+	Number:	laharana:
+	Numbered	Voaisa
+	Numbering	Fanisana
+	Object Color	Loko zavatra
+	Objects	Zavatra
+	Oblique bottom left	Oblique ambany havia
+	Oblique bottom right	Oblique ambany havanana
+	Oblique top left	Oblique ambony havia
+	Oblique top right	Oblique ambony havanana
+	Offset bottom	Offset ambany
+	Offset left	Offset sisa
+	Offset right	Offset havanana
+	Offset top	Offset ambony
+	On Click of {name}	Ampahany {name}
+	On Click of… (none)	Amin'ny Click of… (tsy misy)
+	On Mouse Click	Amin'ny Mouse Click
+	Open Arrow	Arrow misokatra
+	Open a presentation from a folder (Ctrl+O)	Sokafy famelabelarana avy amina lahatahiry iray (Ctrl+O)
+	Open another window on this presentation	Sokafy varavarankely hafa amin'ity famelabelarana ity
+	Open file location	Sokafy ny toerana misy ny rakitra
+	Open source under MIT OR Apache-2.0. Not affiliated with Microsoft.	Loharano misokatra eo ambanin'ny MIT OR Apache-2.0. Tsy mifandray amin'ny Microsoft.
+	Opened the presentation as a PDF to print	Nanokatra ny famelabelarana ho PDF hanonta
+	Opening {name}…	Manokatra {name}…
+	Opens in PowerPoint and other presentation apps	Mivoha amin'ny PowerPoint sy fampiharana famelabelarana hafa
+	Opens on any device with a PDF viewer	Mivoha amin'ny fitaovana rehetra misy mpijery PDF
+	Ordinals (1st) with superscript	Ordinals (1er) misy superscript
+	Orthographic front	Ortografika anoloana
+	Other Sound…	Feo hafa…
+	Out	Hivoaka
+	Outer	ivelany
+	Outline	Firafitra
+	Outline\nView	Firafitra\nFijery
+	Outlined diamond	diamondra voaravaka
+	Outside Borders	ivelan'ny sisin-tany
+	Oval ends	Oval mifarana
+	PDF (*.pdf)	Rakitra PDF (*.pdf)
+	PDF document (.pdf)	Takelaka data PDF (.pdf)
+	PNG Picture (*.png)	Sary PNG (*.png)
+	PNG images (all slides)	Sary PNG (sary rehetra)
+	PNG images (current slide)	Sary PNG (sary misy ankehitriny)
+	Page Curl	Pejy Curl
+	Page Number	Laharan'ny pejy
+	Page Setup…	Fikirakirana pejy…
+	Paper size	Haben’ny taratasy
+	Paragraph…	Andiam-pehezanteny…
+	Particles Out	Potika mivoaka
+	Pass pictures to insert.photoAlbum	Alefaso ny sary ampidirina.photoAlbum
+	Paste (⌘V)	Apetaho (⌘V)
+	Paste Formatting	Mametaka Formatting
+	Paste Special…	Fametahana manokana…
+	Paste and Match Formatting	Mametaka sy Match Formatting
+	Paste or type an outline. Unindented lines become slide titles; tab-indented lines become bullets.	Apetaho na soraty drafitra. Ny andalana tsy mitongilana dia lasa lohatenin'ny slide; lasa bala ny tsipika misy tabilao.
+	Pattern fill	Famenoana lamina
+	Pause animated GIF	Atsaharo ny GIF mihetsika
+	Peanut	voanjo
+	Peek In	Tsidiho ao
+	Peek Out	Tsinjovy
+	Pen Color	Loko penina
+	Pen Weight	Lanja Pen
+	Percent:	Isan-jato:
+	Perspective above	Fomba fijery etsy ambony
+	Perspective above left facing	Fomba fijery ambony mitodika miankavia
+	Perspective above right facing	Fomba fijery ambony mitodika miankavanana
+	Perspective below	Fomba fijery ambany
+	Perspective contrasting left facing	Fomba fijery mifanohitra mitodika miankavia
+	Perspective contrasting right facing	Fomba fijery mifanohitra mitodika miankavanana
+	Perspective front	Eo anoloana
+	Perspective heroic extreme left facing	Perspective mahery fo extreme mitodika miankavia
+	Perspective heroic extreme right facing	Fomba fijery mahery fo tafahoatra mitodika havanana
+	Perspective heroic left facing	Fomba fijery mahery fo miankavia
+	Perspective heroic right facing	Fomba fijery mahery fo mitodika havanana
+	Perspective left	Perspective sisa
+	Perspective relaxed	Milamina ny fomba fijery
+	Perspective relaxed moderately	Nilamina ny fomba fijery
+	Perspective right	Fomba fijery marina
+	Photo Album	Album sary
+	Photo Album options	Safidy Album Photo
+	Photo Album…	Raki-tsary…
+	Photo\nAlbum	Sary\nAlbum
+	Pick a design for this slide. Ideas are generated on your device.	Mifidiana endrika ho an'ity kisary ity. Miforona amin'ny fitaovanao ny hevitra.
+	Pick a graphic; type one item per line.	Mifidiana sary iray; soraty singa iray isaky ny andalana.
+	Picture	Sary
+	Picture (PNG)	Sary (PNG)
+	Picture Border	Sisintany sary
+	Picture Format	Endrika sary
+	Picture Styles	Fomba famolavolana sary
+	Picture from File…	Sary avy amin'ny File…
+	Picture layout	Fametrahana sary
+	Picture or texture fill	Famenoana sary na texture
+	Picture source	Loharano sary
+	Pictures	Sary
+	Pictures are already at or below that resolution	Efa eo amin'ny na eo ambanin'io fanapahan-kevitra io ny sary
+	Pictures in album	Sary ao anaty rakikira
+	Pie	Kisary boribory
+	Plan\nBuild\nLaunch	Plan\nKinova\nAlefaso
+	Plastic	plastika
+	Play Across Slides	Lalao Across Slides
+	Play Full Screen	Lalao Full Screen
+	Play Narrations	Lalao Narrations
+	Play animated GIF	Milalao GIF animation
+	Play from Current Slide	Milalao amin'ny Slide Current
+	Play from Start	Lalao manomboka manomboka
+	Play from\nCurrent Slide	Lalao avy amin'ny\nSlide ankehitriny
+	Play from\nStart	Lalao avy amin'ny\nAtombohy
+	Play or pause media	Alefaso na atsaharo ny haino aman-jery
+	Play the shape's media	Alefaso ny median'ny endrika
+	Play this slide's animations on the canvas	Alefaso amin'ny lamba ny sarimiaina an'ity slide ity
+	Play this slide's transition	Alefaso ny fiovan'ity slide ity
+	Point Type	Karazana teboka
+	Polished	voapoizina
+	Position Objects	Toerana zavatra
+	Position and Size	Toerana sy Habe
+	Poster Frame	Fonosana afisy
+	Powder	Vovoka
+	PowerPoint Presentation (*.pptx)	Fampisehoana PowerPoint (*.pptx)
+	PowerPoint Presentation (.pptx)	Fampisehoana PowerPoint (.pptx)
+	Presentations	Famelabelarana
+	Presentations and slide shows, rebuilt from scratch in pure Rust.	Famelabelarana sy seho an-tsary, naorina hatrany am-boalohany tamin'ny Rust madio.
+	Presentations you open show up here. Use Open to browse for one.	Ireo famelabelarana nosokafanao dia miseho eto. Ampiasao ny Open raha hijery iray.
+	Presented by a speaker (full screen)	Atolotry ny mpandahateny (ecran feno)
+	Presenter View	View Mpanolotra
+	Presenter View — DeckCraft	Vidin'ny mpanolotra — DeckCraft
+	Presenter\nView	mpanolotra\nFijery
+	Preset gradients	gradients preset
+	Previewing animations	Mijery sary mihetsika
+	Previous Slide	Takelaka teo aloha
+	Print (220 ppi): excellent quality on most printers and screens	Print (220 ppi): kalitao tsara indrindra amin'ny ankamaroan'ny mpanonta sy ny efijery
+	Print All Slides	Soraty ny Slides rehetra
+	Print Current Slide	Print Slide Current
+	Print Hidden Slides	Manonta Slide Hidden
+	Print layout	Fandaminana ho an’ny fanontana
+	Print layout:	Fametrahana printy:
+	Print range	Saran'ny fanontana
+	Print them for your audience	Ataovy pirinty ho an'ny mpihaino anao izy ireo
+	Product Information	Mombamomba ny vokatra
+	Program:	Fandaharana:
+	Promote	Mampiroborobo
+	Push	Tosika
+	Put a picture in the selected node's picture placeholder	Asio sary ao amin'ny fitoeran'ny sary node voafantina
+	Quarterly	isam-bolana
+	Quick Access Toolbar	Fitaovana idirana haingana
+	Quick\nStyles	Haingana\nFomba
+	Radar	Kisary radara
+	Reading View	Famakiana View
+	Reading the file: {seconds} s	Famakiana ny rakitra: {seconds} s
+	Reading\nView	Famakiana\nFijery
+	Recording narration needs audio capture (coming soon)	Mila fakana feo ny fitantarana firaketana (ho avy tsy ho ela)
+	Recover Unsaved Presentations	Avereno ny famelabelarana tsy voatahiry
+	Red Pen	Penina mena
+	Reflection	Fandinihana
+	Rehearse\nTimings	Famerenana\nTimings
+	Reject	Lavina
+	Reject All ({n})	Mandà daholo ({n})
+	Relaxed inset	Inset milamina
+	Remove All Animations	Esory ny animation rehetra
+	Remove All Sections	Esory ny fizarana rehetra
+	Remove Animation	Esory ny Animation
+	Remove Less (tighter)	Esory kely kokoa (henjana kokoa)
+	Remove More (looser)	Esory bebe kokoa (looser)
+	Remove Section	Esory ny fizarana
+	Remove Section & Slides	Esory ny fizarana & Slides
+	Remove Shape	Esory ny endrika
+	Remove bullets and numbering	Esory ny bala sy ny isa
+	Remove from Quick Access Toolbar	Esorina amin’ny fitaovana idirana haingana
+	Remove from Recent	Esory amin'ny vao haingana
+	Remove stop	Esory ny fiatoana
+	Remove the picture style	Esory ny fomba sary
+	Remove\nBackground	Esorina\nLafika
+	Rename Layout	Hanova anarana Layout
+	Rename Section	Hanova anarana fizarana
+	Rename Section…	Ovay anarana ny fizarana…
+	Rename Slide	Hanova anarana Slide
+	Reopen	Sokafy indray
+	Reorder Objects	Avereno alamina ny zavatra
+	Repeated word	Teny miverimberina
+	Replace All	Soloina daholo
+	Replace Font	Soloy Font
+	Replace Fonts	Soloy Fonts
+	Replace Fonts…	Soloy ny endritsoratra…
+	Replace fractions (1/2) with fraction characters (½)	Soloy ny ampahany (1/2) amin'ny tarehin-tsoratra (½)
+	Replace straight quotes with smart quotes	Soloy teny mahitsy amin'ny teny hendry
+	Replace text as you type	Soloy lahatsoratra rehefa manoratra ianao
+	Replace with:	Soloina amin’ny:
+	Replaced “{font}” with “{replacement}”.	"{font}" nosoloina "{replacement}".
+	Replace…	Soloina…
+	Reply…	Valiana…
+	Rescan Installed Fonts	Avereno jerena ireo endritsoratra napetraka
+	Reset 3-D	Avereno 3-D
+	Reset Background	Avereno averina
+	Reset Crop	Avereno ny sary manontolo
+	Reset Picture	Reset sary
+	Reset Slide Background	Avereno indray ny Slide Background
+	Reset to Defaults	Hiverina any amin'ny Defaults
+	Resize shape to fit text	Hanova endrika mba hifanaraka amin'ny lahatsoratra
+	Resolve	Manapa-kevitra
+	Resolve Thread	Famahana kofehy
+	Return	Miverena
+	Return to the audience window to resume the connection.	Miverena any amin'ny varavarankelin'ny mpihaino hanohizana ny fifandraisana.
+	Reuse Slides	Ampiasao indray ny Slides
+	Reuse Slides (Keep Source Formatting)…	Ampiasao indray ny Slides (Tazony ny fandrafetana loharano)…
+	Reuse Slides needs the desktop app	Mila ny fampiharana desktop ny Reuse Slides
+	Reuse Slides…	Ampiasao indray ny Slides…
+	Reveal	Manambara
+	Revisions	Fanavaozana
+	Rewind after Playing	Avereno aorian'ny filalaovana
+	Right Border	sisin-tany havanana
+	Right Tab	Tab havanana
+	Right Triangle	Telozoro havanana
+	Right-click any ribbon button to add it.	Kitiho havanana izay bokotra ribbon mba hanampiana azy.
+	Right-to-Left Text Direction	Tondro-soratra havanana miankavia
+	Rise Up	Mitsangàna
+	Rotate Left	Ahodina ankavia
+	Rotate Left 90°	Ahodina miankavia 90°
+	Rotate Right	Ahodina miankavanana
+	Rotate Right 90°	Ahodina miankavanana 90°
+	Rotate all text 270°	Ahodina 270° ny lahatsoratra rehetra
+	Rotate all text 90°	Ahodina 90° ny lahatsoratra rehetra
+	Rotate with shape	Ahodina amin'ny endrika
+	Rotation (°):	Fihodinana (°):
+	Round Dot	Dot boribory
+	Rounded	Boribory
+	Run program:	Mandehana programa:
+	Saturation {pct}	Ampahany {pct}
+	Save as type	Karazan-drakitra hitehirizana
+	Save to the page	Tehirizo ao amin'ny pejy
+	Saved {name}	Voatahiry {name}
+	Saving a copy needs a file picker, which this window doesn't have.	Ny fitahirizana kopia dia mila mpanangona rakitra, izay tsy ananan'ity varavarankely ity.
+	Scale Height	Haavony
+	Scale Width	Sakan'ny Scale
+	Scale height	Haavo mizana
+	Scale height (%):	Haavo (%):
+	Scale width	Sakan'ny mizana
+	Scale width (%):	Sakan'ny maridrefy (%):
+	Scatter	Miparitaka
+	Scheme name	Anaran'ny tetika
+	ScreenTip:	Fanazavana miseho:
+	Screenshot	Pikantsary
+	Screenshot (not available yet)	Pikantsary (mbola tsy hita)
+	Scroll ribbon left	Horonan-taratasy miankavia
+	Scroll ribbon right	Horonan-taratasy miankavanana
+	Search commands (⇧⌘P)	Fikarohana baiko (⇧⌘P)
+	Search commands…	Fikarohana baiko…
+	Search for a file	Mitadiava rakitra
+	Search for a word	Mitadiava teny
+	Search for themes and templates	Mitadiava lohahevitra sy modely
+	Search icons	Fikarohana kisary
+	Seconds per slide:	Segondra isaky ny slide:
+	Seconds per slide: enter {min} to {max}	Segondra isaky ny slide: midira {min} mankany {max}
+	Section	Fizarana
+	Section Zoom	Fizarana Zoom
+	Segment Type	Karazana fizarana
+	Select a Diagram graphic to edit its text.	Misafidiana kisary Diagram hanovana ny lahatsoratra.
+	Select a SmartArt graphic to edit its text.	Misafidiana sary SmartArt hanovana ny lahatsoratra.
+	Select a chart first.	Mifidiana kisary aloha.
+	Select a picture to rotate it or change brightness and contrast	Misafidiana sary iray hanodina azy na hanova ny famirapiratana sy ny fifanoherana
+	Select a shape to format it.	Misafidiana endrika hamolavola azy.
+	Select a word on the slide, or type one above.	Misafidiana teny iray eo amin'ny slide, na soraty eo ambony.
+	Select an object on the slide and add an animation from the Animations tab.	Misafidiana zavatra iray eo amin'ny slide ary ampio sary mihetsika avy amin'ny tabilao Animations.
+	Selected text	Lahatsoratra voafantina
+	Selection Pane	Panefafantenana
+	Selection Pane…	Panefafantenana…
+	Selection\nPane	Safidy voamarika\nPane
+	Send\nBackward	Alefaso\nMihemotra
+	Sentence case.	Raharaha sazy.
+	Set Transparent Color	Mametraha loko mangarahara
+	Set Transparent Color: click the colour in the picture (Esc cancels)	Mametraka loko mangarahara: tsindrio ny loko eo amin'ny sary (Esc hanafoana)
+	Set Up Show…	Amboary ny fampisehoana…
+	Set Up Slide Show	Amboary ny Slide Show
+	Set Up Slide Show…	Mametraha fampisehoana Slide…
+	Set Up\nSlide Show	Amboary\nSlide Show
+	Set Zoom	Mametraha Zoom
+	Set as Default Shape	Ataovy ho endrika Default
+	Several slides on each page of a PDF	Saripika maromaro amin'ny pejy tsirairay amin'ny PDF
+	Shape Fill	Fameno endrika
+	Shape Format	endrika endrika
+	Shape Outline	Famolavolana endrika
+	Shape\nStyles	Endrika\nFomba
+	Show Media Controls	Asehoy ny Media Controls
+	Show Slide	Asehoy ny Slide
+	Show smart guides	Asehoy ireo mpitari-dalana marani-tsaina
+	Show type	Karazana aseho
+	Show without animation	Aseho tsy misy animation
+	Show without narration	Asehoy tsy misy fitantarana
+	Show/Hide	Asehoy/Afeno
+	Show\nComments	Aseho\nFanehoan-kevitra
+	Shred	Tapaka
+	Shrink & Turn	Mihena & Mihodina
+	Shrink text on overflow	Ahenao ny lahatsoratra amin'ny fihoarana
+	Simple Fill	Fenoy tsotra
+	Simple, white	Tsotra, fotsy
+	Sine Wave	Onja Sin
+	Single	Iray
+	Single Left	tokana havia
+	Single Right	Tokana havanana
+	Sink Down	Milentika
+	Size (% of text):	Habe (% amin'ny lahatsoratra):
+	Size and Position	Habe sy toerana
+	Size and Position…	Habe sy toerana…
+	Slide	Takelaka fampisehoana
+	Slide background fill	Fameno ny lamosina Slide
+	Slide number	Laharan'ny Slide
+	Slide text	Slide lahatsoratra
+	Slide timings recorded.	Voarakitra ny fotoana Slide.
+	Slide title	Lohateny Slide
+	Slide {n}	Vidin'ny {n}
+	Slide {n} of {total}	Ampahany {n} ny {total}
+	Slide {n}: {issue} — {name}	Slide {n}: {issue} - {name}
+	Slide {n}: “{word}”	Slide {n}: "{word}"
+	Slide\nMaster	Takelaka fampisehoana\nTompoko
+	Slide\nNumber	Takelaka fampisehoana\nIsa
+	Slide\nSize	Takelaka fampisehoana\nHabe
+	Slide\nSorter	Takelaka fampisehoana\nSorter
+	Slides	Takelaka fampisehoana
+	Slides (e.g. 1,3,5):	Slides (oh : 1, 3, 5):
+	Slides Per\nPage: {n}	Slides Per\nPejy: {n}
+	Slides from Outline	Slides avy amin'ny Outline
+	Slides from Outline…	Slides avy amin'ny Outline…
+	Slides per page	Slides isaky ny pejy
+	Slides sized for:	Slides natao ho an'ny:
+	Slides: choose a range from 1 to {n}	Slides: mifidiana isan-karazany manomboka amin'ny 1 ka hatramin'ny {n}
+	Slide…	Takelaka fampisehoana…
+	Small (640 px wide)	Kely (640 px ny sakany)
+	Small caps	Satroka kely
+	Small checkerboard	Boribory kely
+	Small confetti	Confetti kely
+	Small grid	Grid kely
+	SmartArt items	Zavatra SmartArt
+	SmartArt text	Lahatsoratra SmartArt
+	Smoothly	Milamina
+	Snap objects to grid	Ampidiro amin'ny grid ny zavatra
+	Snap objects to other objects	Ampidiro amin'ny zavatra hafa ny zavatra
+	Soft edge	sisiny malefaka
+	Soft round	Boribory malefaka
+	Solid	Mafy
+	Solid diamond	diamondra mafy
+	Solid fill	Feno mafy
+	Solid line	Tsipika mafy
+	Sound	Feo
+	Sound:	Feo:
+	Source on GitHub	Loharano amin'ny GitHub
+	Spacing (in):	Spacing (amin'ny):
+	Spacing (pt):	Elanelana (pt):
+	Spacing after	Mametraka elanelana
+	Spacing after must be a number	Ny elanelana aorian'izay dia tsy maintsy misy isa
+	Spacing before	Ny elanelana aloha
+	Spacing before must be a number	Ny elanelana eo aloha dia tsy maintsy misy isa
+	Spacing must be from 0 to 22 inches	Ny elanelana dia tsy maintsy manomboka amin'ny 0 ka hatramin'ny 22 santimetatra
+	Special indent must be a number of inches	Ny indent manokana dia tokony ho santimetatra maromaro
+	Specify the company	Lazao ny orinasa
+	Specify the subject	Lazao ny lohahevitra
+	Spelling is checked for languages marked (dictionary).	Ny tsipelina dia voamarin'ny fiteny voamarika (rakibolana).
+	Spiral Left	Spiral ankavia
+	Split Cells	Zarao ny sela
+	Split\nCells	Zaraina\nsela
+	Spring	Lohataona
+	Stacked Area	Velarana mifanaingina
+	Stacked Bar	Bara mitambolimbolina
+	Stacked Column	Tsanganana mitambolimbolina
+	Stacked Line	Tsipika mifanaingina
+	Stairs Down	Tohatra midina
+	Standard Colors	Loko mahazatra
+	Start After Previous	Manomboka aorian'ny teo aloha
+	Start Automatically	Manomboka ho azy
+	Start On Click	Manomboka amin'ny Click
+	Start With Previous	Manomboka amin'ny teo aloha
+	Start from Beginning	Manomboka amin'ny fiandohana
+	Start time (s):	Ora fanombohana (s):
+	Start:	Manomboka:
+	Stealth end	Fiafaran'ny miafina
+	Still opening {name}	Mbola manokatra {name}
+	Stock	Kisarin’ny vidin’ny petra-bola
+	Stopped opening {name}	Niato ny fanokafana {name}
+	Straight Point	Hevitra mahitsy
+	Straight Segment	Segment mahitsy
+	Style {n}	Ampahany {n}
+	Subtle	Matsilo
+	Subtle Effect	Fihetseham-po malefaka
+	Summary Zoom	Famintinana Zoom
+	Sunrise	Fiposahan'ny masoandro
+	Sunset	filentehan'ny masoandro
+	Swedish	Soedoà
+	Swivel	Mihodina
+	System language	Fiteny rafitra
+	Tab stop position (in):	Toerana fijanonan'ny tabilao (ao):
+	Tab stops:	Fijanonana kiheba:
+	Table Design	Volavolan’ny tabilao
+	Table Eraser	Famafana latabatra
+	Table Style Options	Safidy Style Table
+	Table Styles	Fomba famolavolana tabilao
+	Table…	Tabilao…
+	Tabs…	Tab…
+	Teardrop	Ranomaso
+	Text Box	Boaty misy soratra
+	Text Box Margins	Sisin'ny Boaty Text
+	Text Direction	Torolàlana lahatsoratra
+	Text Effects	Efekta amin’ny soratra
+	Text Fill	Famenoana soratra
+	Text Highlight Color	Loko manasongadina lahatsoratra
+	Text Outline	Sisin’ny soratra
+	Text Pane	Tontonana fanoratana
+	Text Shadow	Shadow Text
+	Text Transparency	Mangarahara lahatsoratra
+	Text box:	Boaty lahatsoratra:
+	Text boxes have no picture options	Tsy misy safidy sary ny boaty lahatsoratra
+	Text is longer than 400 characters	Lava noho ny tarehintsoratra 400 ny lahatsoratra
+	Text ruler	Mpifehy lahatsoratra
+	Text\nBox	Soratra\nBox
+	Text\nPane	Soratra\nPane
+	That file is empty	Foana io rakitra io
+	That picture is larger than 32 MB	Lehibe noho ny 32 MB io sary io
+	The Eyedropper takes colours from a slide	Ny Eyedropper dia maka loko amin'ny slide
+	The audience window has closed.	Nikatona ny varavarankelin'ny mpihaino.
+	The audience window is not responding.	Tsy mamaly ny varavarankelin'ny mpihaino.
+	The current slide as a compressed picture	Ny slide ankehitriny ho sary voaporitra
+	The current slide as a picture	Ny slide ankehitriny ho sary
+	The picture list is invalid	Tsy mety ny lisitry ny sary
+	The presentation has no sections. Add one with Home › Section.	Tsy misy fizarana ny famelabelarana. Ampio iray miaraka amin'ny Home › Fizarana.
+	The presentation keeps its own file	Ny famelabelarana dia mitazona ny rakitra manokana
+	The slide titles and bullet text as plain text	Ny lohatenin'ny slide sy ny lahatsoratra bala ho soratra tsotra
+	The slide titles and bullet text for word processors	Ny lohatenin'ny slide sy lahatsoratra bala ho an'ny mpandrindra teny
+	The spelling check is complete. No issues found.	Vita ny fanamarinana tsipelina. Tsy misy olana hita.
+	The web build inserts album pictures from data passed to insert.photoAlbum	Ny fananganana tranonkala dia mampiditra sary avy amin'ny rakikira avy amin'ny angon-drakitra alefa mankany amin'ny insert.photoAlbum
+	Theme Colors	Loko Lohahevitra
+	Themes	Lohahevitra
+	Themes (whole presentation)	Lohahevitra (fampisehoana manontolo)
+	There are no unsaved changes.	Tsy misy fiovana tsy voatahiry.
+	There are no unsaved presentations to recover	Tsy misy famelabelarana tsy voatahiry hamerenana
+	Thick Thin	Mafy manify
+	Thin Thick	Manify matevina
+	This Document	Ity antontan-taratasy ity
+	This presentation has never been saved.	Tsy voavonjy mihitsy ity famelabelarana ity.
+	This presentation has no custom shows (Slide Show ▸ Custom Slide Show).	Ity famelabelarana ity dia tsy misy fampisehoana manokana (Slide Show ▸ Custom Slide Show).
+	This presentation has unsaved changes. Revert goes back to the saved file.	Ity famelabelarana ity dia misy fiovana tsy voatahiry. Miverina amin'ny rakitra voatahiry ny Revert.
+	This slide has no animations	Tsy misy sary mihetsika ity kisary ity
+	Three a page leaves lines for notes	Ny pejy telo dia mamela andalana ho an'ny naoty
+	Three pt	Telo pt
+	Through Black	Amin'ny alalan'ny Black
+	Tick at least one slide to insert	Kitiho raha kely indrindra dia slide iray hampidirina
+	Tight	tery
+	Tile picture as texture	Sary taila toy ny texture
+	Timing	fotoana
+	Timing bar {n}	Takelaka data {n}
+	To slide:	Hidina:
+	Top Border	Border ambony
+	Top Left Corner	Zoro havia ambony
+	Top left	Ambony ankavia
+	Top right	Ambony havanana
+	Total Row	Andalan’ny fitambarany
+	Transition	Tetezamita
+	Transitions	Tetezamita
+	Translation needs a language model (not bundled)	Mila modely amin'ny fiteny (tsy mitambatra) ny dikanteny
+	Translucent powder	vovoka mangatsiatsiaka
+	Transparent background	Afara mangarahara
+	Turns	Mihodina
+	Two pt	Roa pt
+	Type Text	Manorata
+	Type an equation in linear form (e.g. a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).	Manorata equation amin'ny endrika tsipika (oh: a^2+b^2=c^2, x=(-b±√(b^2-4ac))/2a).
+	Type and organise the diagram's text	Soraty sy alamino ny lahatsoratry ny kisary
+	Type the text for the new text box	Soraty ny lahatsoratra ho an'ny boaty lahatsoratra vaovao
+	Type your text here	Soraty eto ny lahatsoratrao
+	Update automatically	Fanavaozana ho azy
+	Upward diagonal	Diagonal ambony
+	Use Destination Theme	Mampiasà Lohahevitra Toerana
+	Use Timings	Ampiasao ny fotoana
+	Use timings, if present	Ampiasao ny fotoana, raha misy
+	User Information	Information momba ny mpampiasa
+	Vertical (in):	Mitsangana (in):
+	Vertical Figure 8	Sary mitsangana 8
+	Vertical alignment	Alignment mitsangana
+	Very Tight	Tena tery
+	Very loose	Very malalaka
+	Very tight	Tena tery
+	Video from File…	Video avy amin'ny File…
+	Volume	Boky
+	Waiting for the audience window…	Miandry ny varavarankelin'ny mpihaino…
+	Warm matte	matte mafana
+	Waterfall	Kisary riandrano
+	Web (150 ppi): good for web pages and projectors	Web (150 ppi): tsara ho an'ny pejy web sy projectors
+	Web Page or File	Pejy Web na File
+	Whole presentation	Fampisehoana manontolo
+	Wide	Malalaka
+	Wide downward diagonal	Wide midina diagonal
+	Wide upward diagonal	Diagonal mivelatra miakatra
+	Widescreen (16:9)	Efijery midadasika (16:9)
+	Width (in):	sakany (in):
+	Width (pixels):	sakany (piksel):
+	Width ({abbr}):	sakany ({abbr}):
+	Width: 	Sakany:
+	Width: enter {min} to {max} pixels	Sakany: ampidiro ny piksel {min} mankany {max}
+	Wind	Rivotra
+	Window title bar	Lohatenin'ny varavarankely
+	Wipe	fafao
+	With	miaraka amin’ny
+	With Previous	Miaraka amin'ny teo aloha
+	With:	miaraka amin'ny:
+	WordArt style {n}	Endrika WordArt {n}
+	Wrap Text in Shape	Fonosy lahatsoratra amin'ny endrika
+	Wrap text in shape	Fonosy lahatsoratra amin'ny endrika
+	X Rotation	X fihodinana
+	Y Rotation	Y Fihodinana
+	Your name (comments):	Anaranao (fanehoan-kevitra):
+	Z Rotation	Z fihodinana
+	Zoom and Rotate	Zoom sy Ahodina
+	Zoom level	Ambaratonga zoom
+	Zoom to	Haben’ny fijery:
+	Zoom…	Haben’ny fijery…
+	[No Sound]	[Tsy misy feo]
+	[Stop Previous Sound]	[Atsaharo ny feo teo aloha]
+	a dictionaries folder	lahatahiry diksionera
+	nothing to print: no presentation is open	tsy misy atao pirinty: tsy misy fanolorana misokatra
+	open a presentation first	manokatra famelabelarana aloha
+	open the presentation to compare first	sokafy ny famelabelarana mba hampitaha aloha
+	picking a Diagram picture needs the desktop app	ny fakana sary Diagram dia mila ny fampiharana desktop
+	size (pt)	habe (pt)
+	tOGGLE cASE	TOGGLE CASE
+	updates are handled by the browser: reload the page	Ny fanavaozana dia karakarain'ny navigateur: avereno indray ny pejy
+	{char}  Bullet	{char} bala
+	{kind} (click to change)	{kind} (tsindrio raha hanova)
+	{label} value	Vidiny {label}
+	{name}  (dictionary)	{name} (rakibolana)
+	{name} options	{name} safidy
+	{path} — this file can't be found	{path} — tsy hita ity rakitra ity
+	“{font}” isn't used explicitly.	"{font}" dia tsy ampiasaina mazava.
+	“{name}” is not available yet.	"{name}" dia tsy mbola misy.
+	■ Stop	■ Atsaharo
+	▶ Play All	▶ Lalao Rehetra
+	◀ Previous	◀ Teo aloha
+	◉ on	◉ ny
+	✏ on	✏ ny
+@plural	First {n} slide|First {n} slides	Vidin'ny {n}|Ireo singa mifandraika amin'ny {n}
+@plural	Inserted {n} slide|Inserted {n} slides	Ireo singa mifandraika amin'ny {n}|Ireo singa mifandraika amin'ny {n}
+@plural	Replaced {n} occurrence.|Replaced {n} occurrences.	Nisolo {n} fisehoan-javatra.|Ireo singa mifandraika amin'ny {n}
+@plural	{name} ({n} slide)|{name} ({n} slides)	{name} (sary {n})|{name} ({n} sary)
+@plural	{n} Column|{n} Columns	Ampahany {n}|Ampahany {n}
+@plural	{n} Slide|{n} Slides	Vidin'ny {n}|Ireo singa mifandraika amin'ny {n}
+@plural	{n} contributor|{n} contributors	Ireo singa mifandraika amin'ny {n}|Ireo singa mifandraika amin'ny {n}
+@plural	{n} presentation|{n} presentations	Ampahany {n}|Ireo singa mifandraika amin'ny {n}
